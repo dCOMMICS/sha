@@ -1,0 +1,1251 @@
+CustomerID,gender,SeniorCitizen,Partner,Dependents,City,SignupDate,tenure_months,Contract,PaymentMethod,InternetService,TechSupport,PaperlessBilling,NumSupportTickets,MonthlyCharges,TotalCharges,Churn
+CUST-10975,Male,No,no,No,Kisumu,12-10-2018,26,Month-to-month,electronic check,Fiber optic,NO,No,1.0,54.02,1338.87,TRUE
+CUST-10785,F,0,No,No,Kisumu,05-23-2020,12,Month-to-month,e-check,dsl,No,No,1.0,96.58,1169.1,No
+CUST-10374,Male,0,No,Yes,Mombasa,23-Aug-2022,67,nan,electronic check,Fiber optic,No,No,0.0,70.81,4432.16,No
+CUST-10717,FEMALE,1,Yes,Yes,Mombasa,01-Mar-2019,11,1 year,Mailed check,No,No,Yes,0.0,53.8,546.75,FALSE
+CUST-10678,FEMALE,0,Yes,Yes,Nairobi,04-Aug-2023,38,Month-to-month,Electronic check,Fiber optic,Yes,No,1.0,30.65,1152.78,No
+CUST-10355,male,0,Yes,No,Eldoret,06/06/2019,32,One year,Mailed check,Fiber optic,No,FALSE,3.0,68.13,2124.33,No
+CUST-10768,Female,0,no,Yes,Nairobi,03-29-2024,26,Two year,nan,Fiber Optic,No,1,2.0,30.53,727.4,No
+CUST-10644,Male,No,no,No, Nairobi ,24/09/2022,67,One year,e-check,DSL,No,0,4.0,50.47,3057.03,No
+CUST-10243,Female,1,yes,No,Nairobi,06-Mar-2022,47,Two year,Bank Transfer (automatic),Fiber optic,nan,No,1.0,32.67,1406.2,No
+CUST-10990,female,0,No,No,Nairobi,2024/03/11,52,1 year,Bank Transfer (automatic),No,No,0,0.0,61.1,3063.45,No
+CUST-10905,F,0,No,Yes,Mombasa,2020/04/26,60,2 Year,nan,Fiber optic,yes,No,0.0,55.04,3245.05,No
+CUST-10514,Male,0,Yes,No,Eldoret,2022/06/15,67,month-to-month,e-check,DSL,No,Yes,0.0,89.87,N/A,No
+CUST-10357,Female,1,N,No,Kisumu,2022/05/23,50,MONTH-TO-MONTH,Electronic check,Fiber optic,No,Yes,4.0,94.89,4512.5,yes
+CUST-10465 ,FEMALE  ,No,No,Yes,Nakuru,10-15-2021,3,One year,electronic check,Fiber optic,No,nan,4.0,83.46,247.75,No
+CUST-10201,Male,0,Yes,nan,Eldoret,2019/02/26,25,Two year,Credit card,nan,No internet service,No,3.0,51.97,1179.59,No
+CUST-11175,Female,0,No,No,Nakuru,08-16-2022,12,month-to-month,electronic check,No,Yes,Yes,2.0,102.72,1233.39,No
+CUST-10339,Male,1,Yes,No,Nakuru,27/10/2021,26,Month-to-month,Electronic check,Fiber Optic,No,FALSE,1.0,99.37,2595.56,No
+CUST-10370,Male,1,Yes,nan,Nakuru,2020-11-17,32,1 year,Credit card,nan,No,Yes,1.0,115.07,3314.64,No
+CUST-10903,Female,1,No,Yes,MOMBASA,12-18-2020,33,Month-to-month,Bank Transfer (automatic),dsl,No internet service,Yes,,80.71,2648.23,No
+CUST-10646,Female,0,No,Yes,Mombasa,29/08/2018,23,Two year,Mailed check,No,No,No,0.0,59.94,1310.68,1
+CUST-10669,Male,Yes,yes,nan, Nairobi ,07-07-2023,9,Two year,Electronic check,None,No internet service,Yes,1.0,63.98,548.88,No
+CUST-10173,Male,1,No,No,nan,2018/11/20,45,Month-to-month,e-check,Fiber optic,yes,TRUE,2.0,67.13,3167.88,No
+CUST-10107,female,No,No,Yes,nairobi,10-Oct-2019,12,Month-to-month,electronic check,nan,NO,Yes,2.0,112.73,1228.03,No
+CUST-10180,Female,0,Yes,No,Eldoret,20-Dec-2018,48,MONTH-TO-MONTH,Mailed check,Fiber optic,No,nan,5.0,43.88,2168.84,Yes
+CUST-10065,Female,0,Yes,No,Nairobi,2021-05-04,25,One year,Electronic check,DSL,No,TRUE,-1.0,120.34,3055.54,No
+CUST-10119,Female,0,no,Yes,nan,24-May-2020,16,Two year,Mailed check,dsl,Yes,1,3.0,72.02,1174.23,0
+CUST-10670,Male,No,no,No,nairobi,09-13-2020,46,nan,Electronic check,dsl,No internet service,FALSE,3.0,21.7,902.45,Yes
+CUST-10407,Male,No,Yes,No,Kisumu,2021-04-10,14,2 Year,nan,Fiber optic,No,Yes,2.0,123.13,1773.95,Yes
+CUST-10324,FEMALE,1,No,nan,Kisumu,13/12/2019,23,2 Year,Mailed check,Fiber optic,No,0,2.0,79.01, ,no
+CUST-10689,Male,nan,Yes,No,Eldoret,02-Jul-2020,8,Two year,Electronic check,DSL,nan,TRUE,0.0,65.84,500.66,No
+CUST-10019,Male,0,No,Yes,Nairobi,2023-02-18,63,One year,Electronic check,Fiber optic,Yes,1,4.0,63.94,3673.42,Yes
+CUST-10941,Female,1,No,No,Kisumu,2022/07/19,20,MONTH-TO-MONTH,Credit card,Fiber optic,nan,0,1.0,72.49,1512.57,No
+CUST-10447,female,No,Yes,No,MOMBASA,11-Nov-2023,41,Month-to-month,Bank transfer,Fiber optic,No internet service,nan,1.0,38.04,1587.29,No
+CUST-10573,male,nan,no,No,nan,2022-03-09,42,1 year,Mailed check,Fiber optic,No internet service,No,2.0,58.02,2449.72,yes
+CUST-11181,Female,No,Y,Yes,Nairobi,04-Feb-2018,69,Two year,Electronic check,nan,No internet service,0,,60.61,4269.04,No
+CUST-11145,F,1,Yes,Yes,nairobi,28/05/2019,61,MONTH-TO-MONTH,Credit card,DSL,No internet service,FALSE,1.0,53.4,3364.73,No
+CUST-10890,female,Yes,Yes,Yes,nairobi,2023/03/19,30,month-to-month,Electronic check,DSL,No,Yes,2.0,99.65,2849.89,No
+CUST-11186,male,1,No,No,Mombasa,02-24-2024,41,2 Year,Electronic check,DSL,yes,No,,107.71,4345.8,Yes
+CUST-10950,male,0,Yes,nan,Eldoret,09-24-2023,8,One year,nan,None,No,Yes,2.0,23.23,182.33,1
+CUST-11117,F,1,No,nan,MOMBASA,07-Nov-2020,61,Month-to-month,Credit card,Fiber optic,No,TRUE,2.0,38.97,2333.72,yes
+CUST-10861,Female,1,No,No,Kisumu,01-20-2023,52,Month-to-month,Credit card,DSL,No,No,3.0,67.09,3573.65,nan
+CUST-10057,Male,1,yes,No,Eldoret,2024/03/01,63,Two year,electronic check,No,Yes,FALSE,1.0,114.97,6858.03,FALSE
+CUST-10749,male,1,No,No,Mombasa,20/04/2024,5,nan,Bank transfer,Fiber optic,Yes,No,5.0,30.95,144.95,FALSE
+CUST-11034,Male,1,no,Yes,Nairobi,01-20-2018,47,Month-to-month,Bank transfer,No,NO,1,4.0,106.06,4628.74,No
+CUST-11098,female,0,Yes,Yes,Mombasa,04-Feb-2022,8,Month-to-month,Credit card,No,No,Yes,0.0,42.75,358.25,No
+CUST-10867,Male,0,No,Yes,Nakuru,06/07/2021,25,Two year,Electronic check,Fiber optic,No,No,5.0,117.25,2839.51,No
+CUST-10679,M,1,N,No,MOMBASA,2021-07-18,48,Month-to-month,nan,dsl,Yes,FALSE,,76.85,3431.51,1
+CUST-10288,Male,1,No,No,Nakuru,24-Jun-2018,1,Two year,Bank transfer,None,No,Yes,0.0,61.17,63.64,No
+CUST-10933,Female,1,Yes,No, Nairobi ,23-Oct-2019,57,1 year,Mailed check,nan,yes,Yes,2.0,40.48, ,Yes
+CUST-10391,Female,nan,nan,Yes,Kisumu,2018-08-08,29,Two year,nan,No,No internet service,nan,0.0,64.74,1846.99,No
+CUST-10238,male,0,N,nan,Nairobi,16-Sep-2022,47,Two year,nan,Fiber Optic,Yes,Yes,1.0,91.54,4458.7,nan
+CUST-10631,F,1,No,No,Eldoret,04-05-2021,68,nan,electronic check,No,yes,FALSE,1.0,76.26,5243.92,No
+CUST-11022,F,0,no,Yes,Nakuru,02/01/2018,12,Month-to-month,Mailed check,None,No,No,1.0,53.12,630.42,No
+CUST-10960,Male,1,no,No, Nairobi ,2023/05/04,27,month-to-month,Mailed check,DSL,Yes,1,2.0,12.35,338.64,No
+CUST-11096,Male,0,Y,No,Kisumu,03/10/2022,68,nan,Mailed check,Fiber optic,Yes,0,2.0,123.06,7677.97,No
+CUST-10317,Male,No,nan,No,Mombasa,2022/01/04,43,One year,Credit card,nan,No,Yes,2.0,67.6,2987.97,Yes
+CUST-11070,Male,0,Yes,No,Kisumu,2018/01/28,38,2 Year,nan,nan,Yes,Yes,1.0,65.26,2356.59,FALSE
+CUST-10740,Female,0,No,No,nairobi,2019-08-19,47,month-to-month,Credit card,No,No internet service,nan,2.0,41.96,2023.67,nan
+CUST-10986,male,No,Yes,No,Eldoret,05-Jan-2024,66,Month-to-month,Bank transfer,DSL,Yes,0,4.0,46.42,3002.58,No
+CUST-10610,Male,1,No,Yes,Nairobi,04-28-2019,51,nan,Mailed check,Fiber Optic,No internet service,No,0.0,50.02,2424.84,1
+CUST-10001,FEMALE,0,Yes,No,MOMBASA,2021-11-06,56,month-to-month,Mailed check,DSL,No,No,2.0,105.23,5305.9,No
+CUST-10585,Male,No,nan,No,Mombasa,11-17-2023,56,nan,Electronic check,Fiber Optic,yes,TRUE,2.0,56.23,3081.82,No
+CUST-10031,Male,0,Y,Yes,nairobi,10/03/2022,15,Two year,Mailed check,None,yes,nan,5.0,5.0,75.64,No
+CUST-10239,Male,1,no,No,Mombasa,03/09/2018,18,Month-to-month,Bank transfer,None,No internet service,FALSE,0.0,98.03,1805.55,No
+CUST-10321,female,No,no,No,Mombasa,2023-12-26,16,Month-to-month,Mailed check,Fiber optic,No internet service,nan,1.0,52.25,778.81,No
+CUST-10061,Male,Yes,N,No,Mombasa,2024-01-30,1,Month-to-month,Electronic check,nan,yes,0,0.0,140.85,141.86,No
+CUST-10919,Male,No,no,Yes,nan,14-Nov-2021,15,1 year,Mailed check,DSL,No,1,2.0,92.76,1318.02,No
+CUST-11004,M,Yes,no,No,MOMBASA,09/01/2019,63,1 year,Electronic check,Fiber optic,Yes,Yes,5.0,32.9,2028.72,No
+CUST-10144,Male,Yes,Yes,Yes,Nakuru,2021-02-08,46,1 year,Electronic check,Fiber optic,Yes,No,1.0,85.62,3926.86,No
+CUST-10710,female,0,yes,Yes,Eldoret,28/08/2023,0,One year,Bank Transfer (automatic),dsl,No,Yes,1.0,37.3,0.0,No
+CUST-10671,F,0,yes,nan,Nairobi,2021-02-13,58,month-to-month,Credit card,No,Yes,Yes,,116.02,6614.61,No
+CUST-11119,Male,1,Yes,nan,nairobi,10-02-2021,44,Two year,Electronic check,None,No,nan,4.0,31.81,1433.45,No
+CUST-10343 ,FEMALE  ,0,Yes,No,Nairobi,11-26-2023,25,Month-to-month,e-check,nan,NO,1,,25.69,605.48,FALSE
+CUST-10352,male,No,Yes,nan,Mombasa,01/01/2022,1,1 year,Credit card,Fiber optic,No,TRUE,0.0,40.76,42.77,TRUE
+CUST-10069,nan,0,No,No,Kisumu,28/08/2020,33,One year,Bank transfer,Fiber optic,nan,Yes,3.0,69.94,2271.17,No
+CUST-10216,Female,0,No,No,Mombasa,05/01/2020,22,nan,Bank transfer,nan,No,0,,51.63,1182.4,nan
+CUST-10827,Female,nan,No,Yes,Nairobi,2021/05/19,36,Month-to-month,Bank transfer,dsl,No,Yes,0.0,55.61,1958.17,No
+CUST-10529,M,1,No,Yes,Eldoret,28-Nov-2020,15,MONTH-TO-MONTH,electronic check,Fiber optic,No internet service,FALSE,0.0,68.76,1044.76,FALSE
+CUST-10123,Male,0,No,Yes,Mombasa,02-03-2018,8,Month-to-month,nan,Fiber optic,No internet service,FALSE,1.0,71.8,566.9,nan
+CUST-10303,male,0,Yes,Yes,Mombasa,17-Jul-2019,35,Month-to-month,Credit card,No,Yes,nan,2.0,52.81,1757.1,nan
+CUST-10708,Male,0,No,No,Nakuru,20-May-2019,54,Two year,Electronic check,DSL,yes,No,0.0,19.48,1023.96,Yes
+CUST-10588,Male,0,no,No,Eldoret,11/01/2022,57,MONTH-TO-MONTH,nan,Fiber optic,nan,TRUE,3.0,84.61,4614.76,0
+CUST-10080,M,1,Yes,No,nairobi,26/01/2019,0,One year,Bank transfer,DSL,Yes,Yes,999.0,72.7,0.0,No
+CUST-10560,female,1,Yes,No,Eldoret,28-Nov-2018,64,Month-to-month,e-check,DSL,No,No,1.0,52.74,3383.81,no
+CUST-10343,Female,0,Yes,No,Nairobi,11-26-2023,25,Month-to-month,e-check,nan,NO,1,,25.69,605.48,FALSE
+CUST-10150,F,No,No,No,Mombasa,05-24-2022,25,Month-to-month,Electronic check,None,Yes,nan,1.0,109.31,2590.83,TRUE
+CUST-10999,Female,1,No,Yes,nairobi,2020/05/28,64,One year,electronic check,dsl,No,TRUE,0.0,70.84,4513.39,no
+CUST-10175,Male,No,yes,nan,Mombasa,01-07-2024,23,Month-to-month,Credit card,DSL,Yes,Yes,0.0,43.83,971.14,0
+CUST-11083,F,0,N,Yes,Nakuru,17-Dec-2019,50,Month-to-month,Mailed check,dsl,No,No,0.0,96.28,4578.35,No
+CUST-10623,Female,Yes,No,No,Kisumu,17/07/2023,16,1 year,Bank Transfer (automatic),DSL,No,No,0.0,97.8,1452.86,0
+CUST-10157,female,1,Yes,No,Nairobi,20/07/2021,65,Month-to-month,Bank Transfer (automatic),No,NO,1,1.0,80.26,5093.4,nan
+CUST-10456,Male,1,Yes,No,MOMBASA,2023/06/12,42,month-to-month,Credit card,DSL,No,0,,60.19,2507.73,No
+CUST-10386,Male,1,nan,Yes,Nakuru,2024-02-19,7,One year,Electronic check,None,Yes,Yes,1.0,17.84,116.5,No
+CUST-10228,F,1,No,No,Mombasa,14/07/2023,33,month-to-month,Electronic check,Fiber optic,No internet service,No,0.0,50.5,1659.4,No
+CUST-10362,Female,Yes,yes,Yes,Nairobi,07-31-2019,52,Month-to-month,Credit card,Fiber optic,NO,0,0.0,60.64,3041.43,No
+CUST-10416,Male,nan,No,No,Kisumu,07-02-2018,39,2 Year,Credit card,DSL,No,Yes,3.0,76.61,2723.25,Yes
+CUST-10869,FEMALE,0,yes,No,Eldoret,02-07-2021,18,2 Year,nan,Fiber optic,No,TRUE,0.0,27.96,512.79,No
+CUST-10081,male,Yes,Y,Yes,Nairobi,2022-08-13,60,Month-to-month,electronic check,No,Yes,1,1.0,49.53,2766.93,No
+CUST-10121,F,0,Yes,No,MOMBASA,2020/07/15,1,Month-to-month,Mailed check,No,No internet service,0,3.0,92.45,96.83,No
+CUST-10143,Female,Yes,yes,Yes,nairobi,27/07/2019,19,Month-to-month,Mailed check,No,nan,FALSE,1.0,60.51,1040.3,0
+CUST-10752,male,1,no,No,Nairobi,2021-03-24,20,Two year,Mailed check,No,nan,0,0.0,40.0,823.74,Yes
+CUST-10304,female,1,no,No,Nairobi,2020/03/27,13,1 year,Electronic check,Fiber optic,Yes,Yes,-1.0,82.14, ,No
+CUST-10232,Female,1,Yes,No,Nakuru,2020/08/12,21,Two year,e-check,DSL,nan,TRUE,0.0,28.41,623.92,yes
+CUST-10650,Male,0,Yes,No,Nairobi,04-05-2022,41,2 Year,Credit card,DSL,No,1,1.0,96.16,3781.82,Yes
+CUST-10548,Female,Yes,No,No,Eldoret,28-Apr-2019,68,Two year,Electronic check,Fiber optic,No internet service,FALSE,0.0,97.74,6393.38,yes
+CUST-10449,Male,Yes,No,Yes,Mombasa,05/09/2019,67,Month-to-month,nan,No,No,Yes,1.0,32.21,2243.15,nan
+CUST-10668,Male,0,Yes,No,Eldoret,2019-11-09,0,month-to-month,Bank transfer,None,nan,0,0.0,45.68,0.0,no
+CUST-10677,Female,1,Yes,No,Eldoret,2023-01-10,17,2 Year,e-check,DSL,No,0,1.0,44.42,710.1,nan
+CUST-10879,Male,Yes,no,No,MOMBASA,2018-11-10,10,Month-to-month,Mailed check,dsl,No,Yes,0.0,33.67,307.56,No
+CUST-10229,male,No,No,Yes,nan,17/02/2024,43,One year,Electronic check,DSL,Yes,TRUE,1.0,83.01,3686.74,No
+CUST-10263,Female,1,yes,Yes,Nairobi,01-26-2023,20,Two year,nan,Fiber optic,Yes,TRUE,0.0,19.48,N/A,1
+CUST-10711,Female,No,Yes,nan,Mombasa,2023-08-06,6,month-to-month,Bank Transfer (automatic),nan,No,1,5.0,96.66,538.56,No
+CUST-11171,nan,No,No,No,Nakuru,23-Nov-2021,70,MONTH-TO-MONTH,Mailed check,nan,Yes,Yes,-1.0,9.83,683.9,0
+CUST-10713,Female,1,Yes,No,Kisumu,16-Mar-2024,11,1 year,Bank transfer,Fiber Optic,No internet service,Yes,1.0,109.08,1155.37,nan
+CUST-10186,M,Yes,Yes,No,Kisumu,07-27-2023,28,One year,electronic check,dsl,yes,1,-1.0,31.3,795.83,No
+CUST-11144,Male,No,Y,Yes,Kisumu,2020-01-24,1,Two year,Credit card,No,Yes,Yes,0.0,97.53,99.54,No
+CUST-11142,male,0,Yes,Yes,Kisumu,04-Nov-2023,8,2 Year,Mailed check,Fiber optic,Yes,No,2.0,85.32,650.78,No
+CUST-10552,Female,0,no,No,Eldoret,06-May-2019,40,month-to-month,e-check,Fiber Optic,nan,Yes,1.0,81.32,3311.03,Yes
+CUST-10350,Female,nan,No,Yes,Kisumu,23/07/2021,70,Two year,Bank transfer,None,No,TRUE,3.0,56.83,3847.93,No
+CUST-10247,FEMALE,No,No,No, Nairobi ,2018/11/03,10,Month-to-month,e-check,None,Yes,0,3.0,99.96,953.52,No
+CUST-10885,Male,1,Yes,No,Mombasa,2024/02/05,65,2 Year,nan,Fiber Optic,yes,TRUE,2.0,80.05,4856.35,No
+CUST-11104,nan,No,N,No,Nairobi,24-Mar-2024,56,One year,Bank Transfer (automatic),No,No internet service,No,0.0,33.69,1756.69,No
+CUST-11008,Male,0,Yes,nan,Nakuru,06-27-2020,23,Month-to-month,Electronic check,Fiber Optic,No,TRUE,1.0,99.42,2064.75,Yes
+CUST-10769,M,0,No,Yes,Eldoret,17/06/2019,5,month-to-month,Bank transfer,DSL,Yes,No,1.0,121.81,564.42,0
+CUST-10290,Male,0,No,No,Nairobi,10-Nov-2022,5,1 year,Mailed check,None,No,nan,3.0,56.3,276.29,No
+CUST-10619,female,1,no,Yes,Mombasa,05-23-2023,41,One year,Mailed check,DSL,Yes,1,1.0,32.07,1329.9,No
+CUST-10603,Male,0,yes,nan,MOMBASA,01-Nov-2020,2,Month-to-month,Electronic check,nan,No,TRUE,0.0,113.77, ,nan
+CUST-10458,Male,1,Yes,No,nairobi,12-07-2019,37,2 Year,Electronic check,No,Yes,No,0.0,106.92,3716.21,No
+CUST-10097,Female,0,Y,No,Eldoret,18/06/2022,14,One year,Mailed check,Fiber optic,Yes,No,2.0,53.23,729.47,No
+CUST-10072,Male,Yes,N,No,Nakuru,25/07/2019,22,Month-to-month,Electronic check,DSL,No,0,1.0,91.33,1891.5,No
+CUST-10835,Female,0,Yes,Yes,Nairobi,08-14-2019,36,MONTH-TO-MONTH,Bank Transfer (automatic),Fiber Optic,nan,TRUE,,83.28,2745.04,No
+CUST-11125,Female,nan,Yes,Yes,Eldoret,2020/03/25,51,One year,Electronic check,nan,NO,Yes,3.0,67.42,3348.79,No
+CUST-10264,F,nan,yes,Yes,Nakuru,03-13-2023,10,Two year,Credit card,Fiber optic,No internet service,Yes,0.0,71.98,680.02,no
+CUST-10266,male,nan,Yes,No,Nairobi,10-08-2019,71,MONTH-TO-MONTH,Mailed check,Fiber optic,No internet service,FALSE,999.0,66.94,4983.37,No
+CUST-10673,Female,No,Yes,No,Nairobi,04-Mar-2024,17,MONTH-TO-MONTH,Electronic check,DSL,Yes,FALSE,5.0,23.13,366.36,No
+CUST-10780,male,0,Yes,Yes,Eldoret,2018/10/07,59,2 Year,Electronic check,No,No internet service,Yes,0.0,62.75,3557.51,No
+CUST-10058,Male,0,No,No,Eldoret,2019/04/09,56,2 Year,Electronic check,nan,nan,No,2.0,90.7,4788.43,nan
+CUST-10160,Female,No,no,Yes,Kisumu,16/02/2024,16,nan,Electronic check,Fiber Optic,No,No,1.0,23.18,387.55,TRUE
+CUST-10813,F,0,yes,No,MOMBASA,2018-10-28,49,Month-to-month,Electronic check,None,nan,FALSE,,56.36,2603.8,No
+CUST-10472,Male,No,N,No,Nairobi,01/01/2019,60,One year,e-check,None,Yes,0,2.0,46.29,2878.15,No
+CUST-10152,Male,1,Y,No,Nairobi,21-Jul-2023,25,Month-to-month,Mailed check,None,No,FALSE,0.0,53.74,1249.2,yes
+CUST-10898,Male,Yes,No,Yes,Nairobi,2024/05/08,1,Month-to-month,Electronic check,DSL,Yes,1,,145.46,150.14,No
+CUST-11051,Female,No,yes,No,Eldoret,17-Jul-2021,57,1 year,nan,DSL,Yes,FALSE,5.0,127.8,7192.05,No
+CUST-10323,Male,0,No,Yes,Eldoret,05-10-2022,37,Month-to-month,Electronic check,Fiber optic,No,0,5.0,62.24,2258.61,No
+CUST-10475,nan,0,No,No,Nakuru,10-17-2023,42,MONTH-TO-MONTH,e-check,DSL,No internet service,nan,4.0,90.29,3896.32,0
+CUST-10316,Female,1,yes,No,Nairobi,2023/04/17,60,month-to-month,Electronic check,DSL,No,1,5.0,81.6,4640.75,No
+CUST-10681,Male,No,N,No,Nairobi,25-Feb-2019,71,Month-to-month,Mailed check,DSL,Yes,No,1.0,66.64,4273.13,FALSE
+CUST-10085,Female,1,nan,No,Mombasa,10-Oct-2020,9,2 Year,nan,Fiber optic,No internet service,Yes,,62.89,562.55,No
+CUST-10736,Female,0,no,No,Nairobi,12-27-2023,66,Month-to-month,Credit card,No,No,nan,1.0,58.42,3795.27,No
+CUST-11131,Female,0,no,Yes,Nakuru,19-Mar-2021,30,One year,Mailed check,No,No internet service,1,1.0,20.28,591.63,No
+CUST-10440,Male,1,No,No,Mombasa,11-22-2020,68,MONTH-TO-MONTH,Electronic check,DSL,yes,No,1.0,56.68,4004.25,FALSE
+CUST-10103,Female,1,N,No, Nairobi ,06-11-2023,57,month-to-month,Bank transfer,Fiber optic,No internet service,Yes,5.0,107.32,5800.88,Yes
+CUST-11114,Female,nan,Y,No,Nairobi,15-Jul-2018,43,2 Year,e-check,Fiber Optic,No,1,0.0,26.02,1109.33,No
+CUST-11151,M,No,Yes,No, Nairobi ,2018-08-09,12,MONTH-TO-MONTH,Bank transfer,Fiber optic,No,0,0.0,78.17,960.29,No
+CUST-11118,Male,1,Yes,No,nairobi,30-Jan-2019,63,Month-to-month,Credit card,No,No,1,5.0,89.38,5137.79,No
+CUST-10469,FEMALE,No,No,No,Mombasa,15-May-2021,35,One year,Credit card,dsl,Yes,No,0.0,30.23,1020.81,FALSE
+CUST-10190,Male,0,Y,Yes,Nakuru,2021-01-05,70,Two year,Credit card,No,Yes,TRUE,0.0,90.38,6535.34,No
+CUST-10146,male,0,Yes,No,MOMBASA,2021-03-13,26,One year,Mailed check,Fiber Optic,Yes,FALSE,0.0,46.97,1221.25,no
+CUST-10928,male,No,Yes,No,Nakuru,30/04/2019,20,One year,Credit card,DSL,NO,TRUE,0.0,33.61,700.53,No
+CUST-10249,M,1,No,Yes,Kisumu,17/11/2022,63,One year,Mailed check,No,No,TRUE,0.0,61.18,3838.73,FALSE
+CUST-10439,Male,No,No,No,Nakuru,07/04/2020,11,nan,Credit card,Fiber Optic,nan,1,,92.6,948.43,No
+CUST-10046,Female,0,Yes,No,Nairobi,02-Sep-2023,5,Two year,Mailed check,DSL,No,Yes,1.0,78.24,407.91,FALSE
+CUST-10528,Male,No,no,Yes,Nairobi,07-31-2023,27,Month-to-month,Mailed check,None,No,Yes,2.0,100.44,2771.93,No
+CUST-10995,Male,1,nan,No,Mombasa,11-Nov-2021,36,Two year,Bank transfer,Fiber optic,nan,FALSE,1.0,114.58,4264.81,FALSE
+,,,,,,,,,,,,,,,,
+CUST-10750,Male,0,yes,No,Mombasa,17-Apr-2024,68,Month-to-month,Credit card,dsl,NO,0,1.0,114.4,7617.21,yes
+CUST-10193,male,1,No,No,Nairobi,2023-11-16,70,2 Year,Electronic check,Fiber optic,No,Yes,1.0,83.71,6100.46,Yes
+CUST-11183,F,1,Y,Yes, Nairobi ,07-Feb-2018,59,2 Year,Mailed check,No,No internet service,0,0.0,103.32,5869.11,No
+CUST-10164,Male,Yes,No,No,nan,09/12/2020,62,Two year,Electronic check,Fiber optic,No,Yes,,,2988.29,No
+CUST-10471,FEMALE,No,N,No,Nairobi,2022/09/04,8,One year,Bank Transfer (automatic),nan,No internet service,Yes,4.0,112.65,847.99,No
+CUST-10566,Female,Yes,no,Yes,MOMBASA,11-Oct-2019,57,1 year,nan,Fiber optic,nan,nan,1.0,70.92,3803.75,Yes
+CUST-10003,Female,0,No,Yes,MOMBASA,15/10/2023,34,Month-to-month,Bank Transfer (automatic),DSL,No internet service,Yes,0.0,74.2,2493.21,nan
+CUST-10743,Female,Yes,No,No,Nairobi,03-19-2021,12,2 Year,Electronic check,nan,No internet service,Yes,3.0,45.21,524.85,nan
+CUST-11184,Male,0,No,No, Nairobi ,2021/04/14,57,nan,Bank Transfer (automatic),dsl,nan,FALSE,1.0,37.14,2185.13,No
+CUST-10095,Female,0,No,Yes,MOMBASA,02-21-2023,40,nan,Bank transfer,None,No,Yes,0.0,76.28,3068.78,No
+CUST-11191,Female,0,Yes,nan,Kisumu,30/03/2022,45,nan,Bank transfer,nan,No,TRUE,0.0,40.66,N/A,No
+CUST-10464,FEMALE,nan,No,No,MOMBASA,2022-03-06,11,Two year,Bank transfer,DSL,nan,No,1.0,101.22,1008.2,1
+CUST-10985,Female,No,Y,nan,Nairobi,11-04-2020,53,month-to-month,e-check,Fiber optic,No,1,0.0,56.75, ,No
+CUST-10712,Female,nan,no,Yes,Nakuru,2023-12-13,56,Month-to-month,nan,Fiber Optic,Yes,nan,2.0,19.48,1034.31,No
+CUST-10527,Male,nan,nan,nan,Nairobi,2019-07-28,22,Month-to-month,electronic check,Fiber optic,Yes,No,2.0,52.32,1124.13,No
+CUST-11146,female,1,Yes,Yes,Mombasa,2020-10-27,2,1 year,Credit card,No,Yes,nan,3.0,85.2,159.72,TRUE
+CUST-10227,Female,nan,yes,No,Nakuru,2022/02/17,15,Month-to-month,Credit card,Fiber optic,No,Yes,0.0,55.51,799.4,nan
+CUST-10663,Male,1,yes,No,Nairobi,17-Nov-2021,34,month-to-month,Electronic check,DSL,No internet service,1,1.0,37.52,1274.35,No
+CUST-10168,Male,0,Y,Yes,Kisumu,29-Aug-2022,25,Month-to-month,nan,Fiber optic,No,Yes,1.0,65.61,1648.75,nan
+CUST-10210,Female,0,Y,No,Mombasa,07-08-2020,25,MONTH-TO-MONTH,Bank transfer,No,No,FALSE,1.0,43.69,1062.31,No
+CUST-10700,Female,1,Yes,Yes,MOMBASA,2022-08-04,27,Month-to-month,Bank Transfer (automatic),Fiber Optic,No,No,0.0,,2081.92,1
+CUST-10540,FEMALE,No,Yes,No,nan,2020/11/25,51,month-to-month,e-check,No,No,Yes,4.0,94.06,4689.97,yes
+CUST-10147,Female,1,No,No,Kisumu,20/05/2021,14,1 year,electronic check,Fiber optic,nan,FALSE,0.0,47.69, ,Yes
+CUST-10859,Male,1,N,No,Mombasa,13/10/2018,41,One year,electronic check,Fiber Optic,nan,nan,3.0,70.15,2649.28,No
+CUST-10600,Male,nan,yes,No,Nairobi,20-Apr-2019,56,Month-to-month,Credit card,DSL,No,TRUE,0.0,91.78,4673.4,No
+CUST-10581,nan,No,Yes,No,Nairobi,07/06/2021,48,Month-to-month,e-check,Fiber Optic,nan,TRUE,3.0,98.81,4682.79,No
+CUST-10198,F,1,Yes,Yes,Kisumu,2023/08/09,66,One year,Bank transfer,None,No,No,2.0,86.5,5761.83,No
+CUST-10755,female,No,yes,No,Nairobi,2024-03-11,23,2 Year,Bank transfer,DSL,No internet service,0,1.0,19.48,457.37,No
+CUST-10539,Male,1,Yes,No,Eldoret,13/04/2023,35,MONTH-TO-MONTH,Electronic check,No,nan,No,1.0,19.48,671.83,yes
+CUST-10073,M,0,no,Yes,Mombasa,2020-04-27,70,Two year,electronic check,dsl,No,Yes,3.0,39.99,2696.18,No
+CUST-11099,Female,0,no,nan,Nakuru,19-Feb-2021,48,2 Year,Electronic check,DSL,No,No,1.0,21.21,953.31,Yes
+CUST-10726,Male,1,yes,Yes,Eldoret,02-22-2024,69,2 Year,Bank transfer,Fiber optic,No,0,3.0,51.77,3274.08,0
+CUST-11094,Male,0,yes,No,Mombasa,11-06-2021,31,Month-to-month,Mailed check,None,No internet service,0,2.0,38.96,1106.3,Yes
+CUST-10800,female,0,No,Yes,Eldoret,06-29-2018,9,One year,e-check,None,yes,TRUE,2.0,56.67,472.45,0
+CUST-10137,female,1,Yes,No,Eldoret,13-Sep-2019,44,One year,Bank Transfer (automatic),nan,No internet service,TRUE,5.0,68.78,3079.92,No
+CUST-10626,Female,0,N,No,Kisumu,14/11/2020,1,1 year,Mailed check,DSL,No,1,,65.3,59.62,No
+CUST-11177,Male,Yes,No,No,Nakuru,2018-02-13,25,Month-to-month,Electronic check,Fiber optic,No,Yes,0.0,104.78,2571.29,No
+CUST-10387,Male,1,Yes,No,Kisumu,2021/10/16,17,month-to-month,Bank Transfer (automatic),Fiber optic,nan,nan,0.0,52.01,891.34,No
+CUST-10947,F,1,Yes,No,Kisumu,2022/08/10,57,Month-to-month,electronic check,Fiber optic,No,nan,999.0,52.72,2747.6,yes
+CUST-10091,female,0,Yes,No,Eldoret,02-13-2021,41,Month-to-month,Electronic check,DSL,Yes,Yes,3.0,28.07,1079.58,0
+CUST-11113,Female,Yes,Y,No,Mombasa,2024/04/21,48,MONTH-TO-MONTH,Electronic check,Fiber Optic,No,FALSE,1.0,59.16,2602.59,No
+CUST-10450,female,0,yes,nan,Nakuru,2024/05/09,52,month-to-month,Mailed check,Fiber Optic,No,No,0.0,75.7,3989.5,yes
+CUST-11088,nan,1,Yes,No,Nakuru,02-17-2019,11,Two year,Bank transfer,dsl,yes,1,3.0,18.2,202.27,No
+CUST-10328,Female,No,Yes,No,Nairobi,2024/05/14,20,Two year,Bank transfer,DSL,nan,1,1.0,74.91,1518.72,1
+CUST-10065,Female,0,Yes,No,Nairobi,2021-05-04,25,One year,Electronic check,DSL,No,TRUE,-1.0,120.34,3055.54,No
+CUST-10981,female,0,No,No,Nairobi,17/03/2022,0,nan,Bank Transfer (automatic),DSL,nan,FALSE,4.0,49.13,0.0,No
+CUST-10228,F,1,No,No,Mombasa,14/07/2023,33,month-to-month,Electronic check,Fiber optic,No internet service,No,0.0,50.5,1659.4,No
+CUST-10639,Female,0,No,No,MOMBASA,03-07-2022,24,MONTH-TO-MONTH,Electronic check,DSL,No,No,,127.58,2960.59,nan
+CUST-10376,M,0,Yes,No,Nairobi,15-Feb-2024,18,One year,Bank Transfer (automatic),Fiber optic,No,1,1.0,60.74,1019.0,Yes
+CUST-10719,female,1,Yes,No,Kisumu,25-Apr-2022,65,Two year,e-check,No,Yes,Yes,2.0,105.89,6658.37,0
+CUST-11089,Male,0,No,nan,Nairobi,2022/01/21,28,Two year,Bank transfer,None,Yes,TRUE,0.0,78.2,2225.35,No
+CUST-10115,F,1,N,No,Mombasa,01-Aug-2018,37,One year,electronic check,None,NO,nan,1.0,42.03,1443.99,No
+CUST-11015,F,0,No,No,Nairobi,13/02/2018,15,One year,e-check,nan,Yes,nan,2.0,17.98,281.51,1
+CUST-10135,Female,1,Y,No,Nairobi,04-Nov-2019,17,Month-to-month,Electronic check,Fiber optic,No,0,0.0,92.68,1513.56,No
+CUST-10526,Female,1,Y,No,MOMBASA,07-14-2022,52,Month-to-month,Credit card,Fiber Optic,No internet service,Yes,3.0,27.53, ,yes
+CUST-10606,Male,1,N,No,Eldoret,2022-09-20,39,MONTH-TO-MONTH,Electronic check,DSL,nan,No,1.0,58.5,2291.69,Yes
+CUST-10988,Male,Yes,Yes,No,Eldoret,02-Feb-2021,57,Two year,Bank transfer,DSL,nan,0,,101.3,5867.08,No
+CUST-10922,F,nan,no,No,Nairobi,24-Jul-2019,36,1 year,Bank Transfer (automatic),No,No,nan,0.0,80.43,2859.02,No
+CUST-10542,Male,Yes,Yes,Yes,Eldoret,01/01/2019,43,One year,Bank Transfer (automatic),Fiber optic,NO,Yes,0.0,106.72,4493.18,No
+CUST-10078,Female,0,Yes,No,Nairobi,2021/03/31,42,Two year,Bank Transfer (automatic),DSL,nan,Yes,0.0,51.38,2191.12,TRUE
+CUST-10889,Male,1,Yes,No,nan,06/04/2021,34,1 year,Credit card,No,nan,Yes,0.0,58.33,1855.38,yes
+CUST-10027,Female,0,N,No,Eldoret,14/12/2018,70,MONTH-TO-MONTH,Electronic check,DSL,No internet service,TRUE,3.0,81.64,5457.05,yes
+CUST-10962,Male,1,yes,No,nairobi,2023-08-24,37,Two year,Bank transfer,No,Yes,Yes,0.0,95.77,3560.55,No
+CUST-10818,Male,0,no,No,Mombasa,22-Jan-2023,16,month-to-month,electronic check,Fiber optic,No internet service,0,0.0,61.68,942.96,No
+CUST-10593,Female,1,No,No,Kisumu,29/08/2023,24,nan,Credit card,DSL,Yes,No,,95.84,2327.51,Yes
+CUST-10888,Male,No,N,No,Mombasa,2020/07/03,62,1 year,Credit card,No,No internet service,No,0.0,78.59,5099.75,FALSE
+CUST-10935,Male,No,no,No,Mombasa,26/06/2018,45,2 Year,Mailed check,Fiber optic,No,0,0.0,6.53,272.2,FALSE
+CUST-10581,nan,No,Yes,No,Nairobi,07/06/2021,48,Month-to-month,e-check,Fiber Optic,nan,TRUE,3.0,98.81,4682.79,No
+CUST-11156,Male,No,Yes,Yes, Nairobi ,05-16-2022,1,month-to-month,Bank Transfer (automatic),No,No,1,,99.15,98.73,No
+CUST-10618,M,1,Yes,No,MOMBASA,27/07/2023,62,Month-to-month,Electronic check,dsl,nan,1,5.0,88.4,5468.63,No
+CUST-10846,Male,0,No,Yes,MOMBASA,24/01/2020,12,One year,Bank transfer,No,No,No,1.0,60.16,723.67,No
+CUST-10488,FEMALE,1,Y,No,Nairobi,31-Aug-2023,34,Month-to-month,Bank Transfer (automatic),DSL,Yes,Yes,0.0,102.24,3408.79,No
+CUST-10820,M,nan,No,Yes,Kisumu,11-Mar-2018,10,Month-to-month,Mailed check,DSL,No internet service,0,1.0,12.13,113.86,No
+CUST-10131,Male,Yes,Y,nan,Nairobi,17/04/2022,54,Two year,Bank transfer,None,Yes,No,4.0,83.12,4485.04,No
+CUST-10235,female,0,yes,No,nairobi,03-22-2022,51,Month-to-month,Bank Transfer (automatic),DSL,No,Yes,,84.45,4461.3,No
+CUST-10478,FEMALE,0,No,No,Eldoret,2021/06/28,3,nan,Mailed check,DSL,No,0,0.0,45.34,124.91,no
+CUST-10042,Male,Yes,no,No,Mombasa,08-08-2018,53,Month-to-month,Mailed check,None,No,0,2.0,38.4,2043.56,No
+CUST-11020,male,Yes,no,No,Nairobi,2019-11-26,42,One year,Electronic check,DSL,No internet service,nan,1.0,,3865.6,Yes
+CUST-11091,male,0,yes,No,Nairobi,02-25-2024,13,Month-to-month,Credit card,Fiber optic,No,nan,0.0,51.37,658.2,nan
+CUST-10562,Male,0,No,No, Nairobi ,2021-07-07,48,One year,Electronic check,Fiber optic,No internet service,No,0.0,69.78,3464.36,Yes
+CUST-10109,Male,No,N,nan,Mombasa,19/10/2022,59,Month-to-month,Bank Transfer (automatic),Fiber optic,No,nan,0.0,79.72,4605.03,Yes
+CUST-10624,male,1,Yes,No,Nairobi,2019/01/04,26,month-to-month,Bank transfer,Fiber Optic,No internet service,Yes,1.0,70.58,1885.74,Yes
+CUST-10381,male,1,Y,No,Nairobi,03-24-2018,64,One year,e-check,nan,nan,Yes,1.0,62.69,4129.73,No
+CUST-10894,male,0,nan,No,Nairobi,2020/09/05,42,One year,nan,No,Yes,Yes,5.0,96.2,4061.73,Yes
+CUST-10892,M,0,No,No,Nakuru,06-14-2022,0,1 year,Bank Transfer (automatic),No,nan,No,1.0,58.53,0.0,1
+CUST-11134,male,0,Yes,No,nairobi,30-May-2024,31,Month-to-month,Electronic check,None,No,1,4.0,84.05,2477.29,No
+CUST-10796,F,nan,N,Yes,Nairobi,2021-03-04,4,2 Year,Bank Transfer (automatic),nan,NO,No,0.0,55.91,202.76,No
+CUST-10006,Male,1,No,No,Nairobi,13-Oct-2022,69,month-to-month,Bank transfer,Fiber optic,nan,1,2.0,81.15, ,no
+CUST-10197,F,0,No,Yes, Nairobi ,2022-01-15,62,Two year,Mailed check,Fiber optic,No,1,2.0,91.94,5732.33,No
+CUST-10720,F,1,Yes,No,Nairobi,10-13-2020,16,Month-to-month,Mailed check,Fiber optic,No,No,1.0,49.67,766.76,No
+CUST-10609,male,0,Yes,Yes,Eldoret,2019/03/06,54,2 Year,e-check,None,Yes,TRUE,0.0,9.15,509.39,No
+CUST-10633,Female,Yes,Yes,nan,Nakuru,2019-04-20,70,Month-to-month,Mailed check,DSL,Yes,Yes,1.0,19.48,1301.48,nan
+CUST-10936,Male,0,N,No,Mombasa,22/10/2019,10,Two year,Credit card,nan,No,TRUE,1.0,77.73,759.41,No
+CUST-11164,Male,1,No,No,nairobi,01-24-2024,68,2 Year,Credit card,Fiber Optic,Yes,No,3.0,91.95,6565.13,1
+CUST-10949,Female,No,Yes,No,nan,2020/01/15,30,month-to-month,Mailed check,DSL,No internet service,No,1.0,,1174.54,yes
+CUST-10937,F,Yes,no,No,Nakuru,2023-10-01,71,One year,Electronic check,None,Yes,TRUE,0.0,66.16,4527.37,Yes
+CUST-10293,Female,0,No,No,Nairobi,12-09-2019,10,Month-to-month,Electronic check,None,No,0,0.0,19.48,183.05,TRUE
+CUST-11196,nan,0,Yes,Yes,Eldoret,12-19-2023,29,Month-to-month,Mailed check,DSL,nan,nan,1.0,19.48,524.26,No
+CUST-10660,Female,Yes,Yes,Yes,Kisumu,2023/11/13,27,Month-to-month,Mailed check,Fiber Optic,Yes,Yes,1.0,55.69,1507.22,no
+CUST-10330,Female,0,no,nan,Nairobi,11-Feb-2020,56,Month-to-month,e-check,DSL,No,No,0.0,78.2,4532.49,1
+CUST-10832,Male,1,Yes,No,nairobi,26/12/2023,4,Two year,Bank transfer,Fiber Optic,nan,0,2.0,28.47,118.32,Yes
+CUST-11070,Male,0,Yes,No,Kisumu,2018/01/28,38,2 Year,nan,nan,Yes,Yes,1.0,65.26,2356.59,FALSE
+CUST-10733,Female,1,No,No, Nairobi ,2021/12/13,69,One year,Mailed check,dsl,Yes,No,0.0,118.02,7999.25,TRUE
+CUST-10312,Male,nan,No,Yes,Mombasa,2020-01-07,0,Month-to-month,electronic check,Fiber optic,No,No,0.0,30.05,0.0,Yes
+CUST-10784,Male,0,No,No,Mombasa,02/12/2021,38,month-to-month,Bank Transfer (automatic),No,No,No,-1.0,82.79,2993.66,No
+CUST-10577,F,1,Yes,No,Nairobi,07-15-2020,32,Month-to-month,Credit card,No,No,No,1.0,$63.86,1997.44,No
+CUST-11081,Male,1,No,Yes,Kisumu,2018/05/14,57,Month-to-month,e-check,DSL,No,nan,,62.92,N/A,nan
+CUST-10301,Female,1,nan,No,Nairobi,2018-09-07,9,Two year,nan,DSL,No,Yes,0.0,59.09,493.41,No
+CUST-10083,Male,0,Yes,Yes,Kisumu,28/06/2019,51,nan,Bank Transfer (automatic),Fiber optic,No internet service,No,0.0,61.05,2805.96,No
+CUST-10692,Female,No,No,No,Eldoret,2023-01-28,34,nan,Mailed check,Fiber optic,Yes,No,2.0,66.83,2241.4,Yes
+CUST-10411,FEMALE,1,yes,No,Mombasa,2020-12-21,40,Two year,Bank Transfer (automatic),nan,nan,Yes,3.0,11.04,442.24,Yes
+CUST-10809,Male,1,yes,No,Kisumu,2022-11-18,62,1 year,Electronic check,None,No,No,1.0,33.6,1942.46,nan
+CUST-10004,Male,1,yes,Yes,MOMBASA,10/03/2024,0,MONTH-TO-MONTH,Bank transfer,DSL,yes,TRUE,2.0,88.62,N/A,No
+CUST-10051,female,1,nan,No,Nakuru,07/05/2018,6,Month-to-month,Electronic check,DSL,No,Yes,2.0,47.19, ,No
+CUST-10578,Female,0,no,No,Mombasa,02/07/2021,12,1 year,Electronic check,DSL,No,No,2.0,110.96,1336.49,Yes
+CUST-11002,F,1,nan,nan, Nairobi ,02/08/2018,45,Month-to-month,electronic check,Fiber Optic,No,No,0.0,65.1,2996.38,No
+CUST-10744,Male,Yes,Yes,No,Nairobi,2019-08-23,65,Month-to-month,e-check,Fiber Optic,nan,1,,35.25,2251.09,1
+CUST-10656,Male,Yes,yes,nan,Mombasa,2021-07-11,0,One year,Electronic check,DSL,No internet service,No,1.0,$119.23,0.0,Yes
+CUST-10126,M,0,Yes,Yes,Kisumu,18/10/2018,49,nan,Mailed check,DSL,Yes,No,0.0,40.24,1857.23,No
+CUST-10509,female,1,No,No,Nakuru,02-Oct-2022,54,2 Year,Credit card,Fiber Optic,yes,nan,0.0,42.45,2313.14,FALSE
+CUST-10139,nan,0,no,No,Eldoret,2018-12-22,13,2 Year,electronic check,nan,Yes,No,0.0,56.55,763.89,No
+CUST-10753,Female,Yes,No,nan,Eldoret,12-Apr-2022,23,Month-to-month,nan,No,No internet service,FALSE,1.0,71.98,1640.8,1
+CUST-10505,Male,0,Yes,No,Mombasa,26/06/2019,39,2 Year,Electronic check,Fiber Optic,yes,Yes,1.0,95.21, ,No
+,,,,,,,,,,,,,,,,
+CUST-10803,male,0,Y,No, Nairobi ,29/01/2019,71,Two year,Credit card,Fiber optic,Yes,No,3.0,44.08,3029.27,Yes
+CUST-10269,Male,Yes,No,Yes,nan,09/01/2019,13,Month-to-month,Credit card,Fiber Optic,No,FALSE,0.0,126.16,1607.31,No
+CUST-10314,M,0,Yes,nan,Eldoret,2020-06-16,37,Month-to-month,e-check,Fiber optic,Yes,nan,4.0,32.49,1212.35,No
+CUST-10162,male,1,Yes,No,nairobi,2018/03/10,48,1 year,e-check,nan,NO,nan,0.0,66.41,2887.62,Yes
+CUST-10287,Female,1,No,No,Nairobi,2021-09-20,18,Two year,Electronic check,dsl,yes,Yes,1.0,82.35,1338.95,nan
+CUST-10557,Male,1,Y,No,Nairobi,2022/08/04,50,1 year,Credit card,dsl,yes,nan,1.0,$156.3,7054.36,No
+CUST-10255,Female,No,No,Yes,Nairobi,02/11/2018,8,Month-to-month,Bank transfer,Fiber optic,NO,nan,,55.87,415.6,0
+CUST-10169,Female,0,N,Yes,Nairobi,2022-07-06,71,Month-to-month,Bank transfer,No,No,No,4.0,63.37,4131.85,No
+CUST-10574,M,Yes,No,No,Mombasa,2021/08/12,62,One year,Electronic check,Fiber optic,No,0,0.0,71.87,4311.75,No
+CUST-10565,Female,0,no,No,Mombasa,2019/11/22,68,1 year,Bank Transfer (automatic),Fiber optic,No,No,3.0,42.8,2781.6,No
+CUST-10522,FEMALE,0,Y,No,Kisumu,02-08-2021,67,Two year,Bank transfer,dsl,NO,TRUE,2.0,61.31,3826.76,yes
+CUST-10421,female,0,Yes,Yes,nairobi,2019-02-01,64,2 Year,Credit card,DSL,Yes,No,1.0,86.88,5786.37,1
+CUST-10378,M,1,No,Yes,Eldoret,12/07/2020,57,Two year,Electronic check,DSL,Yes,Yes,0.0,82.8,4884.09,No
+CUST-11029,M,0,No,No,Eldoret,2021/03/11,2,Month-to-month,electronic check,None,No,Yes,2.0,61.14,124.46,Yes
+CUST-10170,male,nan,No,No, Nairobi ,2024/01/07,51,nan,Bank transfer,nan,nan,Yes,0.0,103.37,5436.06,No
+CUST-10221,Female,1,N,No,Nakuru,2018/12/20,45,One year,Electronic check,nan,No,1,1.0,117.13,4969.56,nan
+CUST-10099,Male,Yes,No,Yes,Nairobi,07-20-2023,26,month-to-month,Electronic check,None,No,No,,24.0,617.28,0
+CUST-10901,Male,1,nan,No,Nairobi,15-Jun-2020,8,Month-to-month,e-check,No,No,1,2.0,80.31,591.43,No
+CUST-10715,F,Yes,Y,Yes,nairobi,2019/12/27,49,month-to-month,e-check,DSL,No,No,2.0,32.18,1623.34,No
+CUST-10499,nan,1,Yes,Yes,Kisumu,2019/10/30,58,Month-to-month,Bank transfer,DSL,No,1,,78.38,4170.27,No
+CUST-10831,Female,1,yes,No,Mombasa,26/04/2023,21,Two year,Credit card,Fiber optic,No internet service,TRUE,,105.98,2158.4,nan
+CUST-11071,Male,1,no,No,Kisumu,23-Jun-2018,28,2 Year,Electronic check,Fiber optic,Yes,Yes,4.0,6.55,167.69,No
+CUST-10745,F,1,No,No,Eldoret,23/04/2021,3,1 year,Credit card,Fiber optic,No internet service,No,0.0,19.48,60.46,nan
+CUST-10311,Male,Yes,No,Yes, Nairobi ,05-10-2022,8,2 Year,Electronic check,Fiber Optic,No internet service,nan,0.0,$43.21,341.78,No
+CUST-10132,Male,0,Yes,No,MOMBASA,2019-08-09,28,Month-to-month,Bank transfer,No,No,FALSE,4.0,95.58,2685.04,Yes
+CUST-10987,Female,Yes,No,Yes,Nakuru,05-01-2024,5,Two year,Electronic check,Fiber optic,yes,Yes,2.0,104.56,525.08,Yes
+CUST-10349,male,1,yes,Yes,Mombasa,25-Nov-2022,63,2 Year,Electronic check,Fiber Optic,nan,TRUE,0.0,31.95,2072.17,No
+CUST-10007,M,1,Yes,Yes,Mombasa,07-Aug-2020,36,One year,Bank transfer,DSL,Yes,0,3.0,90.53,3317.35,No
+CUST-10206,Male,No,Yes,No,Nairobi,04-17-2023,11,Month-to-month,Bank Transfer (automatic),DSL,nan,TRUE,0.0,58.84,621.05,No
+CUST-11190,Male,1,N,Yes,Nairobi,31-Oct-2019,51,Month-to-month,electronic check,DSL,No,No,4.0,76.64,4096.18,nan
+CUST-10502,Female,0,Yes,No,Nairobi,07-Jan-2021,1,One year,Mailed check,Fiber optic,No,FALSE,4.0,31.35,29.25,No
+CUST-10204,male,1,Yes,Yes,Kisumu,2018-06-30,29,1 year,nan,DSL,nan,1,2.0,31.0,892.59,Yes
+CUST-10586,Male,1,Yes,Yes,Nakuru,12/11/2022,0,2 Year,Credit card,Fiber Optic,NO,FALSE,2.0,83.46,0.0,TRUE
+CUST-11075,Female,1,Y,No,Nairobi,2020/01/20,30,Month-to-month,e-check,DSL,No internet service,TRUE,2.0,29.41,859.24,no
+CUST-10686,Female,0,No,No,nairobi,22/04/2024,17,MONTH-TO-MONTH,Credit card,Fiber optic,Yes,1,1.0,99.08,1751.3,No
+CUST-10881,male,0,Yes,No,nairobi,2018/05/08,26,Month-to-month,Electronic check,Fiber optic,Yes,No,0.0,66.9,1726.28,No
+CUST-10808,Female,0,No,No,Nairobi,2020/04/22,40,One year,Mailed check,nan,No,TRUE,4.0,32.54,1261.02,No
+CUST-10682 ,MALE  ,1,Yes,Yes,Kisumu,2022-08-16,53,2 Year,Bank Transfer (automatic),DSL,No,TRUE,0.0,56.25,3108.64,Yes
+CUST-10028,Female,nan,No,No,Eldoret,2021-07-06,33,Month-to-month,Mailed check,DSL,No internet service,Yes,0.0,99.86,3165.8,No
+CUST-10665,Male,No,Yes,No,nairobi,2018-08-12,19,Month-to-month,Electronic check,No,nan,Yes,0.0,51.5,885.18,nan
+CUST-10448,Female,Yes,No,No,Nakuru,06-Apr-2019,37,MONTH-TO-MONTH,Bank transfer,Fiber optic,No,Yes,1.0,65.97, ,nan
+CUST-10487,Male,1,No,No,Mombasa,17-Feb-2022,16,month-to-month,Mailed check,Fiber optic,No internet service,1,1.0,52.96,770.12,No
+CUST-10904,Female,Yes,Yes,No, Nairobi ,2020-08-16,59,Month-to-month,Bank Transfer (automatic),DSL,No internet service,No,3.0,79.25,4809.77,1
+CUST-10189,Male,1,no,nan,MOMBASA,04/03/2022,19,Month-to-month,Electronic check,DSL,No internet service,1,0.0,42.71,810.89,No
+CUST-10108,Male,0,Y,Yes,MOMBASA,2023-02-13,14,2 Year,Electronic check,None,NO,nan,4.0,91.91,1216.04,0
+CUST-11092,male,0,N,No,Nairobi,08-29-2020,11,Month-to-month,electronic check,Fiber optic,No,Yes,2.0,33.25,329.75,No
+CUST-10380,Male,0,Yes,No,Mombasa,05-17-2018,53,Two year,Bank transfer,No,No internet service,No,-1.0,$19.48,951.32,TRUE
+CUST-10893,Female,1,No,No,Eldoret,2023-08-19,24,2 Year,nan,Fiber optic,NO,FALSE,1.0,46.05,1061.69,yes
+CUST-10377,Male,1,Yes,No,MOMBASA,20-Feb-2019,18,Two year,electronic check,Fiber optic,Yes,No,0.0,71.35,1330.38,No
+CUST-10523,M,0,Yes,nan,Kisumu,08/05/2021,43,MONTH-TO-MONTH,Electronic check,Fiber optic,No,No,0.0,75.05,3041.37,0
+CUST-10022,Male,1,no,Yes,Nairobi,2022/05/11,58,Two year,e-check,No,No,1,0.0,54.91,3283.09,No
+CUST-11040,Female,Yes,No,nan,Nairobi,10-04-2023,35,2 Year,Credit card,No,No internet service,0,1.0,70.07,2472.32,No
+CUST-10854,Male,No,No,No,Nakuru,2020/03/19,60,Month-to-month,Mailed check,Fiber Optic,Yes,nan,2.0,41.78,2562.74,nan
+CUST-11137,Female,1,No,No,Nakuru,07-23-2020,29,2 Year,Electronic check,DSL,No,No,0.0,53.7,1482.73,TRUE
+CUST-10965,Female,nan,yes,No,Nairobi,2024-01-18,28,nan,Mailed check,DSL,Yes,No,2.0,32.13,882.32,FALSE
+CUST-10205,Male,1,No,nan,MOMBASA,2020-09-28,48,One year,nan,None,nan,TRUE,1.0,95.16,4133.94,FALSE
+CUST-10093,Female,1,No,Yes,Nairobi,2021/09/02,63,Month-to-month,Credit card,DSL,No,Yes,4.0,54.52,3410.04,No
+CUST-10583,Female,1,Y,No,Mombasa,05-06-2021,9,month-to-month,Bank Transfer (automatic),Fiber optic,Yes,No,2.0,33.43,273.0,No
+CUST-10224,Male,nan,No,Yes,Mombasa,2021/04/09,11,2 Year,Bank transfer,No,No,0,0.0,21.52,234.08,nan
+CUST-11150,female,1,Y,No,nan,2023/04/23,50,One year,Electronic check,DSL,No,FALSE,1.0,55.87,2927.08,No
+CUST-10587,Male,1,No,No,MOMBASA,04-Nov-2021,70,MONTH-TO-MONTH,Bank Transfer (automatic),Fiber optic,No,Yes,999.0,19.48,1295.69,No
+CUST-10721,Male,0,Yes,nan,MOMBASA,06-18-2022,67,month-to-month,Bank Transfer (automatic),Fiber optic,No,Yes,2.0,96.27,6339.05,1
+CUST-10423,Female,nan,Yes,No,MOMBASA,2022/08/23,10,1 year,e-check,Fiber optic,No,Yes,,79.09,756.38,No
+CUST-10550,Female,1,Y,Yes,Kisumu,19-Oct-2018,9,Two year,Mailed check,DSL,nan,1,4.0,85.95,755.06,No
+CUST-10929,Male,1,yes,Yes,nairobi,08-26-2022,65,Two year,electronic check,DSL,No internet service,Yes,0.0,29.38,1971.46,No
+CUST-11033,Male,No,No,No,MOMBASA,2022/07/13,32,nan,Bank transfer,No,Yes,Yes,1.0,71.57,2369.86,No
+CUST-11182,male,No,No,No,Mombasa,05-09-2023,42,2 Year,Bank transfer,Fiber optic,NO,1,4.0,71.5,2765.49,nan
+CUST-11109,Male,0,Yes,No,nairobi,09/08/2023,41,nan,Bank transfer,No,Yes,0,3.0,74.29,2777.27,Yes
+CUST-10597,Male,0,No,Yes,Nairobi,2018/07/19,17,month-to-month,electronic check,DSL,NO,TRUE,4.0,101.94,N/A,No
+CUST-10856,Male,1,yes,No,nairobi,02/01/2022,26,Month-to-month,Electronic check,Fiber optic,No internet service,TRUE,2.0,38.77,1024.82,No
+CUST-10178,F,1,No,No,Nairobi,27/11/2022,61,nan,Electronic check,dsl,NO,Yes,1.0,71.2,4550.03,No
+CUST-11035,male,1,No,nan,Kisumu,18-Dec-2019,1,2 Year,e-check,Fiber optic,yes,Yes,2.0,93.83,98.28,nan
+CUST-10070,female,1,Yes,Yes,Mombasa,2021/12/07,40,nan,e-check,No,NO,nan,3.0,39.79,1481.11,No
+CUST-11006,male,0,Y,No,MOMBASA,2022-11-19,25,month-to-month,Mailed check,Fiber optic,Yes,0,0.0,56.36,1421.14,TRUE
+CUST-11153,male,No,No,No,Mombasa,2018-12-07,34,One year,Bank transfer,DSL,No,TRUE,0.0,33.87,1065.47,No
+CUST-10649,Female,1,Yes,nan,MOMBASA,30/11/2022,17,nan,Electronic check,Fiber optic,No,Yes,1.0,79.6,1349.93,FALSE
+CUST-10687,Male,0,Yes,No,Mombasa,02-12-2023,37,month-to-month,Electronic check,Fiber Optic,No,nan,0.0,2.87,107.31,No
+CUST-10480,male,0,No,No,Eldoret,2023/11/18,44,Month-to-month,Electronic check,No,NO,nan,4.0,107.55,4933.92,No
+CUST-10128,Male,1,Yes,Yes,Nakuru,2019-02-24,57,One year,nan,Fiber optic,No,No,3.0,77.28,4293.2,No
+CUST-10437,M,0,Yes,No,Nairobi,24-Jun-2018,11,One year,Bank Transfer (automatic),No,Yes,FALSE,3.0,148.69,1498.37,No
+CUST-10918,female,0,Y,Yes,Eldoret,07-21-2022,14,Two year,Electronic check,Fiber optic,nan,TRUE,1.0,125.83, ,Yes
+CUST-10048,Female,No,Yes,No,Kisumu,30-Aug-2022,22,month-to-month,Mailed check,Fiber optic,Yes,Yes,2.0,73.14,1638.29,No
+CUST-10211,male,0,Yes,No,MOMBASA,13-Oct-2020,20,2 Year,Mailed check,No,No internet service,No,0.0,28.68, ,No
+CUST-10883,Male,No,N,No,Mombasa,2020-05-21,38,MONTH-TO-MONTH,Electronic check,Fiber Optic,nan,No,3.0,37.43, ,No
+CUST-10087,male,1,Y,No,Nairobi,05-Jan-2021,29,Month-to-month,electronic check,No,Yes,No,0.0,70.91,1991.29,No
+CUST-10778,female,No,Y,Yes,Eldoret,23/11/2023,54,1 year,Electronic check,Fiber optic,No,No,0.0,82.52,4658.79,nan
+CUST-10246,Female,1,N,nan,Eldoret,01-Jul-2019,68,MONTH-TO-MONTH,nan,DSL,No,nan,3.0,73.65,4962.63,No
+CUST-10537,Male,0,No,No,nairobi,05/04/2024,17,One year,Bank transfer,Fiber optic,Yes,1,,7.61,117.29,No
+CUST-10389,M,Yes,nan,No,Mombasa,02/11/2022,4,Month-to-month,Bank transfer,Fiber optic,No,No,-1.0,58.11,212.67,Yes
+CUST-10680 ,M  ,1,no,Yes,Nairobi,2023-07-31,43,One year,Mailed check,DSL,No,nan,0.0,117.18,4591.1,1
+CUST-11140,M,Yes,Yes,No,MOMBASA,06-08-2022,56,MONTH-TO-MONTH,Electronic check,DSL,No internet service,1,5.0,48.24,2500.55,No
+CUST-10516,Female,0,no,nan,MOMBASA,09-27-2023,29,Month-to-month,electronic check,No,No,FALSE,2.0,51.08,1508.89,no
+CUST-10747,Female,0,yes,No,nairobi,09-Jan-2022,16,One year,Mailed check,DSL,No internet service,0,0.0,88.26,1309.46,No
+CUST-10130,Female,1,yes,Yes,Mombasa,10/05/2021,17,Two year,Mailed check,DSL,Yes,No,0.0,57.54,945.53,No
+CUST-11014,female,Yes,no,Yes, Nairobi ,18-Jul-2023,53,One year,Electronic check,No,Yes,FALSE,2.0,58.11,3145.85,No
+CUST-11038,Male,0,N,No,Kisumu,08-23-2023,3,Two year,Mailed check,nan,Yes,Yes,999.0,71.42,214.6,1
+CUST-10270,M,1,yes,No,MOMBASA,28-Dec-2021,9,One year,Bank transfer,dsl,yes,Yes,0.0,97.92,902.42,No
+CUST-10327,male,0,Yes,No,Mombasa,04-26-2018,71,MONTH-TO-MONTH,Credit card,DSL,Yes,No,0.0,122.32,8786.3,1
+CUST-10816,Female,0,Yes,No,Nairobi,07-21-2020,70,1 year,Mailed check,Fiber optic,No,0,2.0,4.04,259.54,No
+CUST-10845,Female,Yes,Yes,nan,Eldoret,07/08/2019,1,month-to-month,Mailed check,None,Yes,Yes,1.0,92.76,88.87,No
+CUST-10477,Female,1,Yes,Yes,Mombasa,2019-10-14,62,Month-to-month,Mailed check,Fiber optic,No,No,1.0,96.19,6098.68,TRUE
+CUST-10428,Female,0,No,No,MOMBASA,23-Aug-2020,39,1 year,Electronic check,nan,yes,Yes,0.0,78.76,3090.67,No
+CUST-10563,Male,1,nan,No,Nairobi,20-Jan-2018,8,2 Year,Credit card,DSL,No,Yes,1.0,38.32,310.88,No
+CUST-10930,Male,0,yes,Yes,Mombasa,10-Apr-2019,53,Two year,Bank transfer,DSL,No,No,1.0,91.18,4526.43,Yes
+CUST-10727,female,1,Yes,nan,Mombasa,17/03/2024,44,Two year,Bank Transfer (automatic),Fiber optic,No,No,,54.05, ,No
+CUST-10783,Female,1,Yes,No,Eldoret,2022-07-11,68,Two year,Electronic check,Fiber optic,Yes,0,2.0,158.95,9981.18,No
+CUST-10155,Male,No,N,Yes,Mombasa,2018/10/18,52,Two year,electronic check,DSL,Yes,No,2.0,131.27,6308.91,No
+CUST-11185,F,1,No,No,Kisumu,2020-08-05,48,Month-to-month,Electronic check,DSL,No internet service,0,3.0,46.13,N/A,0
+CUST-11108,male,0,Y,No,Nairobi,25-Dec-2019,5,One year,Bank transfer,DSL,Yes,Yes,0.0,38.46,176.59,Yes
+CUST-10824,Female,1,Yes,No,Eldoret,2018-07-06,37,Two year,Bank transfer,No,Yes,nan,0.0,28.41,1034.5,No
+CUST-10445,FEMALE,Yes,No,No,Nairobi,30-Oct-2023,68,MONTH-TO-MONTH,Bank Transfer (automatic),nan,Yes,Yes,1.0,63.52,4164.47,No
+CUST-11054,nan,No,N,No,nan,14/12/2020,50,Month-to-month,Bank transfer,Fiber optic,NO,TRUE,5.0,49.42,2238.83,no
+CUST-10030,male,No,yes,No,Eldoret,25/04/2019,67,MONTH-TO-MONTH,Bank transfer,dsl,Yes,Yes,2.0,$42.62,2971.77,No
+CUST-10620,Male,0,Yes,No,Mombasa,2020-08-18,41,1 year,nan,DSL,Yes,FALSE,2.0,59.9,2218.75,No
+CUST-10837,Female,0,N,No,Kisumu,2024/03/17,9,1 year,Credit card,Fiber optic,Yes,1,0.0,49.28,420.47,No
+CUST-10425,Female,1,Y,No,Nakuru,07-Sep-2018,60,month-to-month,Bank transfer,DSL,yes,1,1.0,16.12,995.38,No
+CUST-11082,Female,1,Yes,nan,Nairobi,23-Nov-2021,57,One year,Electronic check,Fiber optic,yes,0,0.0,88.47,4694.84,Yes
+CUST-10194,Female,0,Yes,Yes,nairobi,2020/12/13,32,Two year,Bank transfer,nan,NO,FALSE,0.0,99.92,3309.3,No
+CUST-10831,Female,1,yes,No,Mombasa,26/04/2023,21,Two year,Credit card,Fiber optic,No internet service,TRUE,,105.98,2158.4,nan
+CUST-11116,Male,0,Yes,No,Kisumu,03/09/2018,2,One year,nan,No,No,nan,,47.51,86.34,nan
+CUST-11169,Male,Yes,Y,No,Mombasa,2022/11/17,33,One year,Electronic check,No,Yes,TRUE,,82.54,2784.98,yes
+CUST-11077,male,1,No,nan,Nairobi,2020/06/28,1,2 Year,Bank transfer,Fiber optic,Yes,Yes,0.0,52.11,52.06,Yes
+CUST-11101,FEMALE,1,Y,Yes,Nakuru,2019/06/22,17,Two year,Electronic check,Fiber optic,No internet service,TRUE,2.0,67.34,1082.44,No
+CUST-10554,F,nan,N,Yes,Kisumu,2022-08-20,9,Month-to-month,electronic check,DSL,nan,No,5.0,76.11,631.66,No
+CUST-10179,Male,1,yes,No,Eldoret,26/08/2018,0,2 Year,electronic check,DSL,No internet service,Yes,0.0,76.64,0.0,No
+CUST-10817,Female,No,Yes,Yes,nan,28-Jul-2022,38,Month-to-month,Credit card,None,yes,No,2.0,107.48,N/A,No
+CUST-10978,Female,1,Yes,nan,Kisumu,2018-01-23,65,2 Year,Credit card,DSL,NO,No,3.0,73.49,4894.88,Yes
+CUST-11102,F,1,nan,No, Nairobi ,2020-07-25,8,2 Year,electronic check,dsl,Yes,nan,0.0,56.88,470.88,Yes
+CUST-10709,male,0,yes,No,Nairobi,2023/02/17,67,month-to-month,Credit card,No,yes,Yes,1.0,71.97,4693.26,No
+CUST-10010,Male,1,yes,No,nan,2018/04/30,0,1 year,Bank transfer,nan,No,TRUE,1.0,65.49, ,No
+CUST-10354,Male,0,N,Yes,Kisumu,06-10-2021,46,Two year,Bank transfer,DSL,No,0,0.0,68.71,3068.66,No
+CUST-10067,M,1,Yes,Yes,Nakuru,2021-11-28,66,MONTH-TO-MONTH,Electronic check,DSL,No,nan,1.0,47.43,2913.59,0
+CUST-11045,male,1,yes,No,Nakuru,23-Oct-2021,55,1 year,electronic check,No,No,Yes,4.0,79.27,4428.25,nan
+CUST-10209,Male,No,Yes,Yes,Mombasa,14-Mar-2024,12,nan,e-check,Fiber Optic,NO,Yes,2.0,$74.36,845.4,No
+CUST-10145,Male,1,No,Yes,Eldoret,2020/10/13,8,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,4.0,88.38,695.12,No
+CUST-10498,nan,nan,No,Yes,Nairobi,2022-05-03,48,Month-to-month,Credit card,Fiber Optic,nan,Yes,0.0,98.95,4582.02,No
+CUST-10415,Female,1,no,Yes,Eldoret,04-Feb-2020,6,One year,e-check,dsl,Yes,No,3.0,80.66,504.88,No
+CUST-10614,F,0,yes,No,Kisumu,13/11/2023,69,One year,electronic check,DSL,NO,No,3.0,50.32,3531.62,No
+CUST-10916,Male,1,No,No,Eldoret,27-Oct-2020,71,Month-to-month,Bank Transfer (automatic),DSL,yes,0,-1.0,82.84,5801.35,No
+CUST-10788 ,FEMALE  ,1,Y,Yes,Mombasa,13-Dec-2023,52,Month-to-month,Electronic check,DSL,No,Yes,3.0,88.29,4573.71,No
+CUST-10925,Male,1,no,No,Eldoret,24/02/2021,46,One year,Electronic check,nan,Yes,TRUE,3.0,43.39,2060.74,No
+CUST-11167,Female,1,yes,Yes,Mombasa,2019/12/27,55,Month-to-month,Bank Transfer (automatic),DSL,No,Yes,1.0,29.17,1649.03,No
+CUST-10092,female,1,no,No,Mombasa,06-Feb-2023,50,MONTH-TO-MONTH,Credit card,None,Yes,FALSE,1.0,17.63,858.65,Yes
+CUST-10549,female,0,N,No,Kisumu,2018/08/08,54,1 year,e-check,Fiber optic,Yes,0,3.0,84.89,4221.53,Yes
+CUST-10214,female,1,No,Yes,Nairobi,2022-03-08,39,Two year,Electronic check,Fiber optic,No,Yes,0.0,91.67,3341.13,No
+CUST-10359,Female,No,Yes,Yes,Mombasa,2021/07/27,71,MONTH-TO-MONTH,Mailed check,Fiber optic,Yes,0,999.0,64.31,4627.11,No
+CUST-10570,Female,1,No,Yes,Nairobi,10-May-2023,60,One year,electronic check,nan,No,No,2.0,30.37,1782.38,No
+CUST-11012,FEMALE,0,Yes,No,Kisumu,11-05-2023,15,Month-to-month,Electronic check,Fiber Optic,No internet service,Yes,3.0,98.44,1337.09,No
+CUST-10195,Female,No,no,No,Eldoret,12-Nov-2018,25,Month-to-month,Bank transfer,Fiber optic,nan,FALSE,0.0,39.54,941.26,1
+CUST-10296,female,1,yes,Yes,Kisumu,01/01/2023,11,nan,electronic check,DSL,nan,nan,2.0,52.95,533.33,No
+CUST-11090,FEMALE,1,Yes,No,Kisumu,29/11/2020,6,Month-to-month,Electronic check,Fiber optic,Yes,No,1.0,90.27,553.17,0
+CUST-11039,Female,0,N,No,nairobi,2021-10-24,19,Two year,Electronic check,Fiber optic,yes,No,1.0,22.28,418.26,No
+CUST-10954,Female,0,Yes,No,MOMBASA,30-Mar-2022,28,nan,e-check,dsl,No,nan,0.0,56.52,1463.77,nan
+CUST-10751,F,0,Yes,No,Nairobi,2020/08/31,8,Two year,Mailed check,None,No,Yes,0.0,59.65,449.18,No
+CUST-10493,Male,0,yes,nan,Eldoret,2023/04/28,61,2 Year,Bank transfer,No,No,Yes,0.0,69.65,3828.5,No
+CUST-10674,Female,Yes,No,No,Eldoret,10/07/2022,45,1 year,Bank transfer,No,NO,Yes,1.0,38.99,1654.63,0
+CUST-10360,Female,1,Yes,No,nairobi,2020/06/23,29,Month-to-month,Bank transfer,No,Yes,No,0.0,37.82,999.11,TRUE
+CUST-10786,Female,Yes,No,nan,nan,09-18-2021,40,One year,Bank transfer,No,Yes,nan,,54.44,1964.97,No
+CUST-10829,Female,1,Yes,No,Kisumu,28-Nov-2022,51,1 year,Electronic check,Fiber Optic,No,No,0.0,56.15,2603.09,No
+CUST-10822,Female,No,Yes,No,Mombasa,2018/01/25,22,Two year,Bank Transfer (automatic),None,Yes,Yes,0.0,56.74,1289.49,no
+CUST-11136,M,1,Yes,No,MOMBASA,10-26-2019,66,One year,Mailed check,Fiber optic,NO,Yes,999.0,66.53,4251.63,No
+CUST-10429,Male,1,Yes,No,Nairobi,2021-05-09,22,Two year,electronic check,nan,No,No,999.0,121.39,2559.23,Yes
+CUST-10385,M,0,Yes,nan,Nakuru,2019-10-22,52,One year,Electronic check,No,No,TRUE,999.0,61.39,3072.57,no
+CUST-10188,Female,nan,Yes,Yes, Nairobi ,27/11/2020,15,Month-to-month,electronic check,Fiber Optic,Yes,No,1.0,61.92,964.7,yes
+CUST-10592,Male,1,No,No,Mombasa,2020-05-15,53,Month-to-month,electronic check,DSL,No,Yes,4.0,91.69,4623.94,No
+CUST-11000,Male,nan,Yes,Yes, Nairobi ,06-29-2022,0,MONTH-TO-MONTH,Bank Transfer (automatic),None,NO,nan,1.0,78.39,0.0,No
+CUST-10521,Female,0,no,No,Nairobi,02-06-2021,55,month-to-month,Mailed check,No,yes,TRUE,0.0,30.5, ,Yes
+CUST-10086,female,0,No,nan,Eldoret,28/06/2023,70,month-to-month,electronic check,No,Yes,No,2.0,91.41,6543.78,No
+CUST-10034,FEMALE,1,nan,Yes,Mombasa,2019/07/19,1,Month-to-month,Bank transfer,nan,Yes,Yes,2.0,147.04,140.52,No
+CUST-10199,female,Yes,Yes,No,Mombasa,11-15-2019,51,One year,e-check,No,nan,0,1.0,56.39,2975.18,0
+CUST-10558,female,0,Yes,nan,nairobi,18/02/2023,20,Month-to-month,Mailed check,No,No internet service,Yes,1.0,66.17,1278.43,No
+CUST-10951,male,0,No,Yes,Nairobi,11-18-2019,14,Two year,Electronic check,No,No internet service,1,2.0,46.07,650.03,Yes
+CUST-11123,M,0,Yes,No,nan,23-Mar-2018,56,Month-to-month,nan,No,No,Yes,2.0,72.96,3758.98,No
+CUST-10347,Male,1,Yes,No,Mombasa,05-21-2021,51,month-to-month,Mailed check,DSL,Yes,TRUE,0.0,60.27,2990.73,No
+CUST-10468,Male,0,Yes,No,Kisumu,22/07/2020,24,MONTH-TO-MONTH,electronic check,dsl,No,nan,1.0,25.18,571.26,No
+CUST-10400,Male,0,no,No,Mombasa,2019-09-22,6,One year,Credit card,Fiber optic,No internet service,0,1.0,75.6,461.67,TRUE
+CUST-10045,male,1,No,Yes,MOMBASA,2022/04/22,17,Two year,Credit card,dsl,Yes,1,,$38.41,622.4,No
+CUST-10943,M,0,Yes,Yes,nairobi,2021-03-07,62,Month-to-month,Credit card,None,No,No,0.0,77.76,4548.0,No
+CUST-11052,F,1,yes,No,Nakuru,2021/12/17,64,1 year,Bank Transfer (automatic),DSL,yes,No,1.0,92.72,5735.62,nan
+CUST-10853,F,No,Yes,No,Nakuru,2020-10-23,23,1 year,Mailed check,nan,Yes,Yes,5.0,74.67,1578.29,No
+CUST-10116,M,1,Yes,No,Eldoret,05/06/2021,40,Month-to-month,Mailed check,Fiber optic,No,Yes,2.0,74.59,3077.42,No
+CUST-10874,Male,No,Y,No,Nairobi,2024-03-09,38,Month-to-month,Electronic check,No,yes,No,0.0,19.48,N/A,No
+CUST-10805,female,Yes,Y,No,Kisumu,2018-01-31,70,Month-to-month,Credit card,dsl,Yes,No,1.0,104.29,6716.33,No
+CUST-10000,Female,Yes,No,Yes,Mombasa,2019-04-17,18,MONTH-TO-MONTH,Bank transfer,DSL,No,0,0.0,52.16,N/A,No
+CUST-11100,Male,No,Yes,Yes,Nakuru,2020/01/07,32,Month-to-month,Bank Transfer (automatic),None,Yes,1,0.0,69.38,2213.21,No
+CUST-10596,male,Yes,Yes,Yes,Kisumu,2020/11/13,20,Month-to-month,Credit card,dsl,No internet service,No,0.0,73.65,1417.57,No
+CUST-11105,Male,1,yes,No,MOMBASA,10/04/2022,28,Month-to-month,Electronic check,DSL,Yes,Yes,1.0,15.1, ,No
+CUST-10005,Male,Yes,yes,Yes,Eldoret,2021/09/17,51,nan,Credit card,DSL,No,No,0.0,22.59,1129.72,no
+CUST-10908,Male,0,No,No,MOMBASA,2018-07-10,35,Two year,Credit card,DSL,No,No,0.0,80.34,2944.46,No
+CUST-11048,F,1,No,No,Nairobi,04-22-2019,53,MONTH-TO-MONTH,e-check,Fiber Optic,Yes,No,0.0,40.78,1963.24,No
+CUST-10602,Male,1,Yes,Yes,Eldoret,2019/05/22,64,month-to-month,e-check,Fiber optic,Yes,nan,0.0,47.43,2742.91,FALSE
+CUST-10101,male,No,no,No,Eldoret,2021/10/15,63,Month-to-month,e-check,Fiber Optic,nan,No,0.0,$96.85,5550.61,No
+CUST-10506,F,1,nan,nan,MOMBASA,04/02/2018,47,One year,Credit card,Fiber optic,yes,nan,2.0,15.66,770.66,No
+CUST-10039,Female,0,Yes,Yes,Nakuru,06-29-2023,21,MONTH-TO-MONTH,electronic check,Fiber Optic,No internet service,Yes,1.0,$127.3,2681.4,No
+CUST-10819,Female,1,no,Yes,Eldoret,11-09-2022,44,2 Year,electronic check,No,yes,Yes,1.0,119.95,4869.94,No
+CUST-10431,female,0,yes,Yes,Eldoret,2023/08/19,60,One year,electronic check,Fiber optic,Yes,No,3.0,70.1,4349.29,No
+CUST-10016,Female,0,No,No,nairobi,2019/02/21,39,One year,Bank Transfer (automatic),None,NO,No,,$20.57,762.4,No
+CUST-10991,male,No,N,Yes,Nairobi,31/05/2023,65,Two year,Electronic check,DSL,Yes,0,1.0,53.61,3200.06,Yes
+CUST-10427,F,1,Yes,Yes,Nairobi,03-Jan-2024,22,Two year,Electronic check,nan,No,Yes,4.0,87.34,1737.07,No
+CUST-10452,Female,0,Yes,No,Mombasa,2024-04-23,70,Two year,Electronic check,Fiber Optic,No,No,5.0,72.68,5217.8,FALSE
+CUST-10871,Male,1,Yes,nan,Eldoret,20-May-2023,63,Month-to-month,Mailed check,nan,yes,1,0.0,9.42,616.88,1
+CUST-10148,Male,nan,No,No,Nairobi,2023/10/22,18,Two year,Credit card,Fiber optic,No,No,1.0,46.36,867.46,No
+CUST-10124,Male,nan,Y,No,Nakuru,09-May-2019,67,Two year,Credit card,Fiber optic,Yes,0,999.0,78.12,4798.01,Yes
+CUST-10177,Female,1,yes,No,Nairobi,09-28-2018,53,month-to-month,Credit card,DSL,nan,nan,5.0,15.99,885.94,0
+CUST-10136,Female,0,no,No,nairobi,09/12/2021,41,Two year,Mailed check,Fiber optic,yes,0,0.0,127.55, ,No
+CUST-10336,M,0,nan,No,Kisumu,27-Nov-2023,56,Month-to-month,Mailed check,No,Yes,No,0.0,78.77,4007.03,FALSE
+CUST-10782,Male,1,No,No,MOMBASA,2024/02/03,11,Month-to-month,Credit card,No,nan,FALSE,5.0,44.81,504.76,No
+CUST-10118,F,0,yes,No,Nairobi,2019-01-25,39,Month-to-month,e-check,Fiber optic,NO,No,1.0,51.75,1874.58,No
+CUST-10635,Female,1,Yes,No, Nairobi ,21/07/2019,35,2 Year,Credit card,Fiber optic,Yes,Yes,3.0,68.2,2277.55,yes
+CUST-10568,F,1,N,No,Mombasa,12-Nov-2022,61,2 Year,Credit card,No,No internet service,No,3.0,75.71,4267.37,No
+CUST-11160,M,0,No,No,Eldoret,28/11/2023,63,month-to-month,Bank Transfer (automatic),DSL,nan,No,5.0,60.53,3667.11,No
+CUST-10944,Male,1,No,No,Mombasa,06-Jun-2020,63,nan,Mailed check,No,No,Yes,4.0,68.59,4407.33,nan
+CUST-10064,Male,0,yes,No,MOMBASA,24/02/2019,28,2 Year,Mailed check,DSL,No internet service,nan,1.0,,N/A,Yes
+CUST-10884,female,1,No,Yes,MOMBASA,03-09-2024,45,Month-to-month,Mailed check,Fiber optic,nan,FALSE,0.0,41.8,1845.94,FALSE
+CUST-11068,Female,0,Y,No,Mombasa,2019-03-13,43,2 Year,nan,No,No,1,3.0,38.61,1698.47,No
+CUST-10112,F,1,No,No,Nakuru,01-18-2019,24,Month-to-month,Credit card,dsl,No internet service,No,3.0,65.91,1515.9,No
+CUST-10192,F,0,No,No,Nakuru,10-25-2022,25,Two year,e-check,No,Yes,Yes,1.0,103.0,2368.21,No
+CUST-10807,F,Yes,no,Yes,nairobi,2022-10-04,69,Two year,Bank transfer,No,No,Yes,1.0,87.98,5698.28,No
+CUST-10393,female,0,Yes,Yes,Kisumu,18-Feb-2020,12,Month-to-month,e-check,Fiber optic,yes,No,1.0,103.64,1157.8,0
+CUST-10688,female,Yes,No,No,Eldoret,2022-01-28,58,nan,Credit card,nan,No,0,1.0,67.1,3907.75,No
+CUST-10591,male,Yes,Y,No,nan,07/07/2020,19,Month-to-month,Electronic check,DSL,No internet service,FALSE,2.0,77.77,1352.86,No
+CUST-11111,Male,No,Yes,No,Mombasa,17-Jul-2021,3,2 Year,Bank Transfer (automatic),DSL,No,FALSE,2.0,11.79,33.99,No
+CUST-10897,F,1,Yes,Yes,Eldoret,15/10/2019,50,MONTH-TO-MONTH,Mailed check,Fiber Optic,No,TRUE,,$69.89,3169.31,No
+CUST-10794,Male,Yes,No,nan,nairobi,10-Apr-2019,34,MONTH-TO-MONTH,Bank Transfer (automatic),No,yes,No,2.0,50.81,1582.26,No
+CUST-10913,Female,No,Yes,No,Nairobi,14-Dec-2019,4,Two year,Electronic check,Fiber optic,No,No,0.0,42.39,170.11,0
+CUST-10041,Female,Yes,No,nan,Mombasa,12-Jul-2021,0,Month-to-month,Electronic check,No,NO,0,2.0,39.95,0.0,No
+CUST-10358,FEMALE,No,no,Yes,Nairobi,13/05/2018,17,2 Year,Bank transfer,Fiber optic,No internet service,Yes,1.0,56.12,914.33,yes
+CUST-10297,Male,1,No,No,Nairobi,2018/05/22,1,Month-to-month,Credit card,nan,NO,No,0.0,94.22,91.22,No
+CUST-11005,male,No,Y,No,Eldoret,2023/04/16,44,nan,Credit card,nan,No,No,0.0,51.53,N/A,No
+CUST-10790,Male,Yes,No,Yes,Eldoret,04-15-2019,12,MONTH-TO-MONTH,Electronic check,Fiber optic,No,nan,0.0,45.48,515.97,No
+CUST-10465,Female,No,No,Yes,Nakuru,10-15-2021,3,One year,electronic check,Fiber optic,No,nan,4.0,83.46,247.75,No
+CUST-10410,Female,No,Yes,Yes,MOMBASA,13-Apr-2023,51,Month-to-month,Electronic check,None,No internet service,1,0.0,104.04,5234.9,No
+CUST-11132,Male,1,No,No, Nairobi ,17/08/2019,44,Two year,nan,DSL,No,Yes,0.0,107.89,4403.77,yes
+CUST-10729,Male,0,Y,No, Nairobi ,04-05-2021,50,2 Year,Mailed check,Fiber Optic,No,No,1.0,38.18,1910.64,nan
+CUST-10707,M,1,Yes,No,Nairobi,2018/07/10,37,2 Year,Electronic check,Fiber Optic,No,Yes,3.0,101.78,N/A,Yes
+CUST-10763,female,1,No,No,Nairobi,2019-12-28,55,month-to-month,Credit card,Fiber Optic,No internet service,FALSE,2.0,51.56,2964.9,No
+CUST-10762,Male,No,No,No,nan,19-Apr-2021,34,Two year,Mailed check,DSL,nan,Yes,,87.85,2753.97,No
+CUST-11061,nan,1,Yes,No,Nakuru,07/01/2021,52,month-to-month,Bank transfer,nan,yes,No,0.0,22.31,1175.79,no
+CUST-10685,Female,1,yes,No,nan,2021/06/01,35,Month-to-month,electronic check,dsl,No internet service,TRUE,0.0,44.84,1643.38,No
+CUST-10420,female,1,N,No,Kisumu,10/09/2018,69,Two year,Electronic check,No,No,nan,1.0,117.99,8273.0,No
+CUST-10806,F,1,Y,nan,Nairobi,13/05/2020,65,MONTH-TO-MONTH,Bank Transfer (automatic),Fiber optic,Yes,TRUE,1.0,72.03,4901.58,0
+CUST-10850,Male,1,No,No,Nairobi,27-Feb-2024,52,Month-to-month,electronic check,DSL,No,TRUE,,85.73,4021.25,No
+CUST-11031,Female,0,nan,No,Mombasa,06/02/2021,48,2 Year,Bank Transfer (automatic),nan,Yes,No,0.0,36.57,1589.72,1
+CUST-10457,Female,0,Yes,Yes,Nairobi,2023-04-22,14,2 Year,Electronic check,No,No,TRUE,0.0,108.62,1414.11,Yes
+CUST-10111,Male,No,N,No,Nairobi,10-14-2019,62,Month-to-month,Bank transfer,No,No internet service,No,0.0,113.43,7383.94,No
+CUST-10590,Male,0,Yes,No,Mombasa,20/03/2018,55,month-to-month,Mailed check,DSL,No,No,2.0,48.98,2510.59,FALSE
+CUST-10617,Male,Yes,No,No, Nairobi ,2018/06/11,6,MONTH-TO-MONTH,electronic check,No,yes,TRUE,5.0,116.1,664.26,Yes
+CUST-10969,Female,0,yes,No,nan,24/10/2022,71,nan,Mailed check,Fiber optic,No,Yes,2.0,55.47,4105.71,TRUE
+CUST-10637,Male,0,nan,No,Nakuru,2022/11/28,44,Month-to-month,Credit card,DSL,No internet service,Yes,0.0,62.4,2872.48,No
+CUST-10102,Female,0,No,No,Nakuru,2019/06/19,58,Month-to-month,Credit card,None,Yes,1,2.0,7.8,456.96,No
+CUST-10454,Male,0,Yes,No,nairobi,09-Nov-2021,71,Month-to-month,Mailed check,None,nan,FALSE,0.0,30.6,2279.17,No
+CUST-11199,Male,1,yes,No,Eldoret,07-14-2019,19,One year,electronic check,Fiber optic,No,TRUE,2.0,87.73,1561.3,No
+CUST-11069,Male,1,Yes,No,Nairobi,18-Nov-2018,46,Month-to-month,Credit card,Fiber optic,nan,1,1.0,70.39, ,No
+CUST-11187,Male,1,no,nan,Mombasa,12-Feb-2020,65,Month-to-month,Electronic check,Fiber optic,Yes,Yes,,30.23,1880.34,No
+CUST-10742,female,Yes,No,No,Kisumu,29/12/2020,6,One year,Electronic check,DSL,No,FALSE,,24.57,152.39,nan
+CUST-10667,Male,0,nan,Yes,Nakuru,07-Apr-2023,48,1 year,Electronic check,DSL,Yes,1,4.0,89.2,4025.29,No
+CUST-11041,female,0,No,No,Nairobi,2024/01/13,31,1 year,Electronic check,Fiber optic,No internet service,0,0.0,106.66,3185.07,No
+CUST-10718,Male,1,Yes,No,Nakuru,2021/08/11,17,Two year,Bank transfer,dsl,Yes,TRUE,0.0,118.38,1815.77,No
+CUST-10068,Male,1,No,Yes,MOMBASA,2022-12-04,28,One year,electronic check,DSL,No,No,-1.0,121.41,3409.29,no
+CUST-10616,Male,0,no,Yes,Nairobi,24/04/2021,18,nan,Bank transfer,dsl,NO,0,4.0,81.15,1522.52,No
+CUST-10546,Male,0,No,Yes,Kisumu,2020/12/03,33,2 Year,electronic check,DSL,No,No,,25.0,775.17,nan
+CUST-11168,Male,0,no,No,Nairobi,2023/02/14,42,1 year,e-check,DSL,Yes,No,-1.0,58.75,2588.29,No
+CUST-11106,Female,0,nan,No,MOMBASA,21/08/2019,24,One year,Credit card,Fiber Optic,No,nan,2.0,42.23,952.02,No
+CUST-10723,female,1,No,No,Mombasa,01/07/2019,61,1 year,electronic check,dsl,No,Yes,,48.38,3011.25,No
+CUST-10741,Female,0,N,Yes,Nairobi,20/08/2018,16,Two year,Bank Transfer (automatic),No,Yes,No,2.0,21.28,313.9,nan
+CUST-10252,M,No,No,No,Mombasa,05-29-2022,22,Month-to-month,Electronic check,dsl,No,No,0.0,18.47,372.59,FALSE
+CUST-10777,female,1,N,No,nairobi,10-26-2018,21,One year,Bank transfer,DSL,No,No,1.0,56.8,1199.11,No
+CUST-11103,F,0,Yes,No,Mombasa,10/01/2021,61,month-to-month,Bank transfer,No,No,0,0.0,65.48,3950.45,No
+CUST-10134,FEMALE,nan,no,Yes,MOMBASA,2018/02/04,16,Month-to-month,Electronic check,dsl,No,Yes,4.0,46.62,675.11,Yes
+CUST-11049,Male,0,Yes,Yes,Nairobi,04-Oct-2018,35,2 Year,electronic check,Fiber optic,Yes,nan,0.0,19.54,697.68,No
+CUST-11018,F,No,Yes,No,Mombasa,2023/09/23,64,One year,Electronic check,dsl,No internet service,0,4.0,67.29,4433.91,No
+CUST-10891,M,nan,Y,No,Eldoret,2023-09-22,27,2 Year,Electronic check,DSL,yes,No,0.0,59.43,1505.9,TRUE
+CUST-10127,M,Yes,N,Yes,Nakuru,2022-04-19,39,Month-to-month,Mailed check,Fiber optic,nan,No,1.0,45.12,1647.33,No
+CUST-11009,Female,No,Yes,No,Eldoret,2018/11/24,34,2 Year,Bank transfer,Fiber optic,Yes,0,2.0,7.55,257.61,No
+CUST-11133,Male,1,Yes,nan,Eldoret,13-Oct-2021,8,2 Year,Bank transfer,None,Yes,1,0.0,57.21,445.7,No
+CUST-11037,female,0,No,No,Eldoret,2024-04-07,31,month-to-month,Electronic check,Fiber Optic,Yes,1,3.0,41.03,1280.17,FALSE
+CUST-10237,Male,Yes,no,Yes,Kisumu,11/12/2023,70,Month-to-month,Mailed check,DSL,No,No,0.0,60.1,3804.34,Yes
+CUST-11127,Female,0,no,No,Nairobi,03-11-2021,7,month-to-month,Bank Transfer (automatic),DSL,Yes,Yes,0.0,33.08,214.77,No
+CUST-10792,Female,1,N,No, Nairobi ,2020-09-25,39,Two year,e-check,dsl,No,TRUE,3.0,93.35,3542.01,no
+CUST-10868,M,0,yes,nan,Eldoret,26-Jun-2020,47,2 Year,Bank transfer,Fiber optic,yes,1,0.0,77.32,3680.75,No
+CUST-10683,male,Yes,No,Yes,Nairobi,2024/04/01,33,2 Year,Credit card,Fiber Optic,No internet service,No,4.0,53.09,1767.2,No
+CUST-10055,F,1,Yes,Yes,nan,20-Nov-2019,35,One year,Bank transfer,Fiber Optic,Yes,1,0.0,99.68,3507.4,No
+CUST-10314,M,0,Yes,nan,Eldoret,2020-06-16,37,Month-to-month,e-check,Fiber optic,Yes,nan,4.0,32.49,1212.35,No
+CUST-10105,Male,No,Yes,No,Mombasa,12-Feb-2019,35,month-to-month,electronic check,Fiber optic,No,No,0.0,62.89,2049.84,No
+CUST-10163,Female,1,Yes,Yes,Nairobi,2018-10-04,55,2 Year,Electronic check,None,No internet service,FALSE,0.0,55.94,3205.7,Yes
+CUST-10963,Female,No,Yes,Yes,Nairobi,17-Jan-2019,30,Month-to-month,Mailed check,Fiber optic,No,nan,3.0,67.38,2029.14,No
+CUST-10638,Male,No,Yes,No,Mombasa,2021-01-03,3,Month-to-month,electronic check,Fiber optic,No,nan,2.0,,298.11,TRUE
+CUST-10636,Female,0,No,Yes,Eldoret,09-08-2021,39,Month-to-month,electronic check,Fiber optic,Yes,FALSE,0.0,19.67,780.57,no
+CUST-10746,Female,1,N,No,Mombasa,2024-01-26,9,2 Year,Electronic check,No,Yes,No,1.0,90.25,767.57,TRUE
+CUST-11055,Female,1,Yes,Yes,Nairobi,2021-03-22,21,1 year,Electronic check,None,No internet service,Yes,5.0,59.1,1270.97,No
+CUST-10760,Male,0,No,Yes,Mombasa,2024/02/17,47,Month-to-month,Bank transfer,dsl,NO,0,3.0,,1191.73,No
+CUST-10518,nan,nan,No,Yes,Mombasa,03-03-2021,66,month-to-month,nan,None,No,FALSE,0.0,56.03,3556.45,nan
+CUST-10675,nan,1,Y,No,Nakuru,19-Nov-2018,31,Month-to-month,electronic check,None,Yes,1,0.0,60.96,1958.87,No
+CUST-10847,nan,Yes,No,No,Eldoret,01/11/2020,40,One year,Bank transfer,Fiber Optic,No internet service,FALSE,1.0,73.04,3022.72,No
+CUST-11178,female,1,no,Yes,Kisumu,14/11/2023,56,1 year,Mailed check,nan,No internet service,1,2.0,33.01,1806.52,No
+CUST-10555,Female,No,yes,Yes,Kisumu,10/09/2019,9,One year,Bank Transfer (automatic),No,No,Yes,1.0,39.29,342.44,no
+CUST-10543,male,0,no,No,Nakuru,26/12/2021,6,Two year,e-check,DSL,Yes,TRUE,3.0,76.89,431.05,Yes
+CUST-10774,female,0,Yes,No,Nairobi,2018/07/28,65,Month-to-month,Electronic check,Fiber Optic,No internet service,TRUE,2.0,109.5,6540.64,no
+CUST-10612,male,0,No,No,MOMBASA,01/08/2023,55,MONTH-TO-MONTH,Credit card,dsl,No,TRUE,0.0,54.17,2809.2,No
+CUST-10697,Female,0,Yes,Yes,Mombasa,2022-03-12,38,1 year,Electronic check,Fiber optic,No,1,0.0,151.33,5327.96,No
+CUST-10938,Male,0,No,Yes,Kisumu,2019-08-25,7,One year,Credit card,Fiber optic,No,nan,1.0,28.66,207.36,TRUE
+CUST-10406,Female,0,no,No,Mombasa,27/04/2020,31,nan,Mailed check,nan,Yes,No,2.0,78.13,2343.13,No
+CUST-11079,FEMALE,0,No,No,Nakuru,24-Nov-2023,13,Two year,Credit card,nan,NO,No,0.0,71.32,N/A,No
+CUST-10989,M,1,yes,No, Nairobi ,14-Apr-2020,69,MONTH-TO-MONTH,Bank Transfer (automatic),None,No internet service,TRUE,3.0,72.09,4508.83,Yes
+CUST-10446,nan,0,no,No,Nakuru,2018/02/20,57,One year,nan,Fiber optic,NO,Yes,,32.72,1907.75,No
+CUST-10479,Female,1,Yes,Yes,Nairobi,11/07/2022,40,One year,e-check,Fiber Optic,nan,1,0.0,61.93,2297.4,yes
+CUST-10993,Female,1,No,No, Nairobi ,22-Mar-2024,1,2 Year,e-check,Fiber optic,No,No,5.0,38.76,37.41,No
+CUST-10698,Male,1,Yes,No,Eldoret,07/07/2018,63,One year,Bank transfer,Fiber optic,Yes,Yes,5.0,56.57, ,No
+CUST-11095,Male,0,Yes,No,Nairobi,24-Jan-2020,42,MONTH-TO-MONTH,e-check,Fiber optic,No,Yes,5.0,$85.16, ,Yes
+CUST-10261,nan,1,N,No,Mombasa,2019/05/10,20,Month-to-month,Electronic check,DSL,Yes,No,,26.73,505.94,No
+CUST-10294,Male,1,nan,No,Mombasa,29/05/2020,62,Month-to-month,Credit card,Fiber Optic,No internet service,No,3.0,14.84,858.7,No
+CUST-10615,F,nan,No,No,Nairobi,06-Jan-2022,65,Month-to-month,e-check,Fiber optic,No internet service,FALSE,1.0,88.32,5376.23,No
+CUST-10914,Female,1,Yes,No,Nairobi,03-31-2022,60,Two year,Credit card,No,No,TRUE,0.0,76.76,4631.94,No
+CUST-10648,female,No,No,No,Nairobi,2023/06/01,68,month-to-month,Electronic check,DSL,No internet service,Yes,2.0,55.68,3839.14,Yes
+CUST-10613,Male,0,No,Yes,nairobi,03-29-2020,54,2 Year,Electronic check,None,Yes,Yes,0.0,53.87,3018.31,Yes
+CUST-10159,female,1,No,No,nairobi,09-20-2022,18,month-to-month,Bank Transfer (automatic),nan,No,No,0.0,72.73,1362.45,No
+CUST-10838,Female,0,yes,nan,Nairobi,2019-08-03,41,1 year,e-check,DSL,No internet service,FALSE,2.0,84.34,3548.1,No
+CUST-10758,F,1,Y,No,Nakuru,20/12/2022,67,Month-to-month,Bank transfer,nan,NO,1,2.0,53.64,3440.99,No
+CUST-10333,Male,0,N,Yes, Nairobi ,2018-06-05,58,Month-to-month,Mailed check,DSL,No internet service,nan,3.0,79.55,4578.49,No
+CUST-10279,female,1,No,Yes,Kisumu,2018-02-18,61,2 Year,Electronic check,Fiber optic,NO,No,0.0,92.88,5841.64,No
+CUST-11146,female,1,Yes,Yes,Mombasa,2020-10-27,2,1 year,Credit card,No,Yes,nan,3.0,85.2,159.72,TRUE
+CUST-10533,Female,1,No,No,Nairobi,06/11/2021,36,Two year,Mailed check,DSL,Yes,Yes,0.0,92.06,3147.44,No
+CUST-11056,female,1,No,No,nan,06-23-2022,52,One year,Credit card,Fiber optic,Yes,No,4.0,9.32,480.35,No
+CUST-10014,Male,1,No,No,Nairobi,04-22-2020,60,Month-to-month,Mailed check,No,No internet service,No,0.0,96.83,5937.43,Yes
+CUST-10934,Male,Yes,N,No, Nairobi ,02/04/2018,61,nan,e-check,DSL,Yes,No,5.0,127.88,7812.07,No
+CUST-10392,Female,0,No,No,Kisumu,18/09/2021,53,One year,electronic check,Fiber optic,yes,No,0.0,55.15,2740.36,Yes
+CUST-10422,Male,1,yes,No,nairobi,2021/11/09,3,nan,Credit card,DSL,No,1,1.0,15.41,42.59,No
+CUST-11064,Female,1,Yes,No,Nairobi,09-18-2020,17,month-to-month,Mailed check,Fiber Optic,No,Yes,0.0,57.82,1024.86,no
+CUST-11179 ,FEMALE  ,Yes,No,Yes,Nakuru,11-09-2021,23,Month-to-month,Bank transfer,Fiber optic,No,No,4.0,40.42,933.13,No
+CUST-10955,Female,0,Yes,No,Eldoret,2019-06-26,35,1 year,Electronic check,nan,Yes,Yes,0.0,56.81,2038.54,Yes
+CUST-10852,Male,0,yes,No, Nairobi ,2021-04-05,19,2 Year,Electronic check,Fiber optic,No internet service,No,2.0,72.38,1264.95,Yes
+CUST-10236,Male,0,nan,nan,Eldoret,02/03/2019,50,month-to-month,Credit card,nan,Yes,1,0.0,29.06,1342.49,No
+CUST-10466,Male,0,No,Yes,Nairobi,06-27-2021,17,Month-to-month,e-check,nan,nan,nan,2.0,123.85,2017.75,No
+CUST-10291,Male,1,No,No, Nairobi ,2023-07-26,7,Month-to-month,Bank transfer,No,NO,nan,2.0,43.78,302.35,No
+CUST-10233,Female,1,Yes,No,Mombasa,2021-11-19,17,Month-to-month,e-check,DSL,No,1,,131.86,2138.15,No
+CUST-10921,Female,1,Yes,No,Mombasa,2018/01/28,15,month-to-month,Electronic check,No,Yes,Yes,1.0,18.96,288.48,Yes
+CUST-10409,Male,1,no,Yes,Nakuru,17-Jun-2021,4,Two year,Credit card,DSL,No,No,2.0,76.44,290.12,No
+CUST-10909,Female,nan,No,nan,Nairobi,2021-08-20,48,month-to-month,Mailed check,nan,Yes,Yes,0.0,52.42,2508.02,1
+CUST-10319,Male,No,Yes,No,Nairobi,15/02/2019,61,Month-to-month,Mailed check,DSL,No,No,0.0,85.26,4821.39,Yes
+CUST-10971,F,0,No,No,Nakuru,2021/12/06,41,1 year,Bank transfer,None,Yes,FALSE,2.0,85.07,3212.05,no
+CUST-10880,Male,0,No,Yes,Mombasa,2018/03/18,57,One year,nan,dsl,No,1,0.0,78.21,4443.38,0
+CUST-10730,Male,1,Y,Yes,Mombasa,28/06/2019,33,2 Year,Credit card,Fiber optic,No,Yes,0.0,111.96,3702.0,No
+CUST-11080,female,0,Yes,Yes,Mombasa,2023/05/14,58,Month-to-month,Bank transfer,No,No,FALSE,,20.84,1187.79,No
+CUST-10708,Male,0,No,No,Nakuru,20-May-2019,54,Two year,Electronic check,DSL,yes,No,0.0,19.48,1023.96,Yes
+CUST-10059,Female,1,No,nan,Nakuru,04-13-2019,68,nan,Electronic check,No,Yes,1,3.0,52.28,3589.1,No
+CUST-10980,Female,0,No,nan,Nairobi,2023-10-30,26,One year,e-check,DSL,No internet service,Yes,2.0,75.89,1845.65,No
+CUST-10654,Female,No,yes,Yes,Mombasa,2022-12-11,29,Two year,Electronic check,dsl,No,nan,0.0,85.87,2278.41,Yes
+CUST-10461,male,1,Yes,Yes,Kisumu,06-10-2022,53,One year,electronic check,Fiber Optic,No,No,0.0,90.32,4735.4,0
+CUST-11124,male,No,Yes,Yes,Mombasa,05-12-2019,67,One year,Electronic check,dsl,No internet service,Yes,2.0,73.02,4614.06,No
+CUST-10534,female,0,no,No,Nakuru,30-Dec-2023,18,nan,Electronic check,DSL,No,TRUE,1.0,104.76,1838.66,No
+CUST-10628,Male,Yes,yes,No,Nairobi,17-Dec-2020,61,month-to-month,Electronic check,nan,Yes,Yes,0.0,47.93,2945.01,Yes
+CUST-11032,Male,No,no,No,Mombasa,07-Mar-2020,25,Month-to-month,Bank transfer,None,No internet service,0,4.0,13.71,333.78,No
+CUST-10682,Male,1,Yes,Yes,Kisumu,2022-08-16,53,2 Year,Bank Transfer (automatic),DSL,No,TRUE,0.0,56.25,3108.64,Yes
+CUST-11093,Female,1,N,No,Nairobi,2023/04/15,4,2 Year,Electronic check,No,No internet service,Yes,0.0,74.25,301.23,No
+CUST-10401,F,0,N,No,nairobi,2022-01-17,25,Month-to-month,Bank transfer,DSL,NO,Yes,3.0,15.55,381.92,No
+CUST-10664,Male,nan,yes,No,Eldoret,2019/09/01,26,1 year,Credit card,nan,No internet service,FALSE,0.0,73.69,1889.63,No
+CUST-10371,Male,0,Yes,No,Eldoret,2018-01-06,46,One year,Electronic check,No,nan,1,2.0,41.32,1965.6,No
+CUST-10399,female,No,Yes,Yes,Kisumu,01-Mar-2024,1,Month-to-month,Bank transfer,nan,No,TRUE,2.0,71.62,71.51,No
+CUST-10953,F,No,No,No,MOMBASA,09/10/2018,9,1 year,Electronic check,DSL,yes,FALSE,0.0,115.19,968.07,nan
+CUST-10998,FEMALE,1,Yes,No,Mombasa,2019-10-25,64,One year,Electronic check,Fiber optic,No internet service,No,0.0,78.65,5138.12,No
+CUST-10781,Female,No,Yes,Yes,Kisumu,15-Oct-2019,57,nan,Bank transfer,DSL,No,nan,0.0,28.78,1567.44,1
+CUST-10037,Male,1,No,Yes,Nairobi,11/01/2024,11,Month-to-month,nan,Fiber optic,No internet service,nan,0.0,93.02,963.82,No
+CUST-10589,Male,1,Y,No,nairobi,07-Nov-2019,20,Month-to-month,Electronic check,No,Yes,TRUE,3.0,69.45,1444.73,No
+CUST-10756,male,1,N,Yes,Eldoret,02-23-2018,58,1 year,e-check,DSL,No,0,4.0,64.07,3528.52,No
+CUST-10106,Female,Yes,Y,No,nairobi,2018-03-08,70,Month-to-month,Mailed check,No,yes,Yes,2.0,46.2,3126.77,Yes
+CUST-10322,male,1,no,No,Nairobi,2020/06/17,50,2 Year,Mailed check,nan,No,Yes,0.0,42.74,2089.52,TRUE
+,,,,,,,,,,,,,,,,
+CUST-10356,Male,1,No,nan,Mombasa,2018/01/08,34,1 year,Electronic check,DSL,Yes,nan,,54.54,1894.0,Yes
+CUST-10251,Female,1,No,Yes,Nairobi,12-05-2020,68,Month-to-month,Credit card,dsl,nan,No,0.0,46.32,3104.15,0
+CUST-10759,female,Yes,Yes,Yes,Nairobi,2022/02/15,39,month-to-month,Credit card,Fiber optic,No internet service,Yes,2.0,25.36,983.64,No
+CUST-10390,nan,1,no,Yes,Mombasa,14/11/2022,25,MONTH-TO-MONTH,electronic check,No,yes,Yes,,29.44,764.56,nan
+CUST-10443,Female,1,N,No,Nairobi,2022/06/16,27,Month-to-month,Credit card,Fiber optic,nan,nan,1.0,21.57,550.1,0
+CUST-11076,Female,Yes,nan,Yes,Mombasa,21-Feb-2021,48,MONTH-TO-MONTH,Electronic check,nan,NO,No,1.0,80.66,3592.75,no
+CUST-10215,Male,No,Yes,No,Nairobi,2023-08-19,65,Two year,Bank transfer,No,No,FALSE,0.0,48.49,2956.3,1
+CUST-10338,Female,0,nan,Yes,Eldoret,05/04/2020,41,Month-to-month,Electronic check,DSL,yes,Yes,0.0,45.25,1803.81,No
+CUST-10056,Male,0,No,No,MOMBASA,05-May-2024,54,Month-to-month,nan,Fiber Optic,No,Yes,0.0,54.56,2862.35,No
+CUST-10632,Female,1,no,No,Nairobi,04-Jul-2021,38,Month-to-month,Bank transfer,Fiber optic,No,Yes,4.0,104.7,3780.96,No
+CUST-10181,Male,1,N,No,Nakuru,21-Apr-2019,24,Month-to-month,Bank Transfer (automatic),Fiber optic,nan,TRUE,1.0,123.22,2834.74,TRUE
+CUST-10053,F,0,No,Yes,Eldoret,30/01/2021,26,Two year,Bank transfer,Fiber Optic,Yes,0,5.0,38.3,1004.71,No
+CUST-10706,Female,nan,no,No,Eldoret,18-Mar-2019,19,Month-to-month,Credit card,Fiber optic,Yes,No,1.0,101.24,1905.96,Yes
+CUST-11163,female,1,No,Yes,Mombasa,05-May-2023,1,Month-to-month,Electronic check,No,No,Yes,0.0,33.87,30.7,nan
+CUST-10346,male,No,No,No,nairobi,02-18-2019,56,nan,Credit card,Fiber optic,Yes,0,0.0,19.48,1058.15,TRUE
+CUST-10231,Female,1,no,No,Eldoret,2022-08-07,63,Month-to-month,Bank transfer,Fiber optic,Yes,Yes,0.0,72.18,4620.5,No
+CUST-10151,Male,1,Yes,nan,Nakuru,12/08/2018,25,month-to-month,Bank Transfer (automatic),Fiber optic,No,TRUE,0.0,86.21, ,nan
+CUST-10500,male,nan,Yes,No,Nairobi,27/05/2020,67,Month-to-month,e-check,Fiber Optic,No,No,3.0,119.54,7331.79,No
+CUST-11062,female,No,yes,No,Mombasa,18-Feb-2020,49,One year,Mailed check,No,No,No,0.0,100.8,5019.64,No
+CUST-10230,female,1,yes,No,Nairobi,2019-09-09,5,Month-to-month,Bank Transfer (automatic),Fiber optic,nan,No,2.0,40.2,193.66,No
+CUST-10524,M,1,No,No,nan,2019/09/07,30,Two year,Bank Transfer (automatic),DSL,No,No,2.0,5.0,146.46,No
+CUST-10855,Male,1,Yes,Yes,Mombasa,06-19-2023,57,Month-to-month,e-check,Fiber optic,Yes,No,1.0,67.91,4017.02,No
+CUST-10021,Male,0,Yes,Yes,Nairobi,12-02-2023,16,Two year,Electronic check,None,No,Yes,2.0,51.21,781.74,0
+CUST-10405,F,1,nan,Yes,Nairobi,2019-02-02,59,month-to-month,nan,Fiber optic,No,No,2.0,67.17,3783.2,FALSE
+CUST-10257,male,1,Y,No,nairobi,23/03/2019,2,Two year,Electronic check,nan,Yes,Yes,0.0,46.93,94.94,No
+CUST-10388,female,1,N,No,Nairobi,2023-06-01,56,Month-to-month,electronic check,Fiber optic,yes,0,0.0,48.25,2687.66,No
+CUST-10525,Female,0,N,No,Mombasa,2020-09-11,57,nan,Bank transfer,Fiber optic,No,No,,105.62, ,TRUE
+CUST-10185,male,0,yes,Yes,Mombasa,16/02/2018,71,1 year,Electronic check,dsl,No internet service,No,2.0,129.26,8628.66,Yes
+CUST-10043,F,No,Y,No,Nairobi,09-Feb-2018,57,Month-to-month,Mailed check,None,No,Yes,0.0,87.5,5063.09,No
+CUST-10473,F,No,No,No,Nairobi,15/12/2022,52,month-to-month,electronic check,No,No,FALSE,0.0,46.93,2366.37,0
+CUST-10920,M,No,No,No,Kisumu,2023/05/29,0,Month-to-month,Electronic check,Fiber Optic,Yes,No,0.0,52.96,0.0,Yes
+CUST-10142,Female,No,Y,No,Mombasa,10-25-2022,3,month-to-month,Bank Transfer (automatic),DSL,Yes,Yes,2.0,62.93,184.23,No
+CUST-10866,Male,0,No,Yes,Nakuru,2019-11-22,14,Two year,Credit card,No,yes,nan,0.0,85.06,1136.97,No
+CUST-11110,M,1,No,No, Nairobi ,2023/10/19,28,nan,electronic check,dsl,nan,0,1.0,66.79,1873.88,Yes
+CUST-10972,female,0,Yes,Yes,Eldoret,05-Feb-2019,6,Month-to-month,electronic check,Fiber optic,No,TRUE,2.0,50.81,300.45,nan
+CUST-10857,Female,1,Yes,Yes,nan,2020-08-18,25,One year,e-check,Fiber optic,No,FALSE,0.0,22.86,598.07,Yes
+CUST-10190,Male,0,Y,Yes,Nakuru,2021-01-05,70,Two year,Credit card,No,Yes,TRUE,0.0,90.38,6535.34,No
+CUST-10896,Male,1,yes,No,Kisumu,29-Jul-2019,62,nan,Credit card,None,No,0,2.0,102.63,6640.29,No
+CUST-10329,Male,1,No,Yes,Eldoret,2019/08/06,69,Two year,electronic check,Fiber optic,Yes,TRUE,2.0,55.25,4001.63,1
+CUST-10512,F,Yes,no,Yes,Nairobi,03-27-2023,14,Month-to-month,Mailed check,No,No,No,2.0,36.4,468.99,No
+CUST-11165,M,0,no,nan,Nakuru,25-Feb-2024,57,Month-to-month,nan,DSL,nan,1,1.0,99.11,5392.72,No
+CUST-10183 ,F  ,0,No,No,Eldoret,2019-12-21,15,One year,Electronic check,DSL,yes,Yes,3.0,66.32,934.52,No
+CUST-10579,Male,No,nan,No,Eldoret,25-Feb-2019,61,Month-to-month,Bank transfer,dsl,nan,FALSE,,60.61,3354.07,yes
+CUST-10841,male,1,No,No,Mombasa,2024-02-21,15,Month-to-month,electronic check,None,No,Yes,2.0,19.48,292.16,No
+CUST-10683,male,Yes,No,Yes,Nairobi,2024/04/01,33,2 Year,Credit card,Fiber Optic,No internet service,No,4.0,53.09,1767.2,No
+CUST-10703,Male,0,No,No,Mombasa,10-May-2019,30,Month-to-month,Credit card,DSL,No,Yes,0.0,90.41,2649.95,No
+CUST-11036,Female,No,Yes,No,Nairobi,2023-09-05,70,Two year,Electronic check,No,No,No,1.0,95.83,6850.0,0
+CUST-11007,M,No,nan,Yes,MOMBASA,09-20-2018,64,One year,Bank Transfer (automatic),Fiber optic,No,No,0.0,$94.95, ,No
+CUST-11135,Male,1,Yes,Yes,Nakuru,2018-10-20,32,1 year,Mailed check,dsl,Yes,FALSE,0.0,91.2, ,No
+CUST-10146 ,MALE  ,0,Yes,No,MOMBASA,2021-03-13,26,One year,Mailed check,Fiber Optic,Yes,FALSE,0.0,46.97,1221.25,no
+CUST-10842,Male,1,No,Yes,nairobi,02/06/2021,53,Two year,Bank transfer,DSL,yes,No,0.0,69.86, ,no
+CUST-10997,Male,No,Y,Yes,MOMBASA,30-Jul-2020,23,2 Year,Bank transfer,None,Yes,No,2.0,31.9, ,yes
+CUST-10815,Female,1,Yes,No,Nairobi,2024-04-04,11,One year,nan,nan,Yes,FALSE,0.0,57.37,639.8,No
+CUST-11121,FEMALE,Yes,No,Yes,Mombasa,2024/04/14,19,2 Year,Credit card,Fiber Optic,Yes,Yes,2.0,24.76,467.99,nan
+CUST-10643,Female,1,No,No,Nakuru,29-Apr-2022,28,2 Year,Bank transfer,No,No,No,-1.0,92.34,2592.7,No
+CUST-11097,Male,0,N,No,MOMBASA,09-13-2022,44,1 year,Electronic check,Fiber optic,No,1,3.0,38.47,1677.18,Yes
+CUST-10283,Male,0,No,Yes,MOMBASA,2020-11-26,41,month-to-month,e-check,DSL,No internet service,Yes,1.0,67.02,2492.96,No
+CUST-10645,F,0,no,nan,Mombasa,09/04/2019,50,Month-to-month,Bank Transfer (automatic),nan,No,No,1.0,47.55,2460.4,FALSE
+CUST-10417,Female,1,Yes,No,Nakuru,07-Dec-2022,27,nan,Mailed check,DSL,yes,TRUE,2.0,8.8,217.25,nan
+CUST-11059,male,1,yes,No,Nakuru,07-09-2021,35,Month-to-month,e-check,dsl,Yes,TRUE,3.0,72.85,2360.99,FALSE
+CUST-10642,Male,1,Yes,No,Kisumu,02-13-2023,67,One year,Electronic check,No,nan,No,1.0,102.85,6910.5,No
+CUST-10787,Female,1,No,Yes,Kisumu,17/04/2021,56,month-to-month,Bank transfer,nan,No,Yes,1.0,39.33,2077.84,No
+CUST-10114,male,1,yes,nan,Eldoret,04/03/2022,42,MONTH-TO-MONTH,Electronic check,nan,No,Yes,0.0,67.19,2752.95,nan
+CUST-10863,Female,1,Yes,Yes,Mombasa,2019/09/17,37,Month-to-month,electronic check,No,No,No,1.0,84.46,3279.19,No
+CUST-10289,Female,1,No,No,Mombasa,27/07/2018,11,nan,e-check,DSL,No,No,,26.9,306.38,No
+CUST-10838,Female,0,yes,nan,Nairobi,2019-08-03,41,1 year,e-check,DSL,No internet service,FALSE,2.0,84.34,3548.1,No
+CUST-11128,Female,1,nan,No,Mombasa,2021/08/24,43,Two year,Mailed check,DSL,No,No,4.0,33.42,1295.27,FALSE
+CUST-10271,M,Yes,No,Yes,Nairobi,2023-10-05,11,2 Year,Electronic check,DSL,No,No,1.0,79.28,914.41,nan
+CUST-10761,Female,1,Yes,No,nairobi,15/03/2020,53,month-to-month,Bank transfer,nan,NO,FALSE,0.0,80.42,4237.95,nan
+CUST-10313,FEMALE,0,No,nan,MOMBASA,2021/07/30,25,Two year,Electronic check,DSL,yes,Yes,0.0,83.31,2048.47,No
+CUST-11162,Female,0,Yes,No,Nairobi,01-01-2022,46,Month-to-month,Mailed check,None,yes,0,-1.0,59.78,2736.8,Yes
+CUST-10284,Female,0,No,No,Nakuru,2018-03-31,12,MONTH-TO-MONTH,Bank Transfer (automatic),Fiber optic,No,TRUE,0.0,32.43,401.16,no
+CUST-10129,Female,1,nan,No,Nairobi,07-07-2021,20,nan,Electronic check,No,No,No,5.0,57.94,1207.1,No
+CUST-10395,F,1,No,No,nan,12-22-2020,2,Month-to-month,Electronic check,No,No internet service,1,2.0,72.37,139.49,No
+CUST-11138,Female,0,yes,No,Mombasa,07-21-2021,28,1 year,Electronic check,No,No,0,-1.0,54.21,1509.18,Yes
+CUST-10326,Female,0,Yes,No,Mombasa,07-26-2021,9,One year,Credit card,Fiber optic,No,1,4.0,91.98,754.01,No
+CUST-10992,Male,1,N,No,Mombasa,2022/02/25,57,One year,electronic check,DSL,No,Yes,2.0,63.68,3501.56,No
+CUST-10722,Male,1,Yes,No,Eldoret,19-Apr-2021,70,nan,Electronic check,DSL,NO,No,3.0,48.64,3489.86,No
+CUST-10957,Male,0,No,No,Mombasa,2023/11/12,70,Month-to-month,Electronic check,DSL,NO,0,,43.23,2930.04,nan
+CUST-10804,Female,0,yes,nan,Nakuru,2024/01/13,30,Month-to-month,Bank transfer,nan,NO,Yes,0.0,143.05,4194.18,nan
+CUST-10870,Female,Yes,Yes,nan,nairobi,07-05-2019,8,1 year,Electronic check,None,No,0,1.0,48.38,361.86,nan
+CUST-10040,Male,No,No,Yes,Kisumu,29/07/2019,31,month-to-month,Bank transfer,DSL,Yes,Yes,1.0,58.93,1770.0,no
+CUST-10306,Female,1,Yes,No,Eldoret,21-Mar-2018,20,month-to-month,electronic check,Fiber optic,No internet service,0,,40.24,805.77,No
+CUST-11083,F,0,N,Yes,Nakuru,17-Dec-2019,50,Month-to-month,Mailed check,dsl,No,No,0.0,96.28,4578.35,No
+CUST-10373,male,No,No,No,Nairobi,15/09/2022,39,Month-to-month,Bank transfer,Fiber Optic,NO,0,,52.31,1931.4,no
+CUST-10716,M,No,no,No,MOMBASA,13/12/2019,41,One year,Credit card,Fiber optic,NO,Yes,0.0,75.69, ,Yes
+CUST-10886,male,0,No,Yes,nairobi,18/04/2023,35,One year,Bank Transfer (automatic),Fiber optic,No,1,0.0,49.92,1610.99,yes
+CUST-10495,Female,0,Y,No,Nakuru,11/11/2021,22,MONTH-TO-MONTH,Bank Transfer (automatic),Fiber optic,nan,Yes,5.0,41.6,894.65,No
+CUST-10272,M,No,no,Yes,Nairobi,05-09-2021,37,2 Year,e-check,Fiber optic,Yes,No,4.0,47.05,1664.6,No
+CUST-10008,male,0,nan,nan,MOMBASA,26/01/2020,64,Two year,Electronic check,Fiber optic,No internet service,1,0.0,142.09,8942.63,Yes
+CUST-10902,Male,0,No,Yes,Nairobi,2020-08-07,1,nan,e-check,Fiber optic,No,TRUE,1.0,49.59,48.83,No
+CUST-11147,male,1,No,Yes,Eldoret,12/05/2020,45,Month-to-month,Credit card,Fiber optic,No,1,0.0,11.16,514.99,No
+CUST-10652,Female,No,Yes,No,MOMBASA,02-Jun-2023,11,month-to-month,e-check,No,No,No,1.0,106.65,1062.91,No
+CUST-11011,nan,No,Yes,Yes,Mombasa,2022/06/30,27,Month-to-month,Bank Transfer (automatic),DSL,No,Yes,2.0,100.37,2729.21,No
+CUST-10397,Female,0,yes,No,MOMBASA,2019-01-28,1,Two year,Electronic check,dsl,Yes,1,4.0,88.25,84.93,No
+CUST-10414,male,0,No,No,Mombasa,04-12-2022,14,2 Year,e-check,DSL,No,Yes,4.0,130.57,1685.18,No
+CUST-10911,Male,0,yes,No,Nakuru,2020/12/14,48,nan,Bank Transfer (automatic),DSL,No,Yes,0.0,62.38,2963.73,No
+CUST-10811,M,0,yes,Yes,Mombasa,02-24-2023,19,1 year,Bank transfer,Fiber Optic,nan,No,999.0,65.14,1254.25,No
+CUST-10984,female,1,Yes,No,Nairobi,26-Sep-2019,24,Month-to-month,Mailed check,No,No,FALSE,4.0,102.5,2297.06,No
+CUST-10504,male,1,No,Yes,Nairobi,06-Feb-2018,30,nan,Bank transfer,Fiber optic,No internet service,1,0.0,102.03,3204.59,1
+CUST-10724,Female,Yes,no,No,Mombasa,2022/08/18,40,Month-to-month,Credit card,No,No internet service,0,4.0,86.43,3163.36,No
+CUST-10532,nan,1,Yes,No,nairobi,01/06/2024,16,1 year,Bank transfer,Fiber optic,No internet service,No,,21.21,318.35,No
+CUST-11043,male,nan,nan,Yes,Nakuru,2022/03/25,0,Month-to-month,Bank Transfer (automatic),No,No,Yes,4.0,125.91,0.0,No
+CUST-10982,Male,0,Yes,No,Nairobi,17-Jul-2021,41,One year,e-check,Fiber Optic,No internet service,Yes,1.0,60.46,2298.87,TRUE
+CUST-10927,Female,0,No,nan,nairobi,10-07-2019,54,Month-to-month,e-check,DSL,Yes,No,4.0,$14.0,704.09,1
+CUST-11158,F,1,Yes,No,Kisumu,09-Mar-2021,40,Month-to-month,nan,dsl,NO,No,1.0,56.57,2328.57,no
+CUST-10491,male,1,yes,No,Nakuru,2023/06/26,38,1 year,electronic check,Fiber Optic,Yes,Yes,3.0,89.5,3156.46,0
+CUST-10079,Male,1,no,No,nairobi,2020/12/31,6,Month-to-month,Credit card,Fiber optic,Yes,FALSE,3.0,92.51,532.35,yes
+CUST-10851,female,1,Yes,No, Nairobi ,2024-03-01,44,One year,Bank transfer,DSL,Yes,0,1.0,9.17,384.26,nan
+CUST-10342,Male,1,Yes,Yes,Nairobi,2019-08-04,31,month-to-month,electronic check,DSL,No internet service,0,4.0,116.17,3403.88,No
+CUST-10916,Male,1,No,No,Eldoret,27-Oct-2020,71,Month-to-month,Bank Transfer (automatic),DSL,yes,0,-1.0,82.84,5801.35,No
+CUST-10049,Male,1,No,nan, Nairobi ,25/06/2023,22,2 Year,nan,No,nan,Yes,3.0,91.99,2033.83,No
+CUST-10250,Male,1,Yes,No, Nairobi ,08-27-2020,2,Month-to-month,Mailed check,nan,No internet service,1,0.0,87.33,N/A,No
+CUST-11043,male,nan,nan,Yes,Nakuru,2022/03/25,0,Month-to-month,Bank Transfer (automatic),No,No,Yes,4.0,125.91,0.0,No
+CUST-10020,male,nan,Yes,No,nairobi,10-Dec-2020,42,Month-to-month,nan,DSL,Yes,Yes,2.0,46.6,1906.53,No
+CUST-10569,Female,1,No,Yes,Nairobi,11-Jul-2022,51,Month-to-month,Electronic check,Fiber optic,nan,Yes,3.0,123.46,5759.09,No
+CUST-10895,Male,Yes,Yes,No,Mombasa,2019/11/11,66,1 year,e-check,DSL,Yes,Yes,2.0,43.78,2617.35,No
+CUST-10135,Female,1,Y,No,Nairobi,04-Nov-2019,17,Month-to-month,Electronic check,Fiber optic,No,0,0.0,92.68,1513.56,No
+CUST-10536,M,1,no,No,Nakuru,14/05/2021,44,2 Year,Credit card,DSL,No,FALSE,4.0,56.11,2556.69,FALSE
+CUST-10567,Female,1,No,Yes,nairobi,27/12/2018,56,Month-to-month,Electronic check,DSL,No internet service,No,2.0,46.18,2477.26,Yes
+CUST-10653,female,No,Yes,No,Nairobi,08-Apr-2019,16,Month-to-month,Mailed check,None,No,No,3.0,84.5,1371.31,Yes
+CUST-10696,Male,1,nan,Yes,Eldoret,2024/02/22,3,1 year,Bank Transfer (automatic),No,NO,TRUE,2.0,96.23,284.72,Yes
+CUST-11065,female,1,no,No,Mombasa,26/04/2020,21,Two year,e-check,nan,NO,TRUE,3.0,48.6,1062.18,1
+CUST-10481,male,nan,Y,Yes,MOMBASA,29/04/2018,49,One year,Bank transfer,nan,nan,nan,2.0,58.51,2942.58,TRUE
+CUST-10033,FEMALE,0,Yes,No,nan,2022/09/10,18,Month-to-month,Credit card,DSL,Yes,No,4.0,17.34,316.98,No
+CUST-10973,Male,No,yes,No,nairobi,07-03-2019,41,Month-to-month,Electronic check,No,No,No,1.0,97.39,4035.62,No
+CUST-10382,male,1,nan,Yes,Mombasa,2020-12-05,11,nan,e-check,None,Yes,Yes,2.0,109.11,1152.01,1
+CUST-10025,female,1,N,Yes,Nairobi,12-Dec-2021,43,Two year,Bank Transfer (automatic),DSL,Yes,TRUE,,62.67,2690.39,FALSE
+CUST-10047,Female,0,Yes,No,nan,03-Aug-2022,44,nan,nan,DSL,No internet service,Yes,0.0,86.28,3779.59,No
+CUST-11060,F,Yes,Yes,No,nairobi,2020/06/14,51,2 Year,Electronic check,No,No internet service,TRUE,1.0,35.42,1695.68,No
+CUST-10174,male,0,Yes,No,Mombasa,12/04/2020,15,One year,Bank transfer,dsl,No,No,0.0,60.97,N/A,FALSE
+CUST-10029,Male,1,N,No,Kisumu,09-04-2020,45,2 Year,Bank transfer,DSL,Yes,No,-1.0,115.52,5110.32,No
+CUST-10571,female,Yes,Yes,nan,Nakuru,2018-01-20,39,Two year,Mailed check,dsl,Yes,FALSE,1.0,86.72,3409.33,1
+CUST-10153,Female,Yes,N,No,Nairobi,07/04/2019,45,month-to-month,Bank transfer,None,yes,Yes,0.0,57.29,2650.74,No
+CUST-10915,Female,0,yes,No,Nakuru,2018/11/15,25,month-to-month,Credit card,Fiber optic,No,Yes,1.0,18.13,429.75,No
+CUST-10843,FEMALE,0,yes,No,Nakuru,09/11/2021,34,MONTH-TO-MONTH,Bank Transfer (automatic),Fiber optic,yes,nan,,76.86,2626.37,Yes
+CUST-11126,Male,No,nan,nan,Mombasa,15/01/2024,36,Month-to-month,Electronic check,DSL,No,No,1.0,57.83,2071.46,No
+CUST-10161,male,0,no,No,Kisumu,2023-04-14,32,Month-to-month,e-check,Fiber Optic,nan,No,0.0,50.39,1686.77,yes
+CUST-10244,Male,No,Yes,Yes,Mombasa,2018/12/14,6,Two year,Credit card,Fiber optic,No,No,2.0,110.11,N/A,No
+CUST-10510,male,0,Yes,No,nairobi,29-Nov-2021,48,Two year,Mailed check,Fiber optic,NO,Yes,2.0,22.69,1115.97,No
+CUST-10158,Male,0,Yes,No, Nairobi ,2022/05/04,41,Month-to-month,Bank Transfer (automatic),Fiber optic,No,No,1.0,19.48,733.69,Yes
+CUST-10530,M,0,No,Yes,Nakuru,16-Jul-2022,36,month-to-month,Credit card,DSL,No,TRUE,1.0,97.88,3654.27,Yes
+CUST-10959,female,Yes,yes,nan,Eldoret,30/01/2019,40,Month-to-month,e-check,Fiber Optic,nan,0,2.0,42.44,1626.1,No
+CUST-10501,Female,1,no,No,Kisumu,11/07/2020,70,1 year,Bank transfer,None,yes,Yes,999.0,67.95,4819.07,nan
+CUST-10432,male,1,Yes,Yes, Nairobi ,2023/10/18,67,One year,Electronic check,dsl,No internet service,No,2.0,28.52, ,Yes
+CUST-10253,Female,1,Yes,nan,Mombasa,26-Jul-2021,52,Two year,Mailed check,Fiber Optic,nan,Yes,0.0,107.36,5785.58,TRUE
+CUST-11130,female,0,Yes,Yes,nan,18-Nov-2018,68,One year,Electronic check,dsl,Yes,1,,27.16,N/A,0
+CUST-10332,Male,Yes,Yes,No,Nairobi,21-Dec-2019,32,Month-to-month,Credit card,Fiber Optic,Yes,FALSE,3.0,69.79,2277.34,No
+CUST-10977,Male,1,Yes,Yes,Kisumu,21/11/2020,45,Month-to-month,Electronic check,DSL,No,TRUE,2.0,84.9,3841.81,No
+CUST-10779,male,No,yes,No,MOMBASA,2020/01/24,66,Two year,e-check,DSL,No,0,4.0,66.64,4245.37,FALSE
+CUST-10366,FEMALE,1,No,No,Kisumu,07-Oct-2021,10,Month-to-month,Electronic check,No,No,Yes,4.0,52.61,543.75,No
+CUST-11159,Male,0,No,nan,Nairobi,02/06/2019,43,Month-to-month,Bank Transfer (automatic),DSL,No,1,3.0,53.09,2236.76,0
+CUST-10054,Female,1,No,Yes,MOMBASA,01-12-2024,25,Month-to-month,Credit card,nan,Yes,No,1.0,31.13,760.08,no
+CUST-10584,male,1,No,Yes,MOMBASA,2023/02/11,5,One year,Electronic check,Fiber optic,No,No,-1.0,36.53,167.36,TRUE
+CUST-10766,female,0,N,Yes,Nairobi,2022-03-26,45,Month-to-month,Electronic check,Fiber optic,No internet service,No,0.0,39.4,1788.29,Yes
+CUST-10680,M,1,no,Yes,Nairobi,2023-07-31,43,One year,Mailed check,DSL,No,nan,0.0,117.18,4591.1,1
+CUST-10958,Male,1,Y,nan,Kisumu,16/09/2022,22,Month-to-month,Credit card,No,No,0,2.0,58.52,1164.1,No
+CUST-11028,Female,0,Y,No,Eldoret,2019/01/05,38,Month-to-month,Mailed check,No,No internet service,0,0.0,40.64,1577.41,yes
+CUST-10812,Male,No,Yes,No,Nairobi,2018-06-05,56,One year,Mailed check,DSL,Yes,nan,2.0,60.33,3304.71,No
+CUST-10825,F,0,N,No,Mombasa,2022/01/05,1,2 Year,Electronic check,DSL,No internet service,1,1.0,27.25,25.44,No
+CUST-10024,Female,1,Yes,Yes,Nakuru,04-13-2019,6,Month-to-month,Bank Transfer (automatic),DSL,No,1,0.0,33.99,204.98,TRUE
+CUST-10298,male,1,no,No,Nairobi,10-03-2020,7,month-to-month,Credit card,nan,No internet service,No,2.0,46.05,313.94,yes
+CUST-10556,Male,nan,no,No,Nairobi,03-31-2020,59,Month-to-month,e-check,DSL,Yes,nan,2.0,54.72,2924.32,No
+CUST-10575,FEMALE,0,Yes,nan,nan,2020-02-20,18,1 year,Bank transfer,No,No,Yes,5.0,42.56,749.49,No
+CUST-10018,Female,1,Yes,No, Nairobi ,28/08/2021,64,One year,Electronic check,None,No internet service,No,0.0,49.57,3168.51,No
+CUST-10572,Female,No,no,No,Mombasa,27/12/2023,37,Month-to-month,Credit card,DSL,Yes,No,1.0,19.48, ,no
+CUST-10254,Male,0,no,No,Nairobi,18/01/2021,36,Month-to-month,electronic check,DSL,nan,FALSE,,48.82,N/A,nan
+CUST-10225,Male,nan,nan,Yes,Nairobi,2021/05/29,39,Month-to-month,electronic check,Fiber Optic,No,No,2.0,96.41,3440.2,1
+CUST-10599,Male,0,Y,No,Nairobi,2018-03-22,69,Month-to-month,Bank Transfer (automatic),Fiber optic,No internet service,nan,4.0,84.36,5880.5,No
+CUST-10931,M,0,no,Yes,Eldoret,16-May-2023,26,Month-to-month,Mailed check,dsl,No,1,2.0,40.18,955.19,No
+CUST-10419,female,Yes,No,Yes,Nakuru,2021/01/05,14,month-to-month,Mailed check,No,No internet service,nan,3.0,50.01,716.17,FALSE
+CUST-10979,Female,1,yes,No,Nairobi,2023-11-11,24,One year,Mailed check,Fiber Optic,nan,Yes,4.0,74.93,1629.34,No
+CUST-11067,Male,Yes,yes,No,Mombasa,29/12/2021,20,1 year,e-check,DSL,nan,Yes,3.0,104.08,1927.25,No
+CUST-10222,Male,0,No,No,Mombasa,2023-02-14,2,Month-to-month,Electronic check,dsl,No,1,0.0,83.24,166.15,No
+CUST-10189,Male,1,no,nan,MOMBASA,04/03/2022,19,Month-to-month,Electronic check,DSL,No internet service,1,0.0,42.71,810.89,No
+CUST-10424,Male,0,No,No,Nairobi,2020/07/20,25,month-to-month,Electronic check,No,No,TRUE,0.0,19.91,469.04,No
+CUST-10218,male,1,Y,No,Kisumu,2022-07-01,1,Month-to-month,Electronic check,DSL,No,1,0.0,18.59,17.83,1
+CUST-10307,Female,1,Yes,No,Mombasa,10-Jan-2022,49,Two year,Electronic check,dsl,nan,FALSE,,76.75,3930.87,No
+CUST-10849,Female,0,yes,No,Nairobi,2024-05-12,68,Month-to-month,e-check,DSL,No,No,1.0,114.32,8098.19,No
+CUST-10925 ,MALE  ,1,no,No,Eldoret,24/02/2021,46,One year,Electronic check,nan,Yes,TRUE,3.0,43.39,2060.74,No
+CUST-10171,Male,0,N,nan,Nairobi,09-18-2019,6,2 Year,nan,Fiber optic,No,0,0.0,3.51,19.14,No
+CUST-10442,Female,1,N,No,Nakuru,2022/05/09,53,MONTH-TO-MONTH,Electronic check,DSL,yes,TRUE,3.0,33.45,1663.55,FALSE
+CUST-10942,male,Yes,yes,Yes,Mombasa,2024-04-27,71,Month-to-month,nan,DSL,NO,1,4.0,36.91,2476.36,No
+CUST-10705,nan,0,No,Yes,Eldoret,02-20-2020,47,Month-to-month,Credit card,DSL,No,nan,1.0,97.25,4431.44,No
+CUST-10770,Male,0,yes,Yes,Nairobi,2020-11-10,16,1 year,electronic check,No,NO,No,1.0,21.87,317.1,FALSE
+CUST-10286,Female,1,Yes,nan,Kisumu,2019-06-12,68,2 Year,nan,Fiber Optic,No,No,5.0,6.24,417.52,nan
+CUST-10066,Male,1,No,No,Kisumu,01-17-2023,34,month-to-month,electronic check,DSL,Yes,No,3.0,104.54,3275.06,No
+CUST-10453,F,1,N,No,Kisumu,2021/03/17,55,Two year,Credit card,nan,nan,No,,30.48,1744.65,No
+CUST-10537,Male,0,No,No,nairobi,05/04/2024,17,One year,Bank transfer,Fiber optic,Yes,1,,7.61,117.29,No
+CUST-10071,Male,No,nan,Yes,Mombasa,20/10/2022,40,nan,Credit card,dsl,No,No,-1.0,47.04,1948.25,No
+CUST-10940,Male,No,N,Yes, Nairobi ,2020/01/08,63,Month-to-month,Credit card,None,No,No,,57.16,3529.3,0
+CUST-10412,FEMALE,1,yes,No,Nairobi,07-Feb-2024,52,2 Year,Credit card,nan,No internet service,FALSE,1.0,73.04,3853.25,No
+CUST-10082,Female,1,N,No,Eldoret,09/02/2021,13,Two year,Electronic check,Fiber optic,Yes,0,0.0,52.16,648.62,No
+CUST-10156,male,No,No,Yes,MOMBASA,02-19-2018,2,Month-to-month,Bank transfer,DSL,Yes,TRUE,2.0,73.67,137.17,No
+CUST-11092,male,0,N,No,Nairobi,08-29-2020,11,Month-to-month,electronic check,Fiber optic,No,Yes,2.0,33.25,329.75,No
+CUST-10015,Male,0,nan,Yes,Eldoret,2018/09/14,53,nan,Electronic check,Fiber optic,No,Yes,1.0,94.64,5221.92,nan
+CUST-10801,Male,0,No,No,nairobi,02-28-2020,33,One year,Bank transfer,nan,nan,No,,101.76,3093.34,No
+CUST-10265,female,0,Yes,No,Nairobi,2019-05-07,37,Month-to-month,Electronic check,Fiber optic,Yes,Yes,,105.3,3942.57,No
+CUST-10535,FEMALE,No,Yes,Yes,Nairobi,2022/01/08,29,Month-to-month,e-check,DSL,No internet service,nan,,53.73,1405.69,No
+CUST-10877,male,1,No,No,Nairobi,2019/07/28,63,Two year,Electronic check,DSL,No,Yes,3.0,32.7,1996.53,No
+CUST-10451,Female,0,Yes,No,MOMBASA,2019-02-15,32,Month-to-month,e-check,No,nan,nan,0.0,33.14,962.69,TRUE
+CUST-10946,Male,1,Yes,Yes,nairobi,30/11/2019,7,Month-to-month,electronic check,No,No internet service,No,3.0,39.13,280.7,No
+CUST-10873,Female,No,No,No, Nairobi ,05-Jun-2021,50,1 year,Credit card,dsl,Yes,No,999.0,114.62,5173.55,yes
+CUST-10404,Female,0,No,Yes,Eldoret,22/05/2023,39,2 Year,nan,None,No,No,0.0,67.54,2622.88,No
+CUST-11152,male,1,No,No,Nairobi,2022/06/15,43,One year,electronic check,DSL,nan,TRUE,4.0,91.73,4138.21,No
+CUST-10490,Female,0,No,No,Nairobi,09-17-2020,41,month-to-month,Bank transfer,DSL,NO,Yes,-1.0,12.11,N/A,No
+CUST-11115,Female,0,N,No,Kisumu,10/02/2019,13,2 Year,Electronic check,DSL,No,0,2.0,54.07,679.36,No
+CUST-10541,male,Yes,yes,Yes,Mombasa,01-20-2020,18,Month-to-month,nan,Fiber optic,nan,FALSE,0.0,22.47,403.72,TRUE
+CUST-10693,Male,0,Y,nan,Nairobi,04/02/2019,4,MONTH-TO-MONTH,Bank transfer,DSL,NO,Yes,0.0,51.38,214.32,No
+CUST-10739,Female,0,Yes,Yes,Mombasa,14-Apr-2018,66,MONTH-TO-MONTH,nan,dsl,No,No,1.0,42.43,2581.96,No
+CUST-10364,FEMALE,No,Yes,Yes,MOMBASA,11-21-2021,51,Two year,Mailed check,Fiber Optic,Yes,Yes,,116.3,6012.09,No
+CUST-10629,Male,0,yes,Yes,Mombasa,2018-07-25,18,One year,Credit card,nan,No,FALSE,0.0,21.29,349.2,No
+CUST-10459,Male,1,Yes,nan,Kisumu,09/07/2022,14,Two year,Bank transfer,dsl,Yes,0,,74.72,1058.46,No
+CUST-10104,F,Yes,Yes,nan,Mombasa,2018-07-18,1,2 Year,Mailed check,None,No,No,3.0,78.94,75.15,No
+CUST-10833,Male,nan,Yes,nan,Eldoret,13-Jul-2019,17,One year,electronic check,No,No internet service,FALSE,2.0,100.54,1540.78,No
+CUST-10268,Female,No,no,No,Nairobi,04/09/2021,13,Month-to-month,Electronic check,Fiber optic,Yes,nan,1.0,28.12,N/A,Yes
+CUST-10608,Female,0,yes,Yes,Eldoret,16-Jul-2019,24,MONTH-TO-MONTH,electronic check,DSL,No internet service,0,1.0,84.71,1924.21,No
+CUST-11157,F,0,No,No,nairobi,28/07/2020,60,Month-to-month,e-check,DSL,No internet service,nan,0.0,89.68,4980.79,Yes
+CUST-10321,female,No,no,No,Mombasa,2023-12-26,16,Month-to-month,Mailed check,Fiber optic,No internet service,nan,1.0,52.25,778.81,No
+CUST-11087,Male,0,Yes,Yes,Nairobi,13-May-2020,3,One year,Bank Transfer (automatic),Fiber optic,yes,No,1.0,42.48,120.2,FALSE
+CUST-10661,nan,1,Yes,No,Nairobi,26-Jan-2019,23,Month-to-month,Credit card,DSL,No internet service,Yes,1.0,34.45,813.14,No
+CUST-10241,FEMALE,0,Yes,Yes, Nairobi ,29/06/2018,26,nan,Credit card,None,yes,No,0.0,60.85,1437.71,No
+CUST-10430,Male,Yes,No,No,Eldoret,2022-06-06,15,Month-to-month,Electronic check,None,nan,TRUE,0.0,76.06,1117.71,No
+CUST-10814,M,1,Yes,No,MOMBASA,12-31-2019,24,nan,Bank transfer,Fiber optic,nan,No,2.0,69.56,1564.7,No
+CUST-11027,M,1,yes,No,Nairobi,2018-03-04,58,Month-to-month,nan,None,No internet service,Yes,1.0,92.33,5533.18,1
+CUST-10203,F,Yes,No,nan,MOMBASA,2023-09-16,13,One year,Mailed check,Fiber Optic,No,Yes,0.0,36.04,463.71,No
+CUST-10664,Male,nan,yes,No,Eldoret,2019/09/01,26,1 year,Credit card,nan,No internet service,FALSE,0.0,73.69,1889.63,No
+CUST-10595,Female,0,Y,Yes,Nairobi,03-Jun-2018,4,One year,Bank transfer,nan,Yes,No,3.0,74.78,297.3,No
+CUST-10630,female,nan,Yes,No,Nakuru,2019-12-17,16,One year,Credit card,nan,No internet service,0,,84.34,1400.15,No
+CUST-10096,Female,0,No,nan,Mombasa,2018/09/17,31,2 Year,Electronic check,DSL,yes,TRUE,5.0,96.62,2939.9,0
+CUST-10467,M,No,no,nan,Nakuru,2023-07-07,35,MONTH-TO-MONTH,Mailed check,None,No,Yes,2.0,22.83,825.79,No
+CUST-10932,nan,1,Yes,Yes,Nairobi,2020/05/13,37,One year,Bank transfer,Fiber optic,Yes,TRUE,0.0,$106.34,3801.19,No
+CUST-10492,Male,1,no,No,Mombasa,02/01/2023,48,1 year,nan,DSL,Yes,FALSE,0.0,122.19,6062.96,No
+CUST-10166,Female,Yes,Yes,No,Nairobi,2022/06/19,48,1 year,Electronic check,Fiber Optic,nan,1,,58.67,2932.65,No
+CUST-11141,Female,0,Y,Yes,Nairobi,12-28-2022,29,Month-to-month,Electronic check,No,No,TRUE,0.0,70.29,1966.89,0
+CUST-10701,Male,0,no,nan,Eldoret,2020/11/07,65,Month-to-month,Bank transfer,Fiber Optic,No,FALSE,0.0,77.87,N/A,1
+CUST-10694,Male,1,Yes,No, Nairobi ,01-09-2018,13,month-to-month,Electronic check,None,NO,No,1.0,45.3,569.1,no
+CUST-10009,female,nan,No,nan,Mombasa,06-Nov-2022,50,Month-to-month,Mailed check,Fiber optic,No,1,,46.3,2381.13,Yes
+CUST-10604,Male,0,No,Yes,MOMBASA,20/09/2019,41,MONTH-TO-MONTH,Electronic check,Fiber optic,Yes,No,3.0,139.13,5690.35,0
+CUST-10878,Male,nan,No,No,Kisumu,03-15-2020,28,Month-to-month,electronic check,No,No internet service,Yes,,72.7,2048.34,1
+CUST-10315,male,0,Yes,No,Kisumu,2021-02-24,37,Two year,Bank transfer,Fiber optic,yes,Yes,1.0,100.51,3559.9,No
+CUST-10773,Female,1,Yes,No,Eldoret,09-22-2019,51,Month-to-month,Bank Transfer (automatic),No,No,TRUE,2.0,66.84,3229.92,Yes
+CUST-10361,male,0,Yes,No,Nakuru,03-Mar-2019,43,nan,Mailed check,nan,No,No,3.0,19.48,862.58,No
+CUST-10138,Female,0,no,No,Mombasa,18/12/2022,16,nan,Electronic check,Fiber Optic,No,No,1.0,62.8,1027.14,No
+CUST-10823,Female,0,Yes,No,Eldoret,2018/09/17,69,month-to-month,Electronic check,dsl,No,No,2.0,94.33,6572.46,Yes
+CUST-10276,female,No,No,Yes,nairobi,2020-10-20,16,Two year,Electronic check,No,Yes,Yes,0.0,25.53, ,No
+CUST-10384,female,nan,Y,No,nan,28-Nov-2019,33,One year,Bank Transfer (automatic),nan,yes,FALSE,1.0,$109.95,3543.45,Yes
+CUST-10568,F,1,N,No,Mombasa,12-Nov-2022,61,2 Year,Credit card,No,No internet service,No,3.0,75.71,4267.37,No
+CUST-11112,Male,1,nan,Yes,nan,05-13-2021,56,One year,Electronic check,DSL,nan,No,5.0,96.48,5451.15,yes
+CUST-10772,Male,0,Yes,Yes,nairobi,2019-09-27,1,nan,e-check,None,No internet service,Yes,5.0,69.51,68.31,No
+CUST-10088,F,0,No,Yes,Nairobi,17-Mar-2022,20,Month-to-month,Credit card,DSL,Yes,FALSE,2.0,71.79,1464.46,Yes
+CUST-10090,Male,1,Yes,No,MOMBASA,2022/07/09,62,One year,Credit card,DSL,yes,1,1.0,121.3,6772.62,nan
+CUST-10765,Female,1,No,No,Nairobi,2023-10-06,67,One year,Credit card,No,Yes,TRUE,0.0,51.26,3219.88,No
+CUST-10280,F,No,Yes,No,Kisumu,29/06/2020,0,Month-to-month,Electronic check,Fiber optic,No,TRUE,1.0,86.94,0.0,No
+CUST-10882,Male,1,Y,No,Eldoret,2022/07/18,20,month-to-month,Bank transfer,No,Yes,Yes,1.0,74.88,1400.32,No
+CUST-10651,Female,No,No,Yes,Kisumu,29/04/2018,56,Month-to-month,Credit card,Fiber optic,Yes,FALSE,,53.63,2977.02,yes
+CUST-11154,male,Yes,Yes,No, Nairobi ,2020/12/11,54,2 Year,Bank Transfer (automatic),Fiber optic,nan,Yes,-1.0,60.66,3018.75,No
+CUST-10460,Male,1,Y,Yes,Kisumu,2022-07-04,4,MONTH-TO-MONTH,nan,None,yes,nan,3.0,4.97,20.81,No
+CUST-10948,F,1,No,No,nairobi,2019/08/08,45,Two year,Mailed check,None,nan,Yes,0.0,108.26,4465.83,No
+CUST-10799,F,0,No,Yes,Eldoret,31-Dec-2022,55,One year,Mailed check,DSL,nan,No,1.0,117.09,6247.36,TRUE
+CUST-10300,Male,1,No,No,Mombasa,05-Mar-2024,52,MONTH-TO-MONTH,Electronic check,DSL,yes,Yes,,50.59,2518.09,No
+CUST-10923,female,1,No,No,Kisumu,10/11/2019,2,Month-to-month,Mailed check,No,No internet service,Yes,2.0,55.18,101.79,Yes
+CUST-10202,Male,0,no,No,Kisumu,18/04/2019,1,1 year,Mailed check,nan,nan,No,1.0,59.86,55.15,No
+CUST-10402,Female,0,N,No,Mombasa,2022-10-18,15,One year,Electronic check,Fiber optic,nan,TRUE,1.0,55.17,829.21,No
+CUST-10340,Female,Yes,No,No,Nairobi,2021-08-18,51,nan,Credit card,No,Yes,Yes,5.0,91.13,4219.29,No
+CUST-10365,Female,1,N,No,Kisumu,2019-11-19,48,Two year,Electronic check,No,No,0,1.0,85.02,3835.73,0
+CUST-10023,Female,No,No,No,Eldoret,2022/05/27,22,1 year,Electronic check,DSL,No internet service,No,3.0,82.32,1868.09,No
+CUST-10345,male,1,no,Yes,nairobi,2022/06/09,22,Month-to-month,Electronic check,Fiber optic,No,TRUE,1.0,73.25,1450.5,No
+CUST-10676,Male,1,N,No, Nairobi ,2022/12/25,26,One year,Bank transfer,Fiber optic,No internet service,Yes,0.0,,1677.88,No
+CUST-10239,Male,1,no,No,Mombasa,03/09/2018,18,Month-to-month,Bank transfer,None,No internet service,FALSE,0.0,98.03,1805.55,No
+CUST-10334,Male,1,N,No,MOMBASA,19/08/2018,17,One year,Bank Transfer (automatic),Fiber Optic,No internet service,Yes,0.0,86.14,1346.18,TRUE
+CUST-10310,Female,No,no,Yes,MOMBASA,08-20-2023,6,MONTH-TO-MONTH,Mailed check,dsl,No internet service,0,2.0,71.09,402.07,No
+CUST-11188,Female,Yes,Yes,No,Kisumu,15-Apr-2024,10,Two year,Mailed check,Fiber optic,No,FALSE,4.0,86.81,787.57,No
+CUST-10640,Male,1,Yes,No,MOMBASA,2020-01-20,68,Month-to-month,Bank Transfer (automatic),None,No,Yes,0.0,94.47,5996.23,No
+CUST-10353,Male,No,No,Yes,Nakuru,20-Dec-2019,17,2 Year,Bank transfer,No,No,Yes,3.0,10.93,183.15,No
+CUST-10735,F,No,yes,Yes,Kisumu,26-May-2024,31,Month-to-month,Bank transfer,dsl,Yes,No,5.0,123.31,3451.99,No
+CUST-10306,Female,1,Yes,No,Eldoret,21-Mar-2018,20,month-to-month,electronic check,Fiber optic,No internet service,0,,40.24,805.77,No
+CUST-10240,FEMALE,nan,Yes,No,Mombasa,2021-02-20,5,MONTH-TO-MONTH,Electronic check,nan,No,0,0.0,87.9,459.67,No
+CUST-10666,Male,0,Yes,No,nairobi,2019/10/05,64,Two year,Credit card,Fiber Optic,nan,FALSE,4.0,85.12,5067.51,yes
+CUST-10318,Male,0,Y,No,Nairobi,11/08/2020,43,Two year,Bank transfer,Fiber optic,yes,No,3.0,25.63,1028.27,Yes
+CUST-11072,Male,1,yes,No,Nairobi,2022/03/01,53,Two year,Mailed check,DSL,yes,nan,1.0,72.23,3896.14,Yes
+CUST-10262,Male,0,Yes,No,Mombasa,07/01/2022,71,2 Year,Credit card,DSL,No,FALSE,0.0,74.11,5434.72,No
+CUST-10098,Male,1,nan,nan,Nairobi,26/10/2022,61,nan,Credit card,nan,No internet service,1,0.0,6.3,362.7,FALSE
+CUST-10167,Male,No,Yes,No,MOMBASA,2021/03/19,54,Month-to-month,Bank transfer,Fiber optic,No,FALSE,1.0,57.36,3099.42,No
+CUST-10496,Female,0,No,Yes,Mombasa,2020-11-25,21,Month-to-month,Credit card,nan,No,1,1.0,57.73,1192.8,No
+CUST-10725,M,0,yes,nan,MOMBASA,09-30-2023,33,One year,electronic check,dsl,No,1,1.0,108.68,3730.25,No
+CUST-10275,Female,1,Yes,No,Eldoret,2024/03/27,9,Month-to-month,Electronic check,Fiber optic,No,0,2.0,101.08,837.97,No
+CUST-10089,Female,0,No,Yes,Mombasa,2018-11-06,59,2 Year,Bank transfer,DSL,No,Yes,3.0,107.8,6341.99,No
+CUST-10714,Female,1,Yes,nan,nan,2023/06/02,4,Month-to-month,e-check,No,No,TRUE,0.0,39.06,154.54,No
+CUST-10515,Male,nan,yes,No,Kisumu,2019-02-24,63,Two year,Mailed check,Fiber optic,Yes,Yes,1.0,73.49,4807.13,nan
+CUST-11042,Female,1,Yes,No,Nakuru,21-Oct-2020,27,Two year,Mailed check,dsl,No,Yes,0.0,107.6, ,No
+CUST-10331,female,1,No,Yes,nairobi,01-30-2024,38,One year,Credit card,DSL,Yes,No,3.0,100.32,3960.49,No
+CUST-10219,M,No,No,No,Mombasa,03-21-2023,19,1 year,Electronic check,DSL,No internet service,nan,1.0,68.05,1302.97,No
+CUST-10433,Male,Yes,Yes,nan,Nakuru,2019-08-27,30,Month-to-month,Bank Transfer (automatic),Fiber optic,No,No,2.0,90.73,2554.53,No
+CUST-11197,FEMALE,0,No,No,nan,19/08/2022,7,One year,e-check,Fiber Optic,No,nan,4.0,47.96,320.05,1
+CUST-11063,Female,1,No,No, Nairobi ,28/03/2020,40,1 year,electronic check,Fiber optic,No,FALSE,,53.52,2056.74,No
+CUST-10486,Male,No,No,Yes,Nairobi,03-26-2020,38,2 Year,e-check,Fiber optic,yes,No,0.0,66.78,2364.52,No
+CUST-10658,male,No,Yes,No,nairobi,03/05/2024,8,Month-to-month,Mailed check,DSL,No,1,2.0,55.02,432.48,No
+CUST-10976,Female,0,no,No,Nakuru,06-Feb-2024,57,nan,e-check,Fiber optic,No,No,3.0,18.45,1100.76,1
+CUST-10531,nan,1,yes,Yes,Mombasa,2018/05/25,20,2 Year,electronic check,Fiber optic,nan,No,1.0,111.61,2287.86,No
+CUST-10840,Male,No,No,No,Kisumu,2022/06/03,43,Month-to-month,Electronic check,No,No,1,5.0,82.56,3550.68,No
+CUST-11078,Male,1,No,No,Nairobi,2019-06-10,47,month-to-month,Credit card,Fiber optic,No,No,3.0,44.77,N/A,TRUE
+CUST-10260,male,1,No,No,Nakuru,10-Jul-2021,25,Month-to-month,Mailed check,None,No,No,0.0,55.89,1309.26,No
+CUST-10956,Female,0,yes,No,MOMBASA,09/03/2018,36,Two year,Credit card,Fiber optic,Yes,Yes,-1.0,87.28,2996.9,No
+CUST-10810,nan,0,Yes,Yes, Nairobi ,2019-09-22,31,One year,Credit card,Fiber Optic,No internet service,No,0.0,98.42,2971.96,0
+CUST-10305,nan,1,Y,No,Eldoret,2020/10/17,53,nan,electronic check,Fiber optic,Yes,No,4.0,134.01,6924.18,TRUE
+CUST-10876,female,0,Y,No,Mombasa,12-02-2018,2,2 Year,Electronic check,nan,No,nan,,79.92,155.75,No
+CUST-11155,female,0,yes,No,Eldoret,2019-09-29,8,Month-to-month,Bank transfer,DSL,Yes,1,2.0,25.83,201.58,No
+CUST-10702,Female,Yes,N,No,Nairobi,13/03/2020,21,Month-to-month,Credit card,None,No,Yes,,84.09,1720.13,TRUE
+CUST-10771,M,No,Yes,No,Eldoret,15-Sep-2021,35,1 year,Credit card,DSL,NO,FALSE,5.0,73.51,2627.87,No
+CUST-11179,Female,Yes,No,Yes,Nakuru,11-09-2021,23,Month-to-month,Bank transfer,Fiber optic,No,No,4.0,40.42,933.13,No
+CUST-10196,female,1,Yes,No,Nairobi,2023/02/08,44,Month-to-month,Electronic check,DSL,No,nan,1.0,53.5,2157.98,nan
+CUST-10140,FEMALE,0,yes,nan,Eldoret,2019-07-28,48,MONTH-TO-MONTH,electronic check,Fiber Optic,No internet service,1,3.0,33.09,1596.93,No
+CUST-10594,F,0,Yes,No,Eldoret,05-20-2019,27,month-to-month,Electronic check,No,No,nan,4.0,65.44, ,No
+CUST-10122,Female,No,Yes,nan,Nakuru,2022-12-28,61,nan,Electronic check,Fiber optic,No,No,3.0,56.03,3519.59,Yes
+CUST-10494,Female,1,Yes,No,Nairobi,03-08-2024,37,One year,Electronic check,Fiber Optic,Yes,Yes,1.0,71.98,2723.24,TRUE
+CUST-10821,Male,1,Yes,nan,Kisumu,2019/04/30,69,2 Year,Credit card,dsl,No,TRUE,2.0,12.02,765.44,No
+CUST-10110,Male,0,Yes,Yes,Nairobi,06-25-2019,21,Two year,Bank transfer,DSL,Yes,1,3.0,43.06,876.99,No
+CUST-10084,Female,0,No,No,Mombasa,08-23-2019,5,1 year,Electronic check,DSL,No internet service,1,2.0,62.77,318.18,No
+CUST-11013,Male,nan,No,Yes, Nairobi ,24/08/2018,58,MONTH-TO-MONTH,Electronic check,Fiber Optic,nan,No,1.0,49.11,2725.0,No
+CUST-10513,M,1,nan,Yes,Nairobi,2023/11/03,26,1 year,Mailed check,DSL,No internet service,TRUE,0.0,23.41,622.86,No
+CUST-10691,Female,1,N,Yes,MOMBASA,04-22-2023,50,Two year,nan,None,No,0,3.0,86.82,4280.48,No
+CUST-10482,Female,1,Yes,No,Mombasa,29/02/2020,27,Month-to-month,Bank transfer,Fiber optic,No,No,3.0,19.04,492.58,No
+CUST-11170,male,1,No,Yes, Nairobi ,12-27-2023,29,2 Year,Electronic check,Fiber optic,No,nan,1.0,88.06,2624.69,No
+CUST-10369,Male,1,yes,No,Nakuru,10-05-2018,35,One year,Electronic check,No,NO,FALSE,,80.5,2931.72,No
+CUST-10611,female,Yes,Yes,No,MOMBASA,2019-04-12,43,Two year,Mailed check,None,No internet service,No,-1.0,56.79,2424.76,No
+CUST-10793,male,0,No,Yes,Nakuru,07-Aug-2021,44,Month-to-month,Electronic check,Fiber optic,Yes,1,0.0,77.41,3281.05,No
+CUST-10074,female,1,No,No,MOMBASA,05-24-2024,2,nan,Electronic check,dsl,nan,1,3.0,31.91,59.37,No
+CUST-10220,male,0,no,No,nairobi,06-26-2021,58,Month-to-month,Electronic check,DSL,No internet service,nan,2.0,116.75,6716.24,No
+CUST-11066,Male,1,No,Yes,Nairobi,10/04/2020,65,Month-to-month,Credit card,Fiber optic,Yes,1,1.0,41.86,2453.87,No
+CUST-10926,Male,1,Y,No,Mombasa,08/09/2019,12,Two year,Mailed check,DSL,yes,No,0.0,59.8,696.02,No
+CUST-10273,F,1,Yes,No,nairobi,2019-12-14,33,month-to-month,electronic check,dsl,No,Yes,0.0,42.06,1301.73,No
+CUST-10791,Female,0,N,No, Nairobi ,31/12/2022,56,Month-to-month,Credit card,Fiber optic,No internet service,FALSE,1.0,54.36, ,Yes
+CUST-10396,M,0,Yes,No,Mombasa,03/05/2021,57,Month-to-month,e-check,Fiber optic,Yes,Yes,,77.33,4056.64,No
+CUST-10154,nan,1,Yes,Yes,Mombasa,2023/08/09,48,1 year,Bank transfer,Fiber optic,Yes,Yes,0.0,75.9,3385.08,No
+CUST-10268 ,FEMALE  ,No,no,No,Nairobi,04/09/2021,13,Month-to-month,Electronic check,Fiber optic,Yes,nan,1.0,28.12,N/A,Yes
+CUST-10191,F,0,Y,Yes,Nakuru,05-01-2018,42,Month-to-month,Credit card,Fiber optic,No,TRUE,1.0,39.41,1667.79,FALSE
+CUST-10797,Female,0,Y,Yes,Nairobi,10-19-2023,10,One year,Electronic check,nan,nan,0,2.0,97.1,983.1,No
+CUST-11198,female,1,No,Yes,Kisumu,08/10/2018,56,1 year,e-check,None,No,No,5.0,73.73,3861.86,No
+CUST-10187,Female,0,yes,No,Nairobi,2023/11/13,5,One year,nan,DSL,yes,Yes,4.0,47.69,N/A,Yes
+CUST-10050,FEMALE,Yes,Yes,No,Nairobi,2018/12/05,25,Two year,nan,DSL,nan,No,3.0,67.64,1574.04,0
+CUST-10038,male,nan,No,Yes,Mombasa,22/03/2024,69,Two year,Bank transfer,Fiber optic,No,Yes,1.0,75.22,5145.85,No
+CUST-10961,male,1,Yes,Yes,Mombasa,2018/06/09,47,1 year,Bank transfer,No,No,No,2.0,66.52,3198.95,TRUE
+CUST-10418,male,1,Yes,Yes, Nairobi ,14/12/2020,31,month-to-month,Mailed check,DSL,Yes,No,0.0,49.87,1506.15,No
+CUST-11173,Male,1,nan,No,Eldoret,02-Jan-2019,54,Month-to-month,Credit card,nan,No,Yes,3.0,27.7,1354.24,No
+CUST-10208,Male,1,no,Yes,Nairobi,2020-01-04,32,Two year,Mailed check,dsl,No,No,1.0,82.88,2680.5,No
+CUST-10375,Female,0,No,nan,nan,04-01-2022,41,Month-to-month,Electronic check,Fiber optic,No,Yes,2.0,48.27,1875.27,no
+CUST-10463,Female,1,No,Yes,Eldoret,05-01-2023,9,Month-to-month,Mailed check,DSL,No,0,0.0,52.8,428.31,No
+CUST-10470,Male,1,N,No,Nairobi,08-07-2021,66,Month-to-month,nan,dsl,No,FALSE,0.0,56.45,3648.15,No
+CUST-10517,M,1,Y,No,nairobi,2024/04/18,35,2 Year,Electronic check,nan,No,No,2.0,2.88,93.76,No
+CUST-10075,female,0,Y,Yes,MOMBASA,12-21-2023,57,Month-to-month,Bank transfer,No,Yes,TRUE,1.0,51.83,2830.83,No
+CUST-10910,Female,0,no,Yes,Kisumu,11-06-2023,69,Month-to-month,nan,Fiber optic,yes,Yes,1.0,50.73,3609.43,No
+CUST-10248,FEMALE,No,No,No,Nairobi,2024-05-14,14,1 year,Credit card,No,Yes,FALSE,1.0,82.6,1050.72,No
+CUST-10559,male,1,Y,No,Kisumu,19/07/2021,7,Month-to-month,Bank Transfer (automatic),DSL,No,Yes,3.0,5.85,38.41,Yes
+CUST-10302,Female,0,Yes,nan,Kisumu,19-Feb-2021,7,month-to-month,Electronic check,nan,nan,nan,2.0,67.74,452.03,No
+CUST-10582,Female,1,no,No,Mombasa,2018-09-25,35,month-to-month,Bank Transfer (automatic),dsl,nan,Yes,0.0,139.14,4527.63,No
+CUST-10899,Male,1,Y,No,nan,22-Aug-2019,63,Two year,Electronic check,No,No,0,3.0,45.19,2944.21,No
+CUST-11074,nan,nan,Y,No, Nairobi ,30-Jan-2021,59,One year,Mailed check,None,No,0,3.0,84.06, ,nan
+CUST-10335,Male,0,no,No, Nairobi ,2020-06-15,55,Month-to-month,Electronic check,Fiber Optic,Yes,TRUE,0.0,38.74,2116.52,No
+CUST-10737,M,No,no,nan,Kisumu,2022-09-27,2,One year,Mailed check,Fiber optic,Yes,No,4.0,140.59,272.69,No
+CUST-10798,male,0,Yes,Yes,Nairobi,2023/10/08,70,Month-to-month,Credit card,Fiber optic,No,No,,72.08,4595.1,No
+CUST-10011,FEMALE,1,Yes,Yes,Mombasa,19-Mar-2020,20,1 year,Credit card,DSL,No,1,,67.34,1259.12,yes
+CUST-11047,Male,No,no,Yes,Nakuru,23-Apr-2018,29,Two year,Electronic check,DSL,yes,TRUE,,85.42,2263.67,yes
+CUST-10398 ,FEMALE  ,0,nan,No,Mombasa,2022/05/29,27,2 Year,Bank Transfer (automatic),Fiber Optic,nan,1,5.0,54.09,1346.98,Yes
+CUST-10485,F,No,N,Yes,Mombasa,07-27-2018,0,1 year,e-check,DSL,Yes,FALSE,0.0,54.97,N/A,No
+CUST-10462,female,No,N,No,Eldoret,2020-08-31,50,One year,Bank transfer,None,Yes,Yes,1.0,71.77,3687.5,No
+CUST-10538,Female,1,N,No,Mombasa,2021-04-18,61,month-to-month,Bank Transfer (automatic),nan,No,0,2.0,88.43,5115.71,No
+CUST-10627,female,nan,yes,No,Nakuru,02-14-2023,62,MONTH-TO-MONTH,Bank Transfer (automatic),None,nan,Yes,4.0,89.32,5081.28,No
+CUST-10281,Female,0,Y,No,Nakuru,22-Mar-2020,11,One year,Electronic check,No,NO,No,999.0,22.47,247.43,nan
+CUST-10983,Male,0,Yes,No,Kisumu,2022-01-23,51,One year,electronic check,DSL,No internet service,0,,51.24,2380.49,No
+CUST-10127 ,M  ,Yes,N,Yes,Nakuru,2022-04-19,39,Month-to-month,Mailed check,Fiber optic,nan,No,1.0,45.12,1647.33,No
+CUST-10223,Female,0,N,No,Nairobi,20/02/2022,54,MONTH-TO-MONTH,Credit card,dsl,Yes,Yes,1.0,46.92,2529.46,Yes
+CUST-10672,Male,1,No,Yes,Eldoret,08/09/2023,61,2 Year,Bank Transfer (automatic),dsl,NO,1,1.0,97.04, ,no
+CUST-10966,female,1,No,Yes, Nairobi ,2022/11/03,50,Two year,electronic check,Fiber Optic,No internet service,FALSE,0.0,42.38,2143.15,yes
+CUST-10047 ,FEMALE  ,0,Yes,No,nan,03-Aug-2022,44,nan,nan,DSL,No internet service,Yes,0.0,86.28,3779.59,No
+CUST-10994,Female,0,N,No,Eldoret,11-05-2020,21,One year,Mailed check,DSL,No internet service,TRUE,3.0,79.5,1627.31,No
+CUST-10580,Female,0,No,No,nairobi,2023/08/24,42,Two year,Bank Transfer (automatic),DSL,No internet service,0,0.0,81.76,3456.19,No
+CUST-10077,Male,nan,no,No,Nairobi,08-18-2021,30,Month-to-month,electronic check,DSL,No internet service,TRUE,4.0,44.8,1269.12,no
+CUST-10547,male,0,No,No,Nakuru,19-Apr-2021,65,One year,Mailed check,Fiber Optic,No internet service,TRUE,5.0,12.09,740.39,No
+CUST-10505 ,MALE  ,0,Yes,No,Mombasa,26/06/2019,39,2 Year,Electronic check,Fiber Optic,yes,Yes,1.0,95.21, ,No
+CUST-10748,F,0,no,No,Nairobi,2019/02/24,51,Two year,e-check,DSL,No,nan,1.0,74.25,3661.27,1
+CUST-10826,Female,Yes,Yes,Yes,Nairobi,03-11-2019,71,Month-to-month,Mailed check,nan,yes,TRUE,0.0,76.16,5280.47,No
+CUST-10125,Female,0,Yes,nan,Eldoret,26-Jun-2019,16,One year,Bank transfer,No,No,Yes,0.0,55.35,825.64,TRUE
+CUST-10757,Female,1,Yes,No,Mombasa,2020/04/11,2,Month-to-month,Electronic check,Fiber Optic,No,No,1.0,68.62,130.11,No
+CUST-10576,Male,1,Y,No,Mombasa,17/01/2018,49,Two year,Electronic check,None,Yes,FALSE,4.0,11.38,N/A,No
+CUST-10621,Male,0,No,No,MOMBASA,2018-02-22,58,Two year,nan,nan,No,Yes,3.0,56.71,3433.39,FALSE
+CUST-10767,F,1,Yes,No, Nairobi ,10-22-2022,12,One year,Credit card,dsl,No,No,4.0,71.43,845.38,No
+CUST-11059 ,MALE  ,1,yes,No,Nakuru,07-09-2021,35,Month-to-month,e-check,dsl,Yes,TRUE,3.0,72.85,2360.99,FALSE
+CUST-11030,Male,Yes,No,Yes,Mombasa,11-26-2021,6,Two year,electronic check,None,No,1,,62.87,365.43,TRUE
+CUST-11129,Male,0,No,Yes,Mombasa,20-Jun-2023,4,MONTH-TO-MONTH,Electronic check,nan,NO,nan,3.0,73.96,281.56,No
+CUST-10802,Female,No,Yes,Yes,nan,2023-10-06,66,Two year,Electronic check,Fiber optic,No internet service,FALSE,3.0,67.71,4106.37,yes
+CUST-10844,Male,No,no,No,nairobi,2022/08/18,27,One year,nan,nan,No,No,1.0,105.34,2847.21,No
+CUST-11053,female,No,No,No,Eldoret,2024-01-04,68,One year,nan,Fiber Optic,No internet service,No,0.0,8.34,512.28,yes
+CUST-10455,Female,No,No,Yes,Kisumu,17-Dec-2020,50,One year,Bank Transfer (automatic),dsl,No internet service,Yes,2.0,19.48,894.9,No
+CUST-11073,Male,1,yes,Yes,Mombasa,15-Jul-2021,16,month-to-month,Electronic check,nan,NO,Yes,4.0,18.68,289.37,No
+CUST-10259,Male,1,yes,No,Mombasa,16-Jan-2023,16,One year,electronic check,Fiber optic,No internet service,0,0.0,76.23,1203.73,0
+CUST-10282,Female,1,Yes,nan,Eldoret,2022-03-05,3,month-to-month,nan,DSL,No,nan,0.0,98.95,294.3,1
+CUST-10634,Male,No,Yes,Yes, Nairobi ,2018-07-07,38,Two year,Electronic check,DSL,No internet service,FALSE,5.0,61.99,2299.02,No
+CUST-10474,Female,Yes,no,No,Nairobi,26-Jul-2022,17,One year,Mailed check,dsl,No internet service,FALSE,1.0,77.52,1269.9,No
+CUST-10455,Female,No,No,Yes,Kisumu,17-Dec-2020,50,One year,Bank Transfer (automatic),dsl,No internet service,Yes,2.0,19.48,894.9,No
+CUST-10320,Female,0,N,nan,Nakuru,09-14-2020,5,One year,Bank transfer,DSL,Yes,Yes,1.0,113.5,512.08,nan
+CUST-10434,Male,No,No,Yes,Kisumu,14/01/2023,52,Month-to-month,e-check,No,No,1,3.0,15.46,752.5,No
+CUST-10283,Male,0,No,Yes,MOMBASA,2020-11-26,41,month-to-month,e-check,DSL,No internet service,Yes,1.0,67.02,2492.96,No
+CUST-10299,Male,No,no,No,Mombasa,06-Aug-2023,10,Month-to-month,Electronic check,Fiber optic,No,TRUE,4.0,,N/A,No
+CUST-10436,Male,1,nan,nan,Kisumu,29/02/2020,43,Month-to-month,Bank Transfer (automatic),No,No,1,0.0,91.12,3725.06,No
+CUST-11139,Female,1,Yes,No,Kisumu,2020/12/31,2,One year,Credit card,dsl,No,FALSE,4.0,113.24,205.29,No
+CUST-10438,female,nan,no,No,Mombasa,17-Nov-2018,8,1 year,e-check,DSL,Yes,1,0.0,76.68,616.25,TRUE
+CUST-10325,female,0,No,Yes,Mombasa,2020/08/26,50,Two year,Mailed check,dsl,Yes,No,0.0,49.06,2301.31,No
+CUST-10403,M,1,nan,Yes,Nairobi,2021/04/21,22,Month-to-month,Mailed check,Fiber optic,NO,No,0.0,64.02,1465.84,No
+CUST-10564,Female,0,Y,No,nan,25/01/2021,16,1 year,Electronic check,Fiber Optic,No,Yes,1.0,58.65,851.35,0
+CUST-10292,M,0,Yes,No,Mombasa,17-Apr-2022,50,1 year,Electronic check,Fiber optic,No internet service,nan,1.0,45.69,2297.64,nan
+CUST-10278,female,Yes,Yes,No,nan,2019-07-27,66,Month-to-month,Credit card,DSL,No,Yes,1.0,87.03,5676.82,nan
+CUST-10655,Male,0,nan,No,Mombasa,09-17-2018,22,Month-to-month,Bank transfer,DSL,No internet service,nan,0.0,37.43,790.12,No
+CUST-11085,Female,0,No,No,Nairobi,02-28-2023,40,One year,Credit card,No,nan,0,,55.5,2305.98,No
+CUST-10732,male,1,N,No,Nakuru,2021-08-13,14,One year,Mailed check,Fiber optic,No,No,0.0,46.0,611.51,No
+CUST-10553,Female,0,No,No,Nakuru,12-11-2023,68,Two year,e-check,Fiber optic,No,No,0.0,56.25,3850.7,No
+CUST-10094,female,No,No,No,Mombasa,2018-01-11,55,Month-to-month,Bank Transfer (automatic),Fiber Optic,No,0,1.0,88.49,4428.14,0
+CUST-11189,female,1,Yes,No, Nairobi ,05/06/2022,17,Two year,Credit card,dsl,No,No,2.0,62.34,1060.67,No
+CUST-10245,F,0,No,No,Nairobi,2019/01/27,58,1 year,Mailed check,DSL,Yes,Yes,3.0,68.1,3959.72,Yes
+CUST-10945,Male,No,no,No,Mombasa,15-Apr-2023,19,Month-to-month,Mailed check,DSL,No,1,5.0,88.38,1581.21,TRUE
+CUST-10775,Male,No,Yes,No,Nakuru,18-May-2021,51,One year,Bank transfer,Fiber optic,No internet service,FALSE,4.0,19.48,966.27,1
+CUST-10426,Female,0,no,No,Nairobi,11-Nov-2023,36,2 Year,Electronic check,Fiber optic,No internet service,Yes,,78.6,2753.92,No
+CUST-10149,Male,0,Yes,No,Nakuru,19/09/2023,51,2 Year,Bank Transfer (automatic),None,yes,TRUE,2.0,128.41,6569.16,No
+CUST-10226,nan,0,Yes,No,Nairobi,20-Sep-2020,65,Month-to-month,nan,DSL,No,nan,2.0,$78.42,5348.47,No
+CUST-10865,Female,Yes,Yes,No,Nairobi,19-Jul-2021,52,Month-to-month,Bank transfer,No,Yes,1,2.0,84.23,4585.12,No
+CUST-10967,Male,0,Yes,Yes,MOMBASA,09-20-2022,48,1 year,Electronic check,No,No,No,4.0,26.17,1177.14,no
+CUST-10900,Male,No,No,No,Nairobi,2022-01-09,68,Two year,Credit card,None,yes,No,2.0,103.26,6871.93,No
+CUST-10699,Female,Yes,No,No,Kisumu,10/07/2023,24,Two year,e-check,DSL,No,nan,1.0,45.85,1088.09,No
+CUST-10601,Male,Yes,no,Yes,Kisumu,25-Dec-2022,18,Two year,e-check,nan,No,Yes,999.0,123.76,2253.73,No
+CUST-11058,Female,0,yes,Yes,Eldoret,02-Jan-2020,67,Month-to-month,Electronic check,Fiber optic,yes,Yes,1.0,63.89,4458.93,no
+CUST-10217,female,0,Yes,No,Nairobi,2023-10-14,47,1 year,Bank Transfer (automatic),DSL,No,No,1.0,37.13,N/A,No
+CUST-10817,Female,No,Yes,Yes,nan,28-Jul-2022,38,Month-to-month,Credit card,None,yes,No,2.0,107.48,N/A,No
+CUST-10220,male,0,no,No,nairobi,06-26-2021,58,Month-to-month,Electronic check,DSL,No internet service,nan,2.0,116.75,6716.24,No
+CUST-10213,Male,0,no,No,Nairobi,2018/11/16,47,month-to-month,Electronic check,DSL,Yes,Yes,2.0,110.96,5439.81,No
+CUST-11161,Male,1,Y,nan,Nakuru,2018-04-28,30,MONTH-TO-MONTH,electronic check,Fiber optic,No,TRUE,1.0,38.08,1131.33,No
+CUST-10907,Female,No,Yes,Yes,Nairobi,08-Apr-2023,9,Month-to-month,electronic check,No,No internet service,No,0.0,99.9,922.25,Yes
+CUST-10394,Female,Yes,No,No,Kisumu,2024/03/19,28,Month-to-month,electronic check,nan,Yes,No,3.0,28.69,739.37,No
+CUST-10367,F,0,Yes,Yes,Eldoret,02-16-2018,65,1 year,Credit card,DSL,No internet service,0,1.0,69.25,4712.29,No
+CUST-10924,Female,nan,no,No,Nakuru,2018/11/12,51,Month-to-month,Bank transfer,No,Yes,nan,3.0,75.02,3924.14,No
+CUST-10012,M,0,No,No,Kisumu,26-Oct-2022,52,Month-to-month,Bank transfer,Fiber optic,No,No,0.0,85.96,4563.33,TRUE
+CUST-11154,male,Yes,Yes,No, Nairobi ,2020/12/11,54,2 Year,Bank Transfer (automatic),Fiber optic,nan,Yes,-1.0,60.66,3018.75,No
+CUST-10234,Male,0,no,No,Mombasa,2021-10-04,11,1 year,Bank Transfer (automatic),Fiber Optic,No,FALSE,0.0,44.39,469.14,Yes
+CUST-10695,male,Yes,yes,Yes, Nairobi ,12-25-2021,29,Month-to-month,Electronic check,nan,NO,0,2.0,103.95,3025.47,yes
+CUST-11084,FEMALE,0,No,No,Nakuru,2019/05/09,1,Two year,Credit card,DSL,Yes,0,1.0,51.12,50.58,Yes
+CUST-11172,male,1,Y,Yes,Nakuru,20/01/2024,69,One year,Electronic check,DSL,No,0,2.0,87.21,6248.25,No
+CUST-11107,female,1,No,Yes,nairobi,2023-04-22,14,Two year,Credit card,DSL,No,TRUE,2.0,7.53,101.72,1
+CUST-10063,Female,1,No,Yes,Kisumu,14-Jun-2020,37,Month-to-month,Mailed check,Fiber optic,Yes,No,3.0,82.45,N/A,No
+CUST-10734,Female,1,Yes,No,Nakuru,2023/05/22,49,MONTH-TO-MONTH,e-check,None,Yes,TRUE,2.0,71.44,3255.3,Yes
+CUST-11023,nan,0,Yes,No,Kisumu,12-22-2018,9,Two year,Credit card,nan,nan,Yes,0.0,33.33,294.22,No
+CUST-10964,Male,1,N,Yes,Kisumu,2019/06/18,13,Two year,e-check,Fiber optic,No,No,1.0,92.59,1174.7,No
+CUST-10607,Female,0,Yes,No,Eldoret,11-02-2023,66,nan,e-check,Fiber optic,No,Yes,3.0,52.15,N/A,nan
+CUST-10013,Male,Yes,Yes,No,Eldoret,19/01/2018,15,2 Year,Mailed check,No,No internet service,FALSE,,91.42,1271.05,nan
+CUST-10839,male,0,No,Yes,Nakuru,2018-06-21,47,One year,Mailed check,DSL,NO,nan,4.0,50.39,2427.2,FALSE
+CUST-10435,female,0,N,nan,Mombasa,16/11/2019,24,Two year,nan,Fiber optic,Yes,Yes,0.0,125.61,2832.19,No
+CUST-10017,Female,1,Yes,No,Nairobi,02-05-2020,25,Month-to-month,Bank transfer,DSL,No,No,0.0,19.48,477.01,0
+CUST-10764,Male,1,Yes,Yes,Kisumu,05/02/2020,39,Two year,Credit card,No,No,TRUE,0.0,76.47,3010.49,FALSE
+CUST-10348,Female,0,Y,Yes,Nairobi,13/07/2019,30,Month-to-month,Credit card,Fiber optic,yes,nan,2.0,31.27, ,No
+CUST-10207,male,No,Yes,No,Nairobi,18/04/2022,43,Two year,e-check,Fiber Optic,No,No,,99.54,4227.25,No
+CUST-10341,Female,0,Yes,No,Nairobi,31/03/2018,41,Month-to-month,Credit card,dsl,No,TRUE,4.0,56.89,2286.16,yes
+CUST-10344,Female,nan,yes,Yes,Nakuru,10-25-2018,24,2 Year,Electronic check,DSL,nan,1,1.0,58.85,1353.71,no
+CUST-11120,F,No,Yes,No,Nairobi,01-18-2022,57,month-to-month,Electronic check,DSL,Yes,Yes,2.0,70.54, ,nan
+CUST-11148,M,1,No,No,Mombasa,2022-06-15,67,month-to-month,Electronic check,DSL,Yes,No,999.0,105.41,6842.25,No
+CUST-10551,M,0,yes,Yes,Mombasa,2020/03/07,41,nan,Bank Transfer (automatic),No,yes,nan,,$73.74,3022.6,yes
+CUST-10598,Male,0,Yes,No,Nairobi,2018-07-16,46,Month-to-month,Electronic check,No,NO,nan,3.0,76.44,3673.46,Yes
+CUST-10032,Male,0,nan,No,Nakuru,24-Sep-2023,70,One year,Electronic check,Fiber Optic,Yes,Yes,0.0,57.74,3971.67,No
+CUST-10372,Male,Yes,Y,Yes,MOMBASA,30-Apr-2022,12,Month-to-month,Credit card,None,nan,Yes,2.0,94.25,1070.67,FALSE
+CUST-10657,Female,1,Yes,No,Nakuru,2023/11/20,31,2 Year,Electronic check,Fiber optic,No,0,3.0,81.6,2594.26,No
+CUST-10172,Female,No,No,No,nairobi,12-09-2018,45,1 year,Mailed check,Fiber Optic,No,FALSE,,72.35,3085.34,No
+CUST-11086,male,nan,No,Yes,Nairobi,2018-02-04,15,1 year,Bank transfer,dsl,No,nan,1.0,20.24,315.15,No
+CUST-10408,F,0,No,No,Kisumu,2023-04-24,12,Two year,e-check,nan,No,No,0.0,47.14,520.2,No
+CUST-11050,F,0,No,Yes,Nakuru,21/06/2020,54,month-to-month,Mailed check,Fiber optic,No,TRUE,0.0,91.48,4638.13,No
+CUST-11192,Female,1,No,Yes, Nairobi ,2020-12-13,43,Month-to-month,Credit card,DSL,No,No,0.0,86.22,3843.78,No
+CUST-10200,male,0,yes,Yes,nairobi,10-07-2019,67,Two year,Bank Transfer (automatic),Fiber Optic,No,Yes,3.0,60.66,N/A,1
+CUST-10860,female,0,Yes,No,Mombasa,25-Jul-2021,46,Month-to-month,Bank transfer,DSL,Yes,No,999.0,,4177.59,No
+CUST-11166,M,0,No,No,Nairobi,2019/07/08,43,2 Year,electronic check,None,nan,TRUE,0.0,93.36,3650.09,No
+CUST-11149,M,0,No,No, Nairobi ,2019-01-27,24,One year,Bank Transfer (automatic),None,nan,No,0.0,98.69,2228.99,No
+CUST-10198,F,1,Yes,Yes,Kisumu,2023/08/09,66,One year,Bank transfer,None,No,No,2.0,86.5,5761.83,No
+CUST-10489,F,Yes,Y,Yes,MOMBASA,2019-05-23,45,month-to-month,electronic check,Fiber optic,Yes,Yes,4.0,65.74,2725.75,No
+CUST-11174,male,1,N,No,Mombasa,06-15-2021,66,1 year,nan,No,No internet service,Yes,0.0,60.38,4044.89,No
+CUST-10212,male,0,Yes,Yes,Kisumu,08-03-2021,27,2 Year,electronic check,nan,Yes,0,0.0,51.29,1415.45,No
+CUST-10133,Female,nan,Yes,No,Eldoret,2023/12/13,23,MONTH-TO-MONTH,Bank transfer,dsl,Yes,FALSE,2.0,100.75,2388.48,0
+CUST-10060,Female,0,nan,No,nairobi,02-03-2024,60,nan,Credit card,None,No,Yes,,79.59,4496.12,nan
+CUST-10690,Female,0,No,No,Nakuru,2021/09/21,71,One year,e-check,Fiber optic,NO,1,2.0,68.55,4456.28,No
+CUST-10026,Male,1,Yes,Yes,MOMBASA,12-08-2019,52,Month-to-month,Credit card,No,No,nan,3.0,62.89,3303.16,Yes
+CUST-10100,Male,0,Y,No,Nairobi,08-15-2021,27,1 year,Mailed check,Fiber optic,No,1,3.0,81.94,2000.27,No
+CUST-10974,Male,0,Y,No,MOMBASA,09/05/2023,35,Two year,Electronic check,No,No internet service,No,4.0,72.07,2473.73,No
+CUST-10776,Male,0,yes,No,Nakuru,03-03-2024,42,1 year,Mailed check,DSL,No,No,3.0,77.35,3179.79,No
+CUST-10788,Female,1,Y,Yes,Mombasa,13-Dec-2023,52,Month-to-month,Electronic check,DSL,No,Yes,3.0,88.29,4573.71,No
+CUST-10520,Female,0,No,Yes,nairobi,09-19-2018,54,month-to-month,electronic check,DSL,nan,No,0.0,42.92,2141.64,Yes
+CUST-10363,Female,0,No,No,Mombasa,15/11/2018,9,Month-to-month,Bank Transfer (automatic),nan,yes,TRUE,0.0,56.72,503.94,No
+CUST-10309,Male,Yes,Yes,No,nairobi,2021/11/10,19,Month-to-month,Credit card,nan,No internet service,1,3.0,96.41,1888.49,no
+,,,,,,,,,,,,,,,,
+CUST-10828,female,0,Yes,Yes,Eldoret,12-21-2018,48,2 Year,electronic check,Fiber Optic,nan,No,1.0,81.32,3858.71,No
+CUST-10544,male,1,no,nan,Nakuru,11-Jun-2021,43,2 Year,Mailed check,No,No internet service,1,2.0,95.27,3810.51,Yes
+CUST-10939,Female,No,yes,Yes,Nairobi,11-13-2019,70,Month-to-month,Bank Transfer (automatic),No,yes,No,0.0,48.47,3272.23,Yes
+CUST-10441,nan,No,no,Yes,Mombasa,2018-10-02,53,nan,Mailed check,Fiber optic,No internet service,Yes,0.0,63.7,3147.72,No
+CUST-10647,male,0,No,Yes,MOMBASA,01-Mar-2019,13,nan,electronic check,Fiber optic,No,No,0.0,33.47,440.17,Yes
+CUST-11003,female,0,No,No,Kisumu,2022-05-13,54,Two year,Mailed check,Fiber Optic,No,Yes,0.0,91.49,4864.21,No
+CUST-10476,Male,0,No,No,Mombasa,2018/08/19,34,2 Year,Bank transfer,dsl,yes,TRUE,2.0,$19.48,627.08,No
+CUST-11046,Male,0,Y,No,Nairobi,2023/03/03,34,Two year,Electronic check,DSL,No internet service,nan,1.0,91.24,3160.71,No
+CUST-10062,M,0,yes,Yes,Eldoret,2022/12/13,54,One year,e-check,nan,Yes,Yes,,87.63,4531.35,No
+CUST-10483,male,No,Yes,No,Nairobi,25/08/2018,41,Month-to-month,Electronic check,Fiber optic,yes,No,5.0,20.78,848.37,0
+CUST-11026,M,0,No,No,Nairobi,2020/03/31,70,MONTH-TO-MONTH,Bank Transfer (automatic),nan,nan,No,5.0,47.76,3229.97,nan
+CUST-10052,F,0,No,No,MOMBASA,2021-04-11,43,2 Year,Mailed check,No,nan,No,0.0,89.34,3498.62,No
+CUST-10242,F,1,no,No,Nakuru,30-Oct-2023,52,2 Year,Credit card,Fiber optic,Yes,TRUE,,45.02,2161.78,1
+CUST-10035,M,1,No,No,Nairobi,21-Apr-2022,9,2 Year,Mailed check,dsl,No,0,0.0,38.81,352.63,yes
+CUST-10738,Female,1,No,No,MOMBASA,2023-11-12,50,Month-to-month,Mailed check,No,Yes,FALSE,5.0,83.47,4167.28,No
+CUST-10120,M,0,yes,No,nairobi,16/11/2018,56,nan,e-check,No,Yes,Yes,-1.0,66.75,3383.45,No
+CUST-10636,Female,0,No,Yes,Eldoret,09-08-2021,39,Month-to-month,electronic check,Fiber optic,Yes,FALSE,0.0,19.67,780.57,no
+CUST-11019,Male,0,Yes,No,Mombasa,2020/08/06,67,1 year,electronic check,Fiber Optic,NO,1,2.0,70.3,4326.19,No
+CUST-10044,Male,Yes,No,No,Kisumu,14/07/2019,69,2 Year,e-check,nan,Yes,Yes,4.0,59.31,4232.91,No
+CUST-10836,F,0,Yes,No,Nairobi,2022-03-09,63,Month-to-month,Bank transfer,DSL,No internet service,nan,-1.0,107.58,6882.2,No
+CUST-10076,female,0,Yes,Yes,nan,16/01/2024,31,One year,Electronic check,nan,No,nan,0.0,56.31,1699.78,No
+CUST-10368,Male,1,No,No,Kisumu,08/05/2020,57,One year,Bank transfer,None,No internet service,Yes,5.0,92.21,5120.06,No
+CUST-10906,M,No,No,No,nairobi,19-Jan-2022,30,Two year,Electronic check,DSL,Yes,No,0.0,77.85,2245.83,No
+CUST-10267,female,1,yes,No,Kisumu,15/06/2018,34,Two year,Bank Transfer (automatic),DSL,yes,No,3.0,101.19,3612.39,No
+CUST-10728,Male,1,N,Yes, Nairobi ,02/04/2020,57,month-to-month,Credit card,Fiber Optic,No,No,1.0,74.04,4199.96,No
+CUST-10444,M,0,No,No,Mombasa,08-28-2021,55,month-to-month,Bank transfer,DSL,No,TRUE,0.0,$70.68,3946.8,yes
+CUST-10503,M,1,No,Yes,Kisumu,2023-10-04,48,One year,Credit card,DSL,No,Yes,2.0,32.21,1397.99,Yes
+CUST-11057,Female,1,yes,No,MOMBASA,2018/11/08,35,2 Year,Credit card,Fiber optic,No,Yes,0.0,23.69,811.39,No
+CUST-11033,Male,No,No,No,MOMBASA,2022/07/13,32,nan,Bank transfer,No,Yes,Yes,1.0,71.57,2369.86,No
+CUST-10285,Male,1,Yes,nan,Mombasa,20-Mar-2020,3,Month-to-month,Electronic check,nan,No internet service,0,2.0,64.27,185.61,FALSE
+CUST-10295,Female,1,No,No,Mombasa,01-31-2021,56,One year,Credit card,None,No internet service,nan,2.0,58.11,3257.75,No
+CUST-10625,Female,1,No,No,Nairobi,2018-11-04,46,Two year,Mailed check,nan,No,Yes,0.0,70.65,3267.56,No
+CUST-10277,male,Yes,Yes,No,Kisumu,2023-03-08,16,month-to-month,Credit card,nan,No,No,2.0,65.31,1074.25,No
+CUST-11193,male,0,No,Yes,Mombasa,26/09/2022,21,MONTH-TO-MONTH,Mailed check,No,No internet service,FALSE,3.0,45.37,960.01,No
+CUST-10484,Female,0,Yes,Yes,Nairobi,16-May-2018,68,One year,Electronic check,Fiber optic,No internet service,No,,64.13,4541.58,No
+CUST-10182,F,nan,No,Yes,Mombasa,08-14-2018,9,Month-to-month,Mailed check,Fiber optic,No,1,1.0,61.39,528.87,Yes
+CUST-10970,male,1,Yes,No,Nairobi,29-May-2023,4,1 year,Credit card,Fiber optic,No internet service,1,3.0,54.35,196.56,1
+CUST-11006,male,0,Y,No,MOMBASA,2022-11-19,25,month-to-month,Mailed check,Fiber optic,Yes,0,0.0,56.36,1421.14,TRUE
+CUST-10684,F,0,no,No,Nakuru,2018-01-01,70,Two year,Bank transfer,DSL,yes,Yes,999.0,32.1,2291.92,no
+CUST-11159,Male,0,No,nan,Nairobi,02/06/2019,43,Month-to-month,Bank Transfer (automatic),DSL,No,1,3.0,53.09,2236.76,0
+CUST-10036,Female,No,No,nan,Mombasa,31-Jan-2020,49,2 Year,Electronic check,None,No,No,1.0,81.92,3859.95,yes
+CUST-11180,FEMALE,No,No,Yes, Nairobi ,2023/04/06,52,month-to-month,Mailed check,dsl,No,nan,2.0,48.12,2281.12,No
+CUST-10002,female,0,No,Yes,MOMBASA,05/11/2019,43,One year,Bank transfer,nan,Yes,FALSE,2.0,106.9,4570.2,No
+CUST-10754,Male,nan,No,No,Nairobi,09-03-2022,3,1 year,Electronic check,Fiber optic,No internet service,No,0.0,70.26,189.71,nan
+CUST-10508,FEMALE,1,No,No,Kisumu,06-05-2021,42,2 Year,Electronic check,DSL,yes,TRUE,0.0,59.8,2270.06,No
+CUST-10497,Male,0,Yes,Yes,MOMBASA,2021-03-13,3,nan,Electronic check,dsl,No,0,0.0,80.09,240.45,No
+CUST-10308,female,1,Yes,No,Nairobi,09-Feb-2024,38,2 Year,Mailed check,Fiber optic,Yes,No,0.0,$65.89,2307.58,No
+CUST-10141,Male,1,no,No,Nairobi,04-22-2022,28,1 year,e-check,DSL,No internet service,FALSE,-1.0,90.27,2367.75,No
+CUST-10864,Female,0,no,No,MOMBASA,05-10-2024,68,MONTH-TO-MONTH,Bank transfer,Fiber optic,No,0,0.0,33.94,2285.62,No
+CUST-10183,F,0,No,No,Eldoret,2019-12-21,15,One year,Electronic check,DSL,yes,Yes,3.0,66.32,934.52,No
+CUST-10335,Male,0,no,No, Nairobi ,2020-06-15,55,Month-to-month,Electronic check,Fiber Optic,Yes,TRUE,0.0,38.74,2116.52,No
+CUST-11010,Male,Yes,No,No,Nairobi,04-Jun-2018,23,1 year,Mailed check,Fiber optic,Yes,nan,0.0,$94.93,2271.11,TRUE
+CUST-10912,male,0,no,Yes,nairobi,2024/02/08,2,Two year,Electronic check,Fiber optic,No,Yes,2.0,98.37,197.42,No
+CUST-10848,Female,1,Y,No,Nakuru,15/04/2019,58,Month-to-month,Mailed check,No,yes,nan,0.0,21.62,1191.12,Yes
+CUST-10511,Female,0,Yes,No,Kisumu,29/10/2020,56,month-to-month,Mailed check,DSL,Yes,No,0.0,41.79,2150.1,no
+CUST-10731,M,1,Y,Yes,Mombasa,2023/08/26,43,Two year,Mailed check,No,NO,1,-1.0,37.89,1531.19,nan
+CUST-10996,F,1,Y,No,Nairobi,2019-07-20,19,One year,electronic check,No,Yes,No,3.0,81.88,N/A,No
+CUST-10887,Male,1,Y,No,Nakuru,07-Feb-2022,64,Month-to-month,Electronic check,nan,No,No,4.0,69.47,4383.7,yes
+CUST-10117,Male,Yes,No,Yes,Kisumu,2022-10-25,44,1 year,Bank Transfer (automatic),DSL,No,nan,3.0,85.91,3726.52,Yes
+CUST-11025,Female,1,yes,No, Nairobi ,07-Jun-2022,49,Two year,Bank transfer,Fiber optic,No,TRUE,3.0,71.67,3550.7,No
+CUST-10113,M,No,No,No,nairobi,2020-10-22,47,month-to-month,Credit card,dsl,Yes,FALSE,,73.97,3330.75,No
+CUST-10545,Female,1,Yes,No, Nairobi ,09-19-2021,67,One year,Electronic check,Fiber optic,No,1,5.0,40.62,2819.75,0
+CUST-10165,M,0,Yes,Yes,nairobi,2018-06-13,2,month-to-month,Electronic check,DSL,Yes,1,1.0,46.19, ,No
+CUST-10184,Male,1,No,No,nairobi,21/02/2018,57,1 year,Credit card,Fiber optic,nan,TRUE,1.0,$105.07,5430.26,no
+,,,,,,,,,,,,,,,,
+CUST-11001,Female,0,Yes,No,nairobi,2024/03/05,2,month-to-month,Credit card,DSL,No,1,0.0,40.41,80.96,No
+CUST-10704,Male,Yes,Yes,No,Eldoret,02-Jun-2020,22,Two year,nan,No,No,1,999.0,83.8,1704.59,No
+CUST-11024,FEMALE,0,Y,nan,nairobi,06-25-2022,40,Month-to-month,electronic check,No,No,Yes,1.0,81.38,3253.44,1
+CUST-10383,F,1,no,Yes,Nairobi,10-31-2018,23,Month-to-month,Bank transfer,No,Yes,No,2.0,62.45,1329.19,No
+CUST-10561,Male,No,No,Yes,nairobi,24/09/2021,29,Month-to-month,Bank transfer,No,Yes,0,3.0,33.27,973.16,No
+CUST-10862,Female,No,No,nan,Kisumu,2021/06/06,58,Month-to-month,Credit card,No,nan,Yes,0.0,93.14,4894.19,No
+CUST-11044,F,No,nan,No,Nakuru,04/06/2023,59,Month-to-month,Bank transfer,DSL,No internet service,Yes,0.0,94.68,5610.99,FALSE
+CUST-10176,male,1,nan,No,Nairobi,2022/05/20,60,Month-to-month,Mailed check,None,nan,Yes,999.0,60.51,3338.97,No
+CUST-10379,Male,1,Yes,No,MOMBASA,2023-01-23,22,Month-to-month,Electronic check,None,No internet service,Yes,2.0,66.84,1345.98,Yes
+CUST-11195,F,0,yes,No,Kisumu,01-18-2021,58,1 year,Electronic check,DSL,No,nan,,79.4,4310.08,No
+CUST-11016,Male,No,No,No,Nairobi,10-24-2023,14,Month-to-month,Electronic check,Fiber optic,Yes,Yes,0.0,2.15,28.76,0
+CUST-10519,Male,0,No,No,Kisumu,19-Mar-2019,48,Month-to-month,Credit card,Fiber optic,NO,Yes,-1.0,80.63,3832.03,No
+CUST-10830,Male,0,No,No,Nairobi,2022-06-07,32,Month-to-month,Bank transfer,Fiber Optic,No internet service,Yes,1.0,76.55,2562.12,TRUE
+CUST-10507,M,0,Yes,Yes,nan,2020/10/30,50,Month-to-month,e-check,Fiber Optic,nan,Yes,5.0,58.71,2808.46,0
+CUST-11176,female,0,Yes,Yes,nan,09-30-2019,2,Month-to-month,Bank transfer,DSL,No,0,0.0,98.66,179.06,FALSE
+CUST-10413,Female,0,Yes,Yes,Nakuru,01-28-2020,49,Month-to-month,Bank Transfer (automatic),DSL,No internet service,Yes,5.0,14.59,677.54,No
+CUST-10622,Female,1,yes,No,Kisumu,2019/03/29,19,month-to-month,Bank transfer,No,Yes,0,1.0,72.66,1313.81,No
+CUST-10872,male,0,no,Yes,Kisumu,12-30-2022,53,Two year,Mailed check,None,nan,No,3.0,80.31,4384.61,No
+CUST-10858,Female,1,No,No,Eldoret,2021/03/13,6,Two year,Credit card,dsl,No,Yes,0.0,46.6,260.71,No
+CUST-10641,Female,1,nan,No,Kisumu,30-Jun-2022,29,One year,Credit card,Fiber optic,nan,0,2.0,55.27,1599.65,No
+CUST-10258,Female,0,Yes,No,Mombasa,09/03/2019,69,1 year,Bank transfer,None,Yes,No,0.0,98.04,6986.38,No
+CUST-10834,Female,1,No,Yes,MOMBASA,02-14-2024,37,Month-to-month,Mailed check,None,Yes,Yes,,13.88,481.27,No
+CUST-10662,male,0,No,No,Eldoret,15-Oct-2020,59,2 Year,Electronic check,None,No,0,999.0,94.65,5136.96,No
+CUST-10337,female,1,No,Yes,Eldoret,01-03-2018,47,Month-to-month,electronic check,Fiber optic,Yes,0,,24.74,1200.91,No
+CUST-10398,female,0,nan,No,Mombasa,2022/05/29,27,2 Year,Bank Transfer (automatic),Fiber Optic,nan,1,5.0,54.09,1346.98,Yes
+CUST-10605,Female,Yes,Y,No,nairobi,02-08-2018,20,Month-to-month,electronic check,No,yes,0,3.0,49.34,919.28,0
+CUST-10480,male,0,No,No,Eldoret,2023/11/18,44,Month-to-month,Electronic check,No,NO,nan,4.0,107.55,4933.92,No
+CUST-11143,Female,1,No,nan,Eldoret,23/08/2022,25,One year,electronic check,Fiber Optic,No,1,0.0,72.52,1738.2,No
+CUST-10917,FEMALE,1,Yes,No, Nairobi ,2020/07/01,4,Month-to-month,Electronic check,Fiber optic,Yes,0,1.0,87.55,346.39,Yes
+CUST-11017,Female,0,yes,No, Nairobi ,2020-03-08,10,Month-to-month,Electronic check,DSL,No,Yes,3.0,54.15,555.68,Yes
+CUST-10875,Male,No,Y,No, Nairobi ,2019/12/21,3,Two year,Credit card,dsl,No,TRUE,1.0,115.89,319.61,1
+CUST-10659,Female,Yes,N,No,Kisumu,2021/10/17,14,2 Year,Bank transfer,DSL,No,No,-1.0,49.73,698.76,No
+CUST-11021,Male,1,yes,No,Mombasa,13/01/2022,68,One year,Mailed check,DSL,Yes,No,,156.83,10116.69,yes
+CUST-10789,FEMALE,Yes,no,Yes,Mombasa,2024-04-18,11,month-to-month,electronic check,Fiber optic,No,No,1.0,7.89,80.53,No
+CUST-10256,F,1,Y,No, Nairobi ,2019/07/12,14,Month-to-month,Bank transfer,nan,No,Yes,0.0,$58.52, ,No
+CUST-10968,Female,1,Yes,Yes,Eldoret,2018/06/27,42,1 year,Electronic check,No,No,0,5.0,76.0,2983.65,No
+CUST-10952,Male,Yes,N,Yes,Nairobi,2023/02/01,25,1 year,Bank transfer,Fiber optic,No,0,5.0,11.72,N/A,No
